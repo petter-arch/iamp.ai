@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-11-28T10:25:04.976Z",
+  "startedAt": "2026-11-28T21:43:35.848Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 2
     },
     "3d": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
+      "checkedAt": "2026-11-28T21:43:35.848Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-11-28T10:25:04.976Z",
-      "found": 6
+      "checkedAt": "2026-11-28T21:43:35.848Z",
+      "found": 3
     }
   },
   "apiCalls": 9,
-  "cacheHits": 186,
+  "cacheHits": 177,
   "rssChannels": 35,
   "selection": {
-    "fetched": 182,
+    "fetched": 178,
     "relevant": 51,
-    "supported": 38
+    "supported": 34
   },
   "rejected": [
     {
@@ -66,6 +66,15 @@
       "stage": "classification-evidence",
       "evidenceIds": [
         1
+      ]
+    },
+    {
+      "video": "gUlFwEG_lD0",
+      "title": "They're Making Robot Bees Now?",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        13,
+        14
       ]
     },
     {
@@ -113,31 +122,21 @@
       ]
     },
     {
+      "video": "RCWfU-Whi_M",
+      "title": "MiniMax-H3-Image: 6-Step Text-to-Image and Editing #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0,
+        1
+      ]
+    },
+    {
       "video": "ghHaqevpATI",
       "title": "MiniMax-H3-Image: 6-Step Text-to-Image & Editing #Shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
         1,
         2
-      ]
-    },
-    {
-      "video": "jos8mWccVNE",
-      "title": "Einsia Launches RoboUniverse Robot Simulators #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "video": "gUlFwEG_lD0",
-      "title": "They're Making Robot Bees Now?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        13,
-        14
       ]
     },
     {
@@ -151,12 +150,50 @@
       ]
     },
     {
-      "video": "RCWfU-Whi_M",
-      "title": "MiniMax-H3-Image: 6-Step Text-to-Image and Editing #Shorts",
+      "video": "jos8mWccVNE",
+      "title": "Einsia Launches RoboUniverse Robot Simulators #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "video": "HMt-zgu2iYE",
+      "title": "Tencent's new AI turns one drawing into a detailed 3D model",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "video": "jmWq7QSUk9A",
+      "title": "ИИ делает 3D-модели в Cinema 4D",
       "stage": "classification-evidence",
       "evidenceIds": [
         0,
-        1
+        2
+      ]
+    },
+    {
+      "video": "jirxpKP3IlE",
+      "title": "Meshy 6 vs 7.1 – How Much Has AI 3D Modeling Improved?",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        7
+      ]
+    },
+    {
+      "video": "Wn12lq8QwlM",
+      "title": "New Best 3D AI Generator Is Finally Here - Tripo H3.5",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        5,
+        7
       ]
     },
     {
@@ -180,13 +217,8 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "6lVWbyT4rUc",
-      "title": "AI and Images: Generation, Editing and Spotting Fakes | Learn AI Lesson 5 (Arabic)",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "SZG_7dSYnoY",
-      "title": "Claude made this 3D animation from one prompt",
+      "video": "yVVwodIadeI",
+      "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
       "stage": "insufficient-article-source"
     },
     {
@@ -195,18 +227,23 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "KfvbH_zL7Xc",
+      "title": "ai voice generator free | ai voice kaise generate kare | text to speech | best ai voice generator",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "6lVWbyT4rUc",
+      "title": "AI and Images: Generation, Editing and Spotting Fakes | Learn AI Lesson 5 (Arabic)",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "QWyp1aFSJN8",
+      "title": "ChatGPT New trend photo prompt।Chatgpt Photo Editing। Instagram New trending photo editing prompt#Ai",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "0EY341x7Aco",
       "title": "ChatGPT se photo editing ।ChatGPT boys trend photo prompt.New Ai photo trend।Boys stylish photo edit",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "SxfddTb8nz8",
-      "title": "Google's New AI Filmmaking Tool Is Insane!",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "RFhHqVUBkIQ",
-      "title": "Trending ChatGPT Photo Editing Prompts 🔥 | Viral AI Photo Editing | ChatGPT Prompts #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -218,31 +255,21 @@
         4,
         6
       ]
-    },
-    {
-      "video": "g22EP2ju2aY",
-      "title": "Ai Prompt 3D Model Statue animation Design made with Gemini Free Image Generator Tool",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "KfvbH_zL7Xc",
-      "title": "ai voice generator free | ai voice kaise generate kare | text to speech | best ai voice generator",
-      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 6,
-  "completedAt": "2026-11-28T10:25:59.156Z",
+  "accepted": 4,
+  "completedAt": "2026-11-28T21:44:32.607Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 9,
     "blockedBy": null,
     "day": {
-      "requests": 9,
-      "reservedMicrousd": 107519
+      "requests": 18,
+      "reservedMicrousd": 222822
     },
     "month": {
-      "requests": 330,
-      "reservedMicrousd": 4559805
+      "requests": 339,
+      "reservedMicrousd": 4675108
     },
     "limits": {
       "dayMicrousd": 500000,

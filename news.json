@@ -1,6 +1,296 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "The two presenters of this video do not exist. Juniper and Logan were generated with an AI video model, in a studio that was never",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "uIhxw5RDD-I",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "AI Odyssey: MAGI-2 och ATAS sänker tröskeln för AI-film",
+    "sum": "AI Odyssey beskriver hur MAGI-2, referensbilder och ATAS ska hantera några av AI-videons svåraste problem: konsekventa karaktärer, stabila miljöer och synkroniserade läppar. Kanalen visar också hur Blender kan bestämma kamerans placering innan modellen genererar bilden.",
+    "full": "AI Odyssey undersöker i videon hur AI-video kan förändra filmskapande. Kanalens två presentatörer, Juniper och Logan, är AI-genererade och visas i en studio som aldrig byggdes. Enligt beskrivningen skapades deras scener med MAGI-2 på Higgsfield, medan rösterna genererades med ElevenLabs.\n\nVideon fokuserar på de tekniska problemen som länge har begränsat AI-video. AI-modeller har haft svårt att hålla ett ansikte likadant mellan klipp, bevara rummets utformning och synkronisera läpparnas rörelser med rösten. AI Odyssey förklarar hur en modell omvandlar brus till en bild och varför video kräver mer än att bara stapla enskilda bilder efter varandra.\n\nEn central punkt är MAGI-2:s användning av en blandning av experter. Beskrivningen säger att modellen kan bli betydligt billigare genom att bara använda en mindre del av sig själv åt gången. AI Odyssey kopplar detta till sjunkande kostnader och till att fler av hindren för filmskapande försvinner, men framhåller samtidigt att förmågan att berätta en bra historia fortfarande är avgörande.\n\nFör att skapa mer sammanhängande filmer tar videon upp referensbilder som kan låsa en karaktärs utseende. Den beskriver också ATAS, ett forskningsramverk som ger modellen ett minne av inspelningsplatsen. På så sätt behandlas karaktärens identitet och scenens kontinuitet som separata delar av arbetsflödet, snarare än som något modellen måste återskapa helt på nytt i varje bild.\n\nBlender används enligt beskrivningen för att bestämma var kameran ska vara innan modellen målar upp bilden. Det ger ett arbetsflöde där 3D-scenen styr kamerans position, medan den generativa modellen står för det visuella resultatet. Beskrivningen anger dessutom att 3D-scenerna byggdes med Blender och animationerna med HyperFrames. Musikskapandet gjordes med Suno, men detta är en del av produktionen och inte videons huvudsakliga AI-utveckling.",
+    "deep": "AI Odyssey tar upp två specifika utmaningar i AI-genererad film: att hålla personer och miljöer konsekventa över tid samt att få tal och läpprörelser att stämma överens. Kapitelindelningen nämner särskilt modellens övergång från brus till ansikte, skillnaden mellan en video och en följd av fristående bilder, en blandning av experter, ATAS som ett minne av inspelningsplatsen och Blender som verktyg för kamerastyrning.\n\nBeskrivningen kopplar ATAS till forskningsramverket “Any Time, Any Space” och anger både en forskningsartikel och en projektsida som källor. Den förklarar inte exakt hur ramverket är implementerat eller vilka mätresultat det har uppnått, så sådana slutsatser kan inte dras från materialet.\n\nProduktionsexemplet omfattar AI-genererade presentatörer, syntetiska röster, Blender-baserade 3D-scener, animationer och musik. AI Odyssey uppger att priser och modelluppgifter kommer från företagen och de angivna källorna; detta är därför inte en oberoende test eller verifiering av kostnader och prestanda.",
+    "en": {
+      "ttl": "AI Odyssey: MAGI-2 and ATAS lower the barrier to AI filmmaking",
+      "sum": "AI Odyssey describes how MAGI-2, reference images and ATAS address some of AI video’s hardest problems: consistent characters, stable environments and synchronized lips. The channel also shows how Blender can determine camera placement before the model generates the shot.",
+      "full": "AI Odyssey examines how AI video could change filmmaking. The channel’s two presenters, Juniper and Logan, are AI-generated and appear in a studio that was never built. According to the description, their shots were generated with MAGI-2 on Higgsfield, while their voices were generated with ElevenLabs.\n\nThe video focuses on technical problems that have long limited AI video. AI models have struggled to keep a face consistent between shots, preserve a room’s layout and synchronize lip movements with speech. AI Odyssey explains how a model turns noise into an image and why video requires more than simply stacking individual images together.\n\nA central point is MAGI-2’s mixture-of-experts approach. The description says the model can be much cheaper by using only a small part of itself at a time. AI Odyssey connects this to falling costs and to the removal of more barriers to filmmaking, while emphasizing that the ability to tell a good story remains essential.\n\nTo create more coherent films, the video discusses reference images that can lock a character’s appearance. It also describes ATAS, a research framework that gives the model a memory of the set. This treats character identity and scene continuity as separate parts of the workflow instead of requiring the model to recreate everything from scratch in every image.\n\nAccording to the description, Blender is used to decide where the camera should be before the model paints the shot. This creates a workflow in which the 3D scene controls camera position while the generative model supplies the visual result. The description also states that the 3D scenes were built with Blender and the animations with HyperFrames. Music was created with Suno, but this is part of the production rather than the video’s main AI development.",
+      "deep": "AI Odyssey addresses two specific challenges in AI-generated film: keeping people and environments consistent over time, and matching speech with lip movement. The chapter list specifically mentions the model’s transition from noise to a face, the difference between a video and a sequence of separate images, a mixture of experts, ATAS as a memory of the set and Blender as a camera-planning tool.\n\nThe description links ATAS to the “Any Time, Any Space” research framework and provides both a research paper and a project page as sources. It does not explain exactly how the framework is implemented or report performance measurements, so those conclusions cannot be drawn from the supplied material.\n\nThe production example includes AI-generated presenters, synthetic voices, Blender-based 3D scenes, animation and music. AI Odyssey states that prices and model figures come from companies and the listed sources; this is therefore not an independent test or verification of costs and performance."
+    },
+    "cat": "film",
+    "date": "2026-11-28T19:38:12Z",
+    "meta": "AI Odyssey · 2026-11-28",
+    "url": "https://www.youtube.com/watch?v=uIhxw5RDD-I",
+    "img": "https://i.ytimg.com/vi/uIhxw5RDD-I/hqdefault.jpg",
+    "plat": "Higgsfield",
+    "platformIds": [
+      "higgsfield",
+      "elevenlabs"
+    ],
+    "chans": [
+      "AI Odyssey"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "AI video just got ten times cheaper"
+      },
+      {
+        "t": 84,
+        "l": "A machine that started with noise"
+      },
+      {
+        "t": 95,
+        "l": "From static to a face"
+      },
+      {
+        "t": 133,
+        "l": "A video is not a flip book"
+      },
+      {
+        "t": 169,
+        "l": "What changed: a mixture of experts"
+      },
+      {
+        "t": 211,
+        "l": "The first hard thing: staying the same"
+      },
+      {
+        "t": 258,
+        "l": "ATAS: a memory of the set"
+      },
+      {
+        "t": 286,
+        "l": "The second hard thing: lips"
+      },
+      {
+        "t": 311,
+        "l": "What was hard making this video"
+      },
+      {
+        "t": 352,
+        "l": "Blender: deciding where the camera goes"
+      },
+      {
+        "t": 377,
+        "l": "Where this is going"
+      },
+      {
+        "t": 395,
+        "l": "Listen to the podcast"
+      }
+    ],
+    "views": 2,
+    "buzz": 26,
+    "sourceCheckedAt": "2026-11-28T21:43:35.848Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "b4763e1133923fb104c7ad7bb8b507fd1305ac90637ff40bf431466e7d7ee5e2",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "MAGI-2",
+      "HyperFrames"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Tencent released Hy3D 3.6, an AI model that turns reference artwork into detailed 3D models with realistic materials. How it works, why it matters, and",
+    "evidenceIds": [
+      1
+    ],
+    "id": "zwp3gX_7ZXY",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tencent Hy3D 3.6 omvandlar referensbilder till 3D-modeller",
+    "sum": "AI Like I'm 5 uppger att Tencent Hy3D 3.6 kan omvandla en teckning eller annan referensbild till detaljerade 3D-modeller med realistiska material. Kanalen framhåller samtidigt att tekniken har begränsningar.",
+    "full": "AI Like I'm 5 beskriver Tencent Hy3D 3.6 som en AI-modell som omvandlar referensbilder till detaljerade 3D-modeller. Enligt kanalens beskrivning kan modellen även skapa realistiska material, vilket riktar tekniken mot framställning av professionella 3D-tillgångar.\n\nArbetsflödet som beskrivs börjar med ett enda visuellt underlag, exempelvis en teckning. Modellen använder sedan referensbilden för att generera en tredimensionell tillgång i stället för att en användare måste bygga modellen manuellt från grunden. Beskrivningen anger inte vilka bildformat, exportformat eller programvaror som stöds.\n\nAI Like I'm 5 säger att videon förklarar hur Hy3D 3.6 fungerar, varför modellen är betydelsefull och vilka nackdelar eller begränsningar som finns. Några specifika begränsningar redovisas dock inte i den tillgängliga utgivardeskrivningen, så det går inte att bedöma modellens precision, stabilitet eller lämplighet för ett visst produktionsflöde utifrån detta underlag ensam.\n\nKanalens uppgifter hänvisar till ett officiellt inlägg från Tencent Cloud och en artikel i TechNode, båda daterade den 27 november 2026. Videon publicerades den 28 november 2026, men publiceringsdatumet ska inte tolkas som modellens lanseringsdatum.",
+    "deep": "Den centrala utvecklingen är bild-till-3D-generering: Tencent Hy3D 3.6 tar enligt AI Like I'm 5 en referensbild och producerar en 3D-modell med detaljer och realistiska material. Det innebär ett AI-baserat steg från tvådimensionell konceptbild till en användbar 3D-tillgång, men beskrivningen innehåller inga uppgifter om topologi, riggning, texturupplösning, geometriens kvalitet eller mänsklig efterbearbetning.\n\nKanalens beskrivning kopplar modellen till professionell 3D-tillgångsproduktion genom sin hänvisning till TechNodes rapportering om Tencent Hy3D 3.6. Den specificerar däremot inte vilka branscher, projektstorlekar eller konkreta användningsfall som testas. Påståendena återges därför som kanalens sammanfattning av de angivna källorna, inte som ett oberoende test.\n\nVideon använder enligt beskrivningen AI-genererad berättarröst från Kokoro TTS och originalgrafik. Dessa produktionsdetaljer förändrar inte huvudnyheten, som är Tencent Hy3D 3.6:s påstådda förmåga att generera 3D-modeller från referensbilder.",
+    "en": {
+      "ttl": "Tencent Hy3D 3.6 turns reference images into 3D models",
+      "sum": "AI Like I'm 5 reports that Tencent Hy3D 3.6 can turn a drawing or another reference image into detailed 3D models with realistic materials. The channel also highlights that the technology has limitations.",
+      "full": "AI Like I'm 5 describes Tencent Hy3D 3.6 as an AI model that converts reference images into detailed 3D models. According to the channel's description, the model can also create realistic materials, positioning the technology for professional 3D asset generation.\n\nThe workflow described starts with a single visual input, such as a drawing. The model then uses the reference image to generate a three-dimensional asset instead of requiring a user to build the model manually from scratch. The description does not state which image formats, export formats, or software are supported.\n\nAI Like I'm 5 says the video explains how Hy3D 3.6 works, why the model matters, and what drawbacks or limitations it has. However, no specific limitations are provided in the available publisher description, so the model's accuracy, consistency, or suitability for a particular production workflow cannot be assessed from this material alone.\n\nThe channel's claims refer to an official Tencent Cloud post and a TechNode article, both dated November 27, 2026. The video was uploaded on November 28, 2026, but that upload date should not be treated as the model's release date.",
+      "deep": "The central development is image-to-3D generation: AI Like I'm 5 says Tencent Hy3D 3.6 takes a reference image and produces a 3D model with detail and realistic materials. This represents an AI-based step from a two-dimensional concept image to a usable 3D asset, but the description provides no information about topology, rigging, texture resolution, geometric quality, or required human cleanup.\n\nThe channel connects the model with professional 3D asset generation through its reference to TechNode's reporting on Tencent Hy3D 3.6. It does not specify which industries, project scales, or concrete use cases have been tested. The claims are therefore presented as the channel's summary of the cited sources, not as an independent test.\n\nAccording to the description, the video uses an AI-generated narration voice from Kokoro TTS and original graphics. These production details do not change the main news subject, which is Tencent Hy3D 3.6's stated ability to generate 3D models from reference images."
+    },
+    "cat": "3d",
+    "date": "2026-11-28T19:00:39Z",
+    "meta": "AI Like I'm 5 · 2026-11-28",
+    "url": "https://www.youtube.com/watch?v=zwp3gX_7ZXY",
+    "img": "https://i.ytimg.com/vi/zwp3gX_7ZXY/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "AI Like I'm 5"
+    ],
+    "parts": [],
+    "views": 1,
+    "buzz": 24,
+    "sourceCheckedAt": "2026-11-28T21:43:35.848Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "659ffb5e02054906b2f1a6a8e1f49304a426e15fb22d9e7710be4097acd27cfc",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Want to create cinematic AI videos without spending money? Discover how to generate AI videos using MiniMax H3, with video generation up to 3 minutes.",
+    "evidenceIds": [
+      1,
+      2,
+      6
+    ],
+    "id": "OHuTCo60uBI",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "MiniMax H3 uppges skapa AI-videor på upp till tre minuter",
+    "sum": "Aiverse Official beskriver ett kostnadsfritt AI-videoflöde med MiniMax H3 för videor på upp till tre minuter. Kanalen nämner användning för kortfilmer, actionscener, trailers och berättande videor, men varnar för att tillgång, begränsningar och kostnader kan ändras.",
+    "full": "Aiverse Official presenterar MiniMax H3 som grunden i ett AI-videoflöde för att skapa videor på upp till tre minuter. Enligt kanalens beskrivning riktar sig arbetsflödet till filmskapare, innehållsskapare och nybörjare som vill producera filmiska kortfilmer, realistiska actionscener, AI-trailrar och berättande videor.\n\nBeskrivningen framställer metoden som ett sätt att experimentera med AI-filmskapande utan dyr produktionsutrustning eller abonnemang. Den ger däremot inga uppgifter om modellens tekniska arkitektur, upplösning, bildfrekvens, ljudfunktioner, exakta arbetssteg eller faktisk videokvalitet. Uppgifterna kommer från Aiverse Official och ska därför inte tolkas som ett oberoende test.\n\nKanalen beskriver tillgången som kostnadsfri, men tillägger att kostnadsfri åtkomst, generationsbegränsningar och tillgänglighet kan förändras beroende på plattformen. Det innebär att villkoren för arbetsflödet inte är garanterade över tid.",
+    "deep": "Den centrala uppgiften i källmaterialet är den angivna maximala videolängden på tre minuter för MiniMax H3. Aiverse Official kopplar funktionen till ett bredare AI-filmskapande, inklusive filmiska kortfilmer, realistiska actionscener, trailers och berättande innehåll. Källan beskriver dock inte om tre minuter kan genereras i ett enda sammanhängande steg eller hur arbetsflödet hanterar kontinuitet mellan scener.\n\nBeskrivningen innehåller också en tydlig reservation: kostnadsfri åtkomst, generationsgränser och tillgänglighet kan ändras beroende på plattformen. Därför går det inte att slå fast att tjänsten alltid är obegränsad eller helt kostnadsfri, trots rubrikens formulering. Inga detaljer om lanseringsdatum, produktversion eller oberoende prestandamätningar anges.",
+    "en": {
+      "ttl": "MiniMax H3 is said to create AI videos up to three minutes long",
+      "sum": "Aiverse Official describes a free AI video workflow using MiniMax H3 for videos of up to three minutes. The channel mentions short films, action sequences, trailers and storytelling videos, while warning that access, limits and costs may change.",
+      "full": "Aiverse Official presents MiniMax H3 as the basis of an AI video workflow for creating videos up to three minutes long. According to the channel’s description, the workflow is aimed at filmmakers, content creators and beginners who want to produce cinematic short films, realistic action sequences, AI trailers and storytelling videos.\n\nThe description frames the method as a way to experiment with AI filmmaking without expensive production equipment or subscriptions. However, it provides no details about the model’s technical architecture, resolution, frame rate, audio capabilities, exact workflow steps or actual video quality. The claims come from Aiverse Official and should not be treated as an independent test.\n\nThe channel describes access as free, but notes that free access, generation limits and availability may change depending on the platform. The workflow’s conditions are therefore not guaranteed to remain the same.",
+      "deep": "The source’s central claim is the stated maximum video length of three minutes for MiniMax H3. Aiverse Official connects the capability to broader AI filmmaking use cases, including cinematic short films, realistic action sequences, trailers and storytelling content. The description does not say whether three minutes can be generated as one continuous output or how the workflow handles continuity between scenes.\n\nThe description also includes a clear caveat: free access, generation limits and availability may change depending on the platform. It is therefore not possible to establish that the service will always be unlimited or entirely free, despite the wording of the title. No launch date, product version or independent performance measurements are provided."
+    },
+    "cat": "film",
+    "date": "2026-11-28T12:41:57Z",
+    "meta": "Aiverse Official  · 2026-11-28",
+    "url": "https://www.youtube.com/watch?v=OHuTCo60uBI",
+    "img": "https://i.ytimg.com/vi/OHuTCo60uBI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Aiverse Official "
+    ],
+    "parts": [],
+    "views": 108,
+    "buzz": 44,
+    "sourceCheckedAt": "2026-11-28T21:43:35.848Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "925f537af5e72e79cbe2ed4a0f348bbb45fdc2def3fd97f6714a66eb455a87a5",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "MiniMax H3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Higgsfield AI is an AI-native creative suite that combines video generation, cinematic camera controls, marketing tools, and 35+ frontier models — all in one platform.",
+    "evidenceIds": [
+      4,
+      12,
+      31
+    ],
+    "id": "-BlDXXOaotU",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Vic Verdict granskar Higgsfield AI:s AI-baserade videoplattform",
+    "sum": "Higgsfield AI samlar videogenerering, filmiska kamerakontroller, marknadsföringsverktyg och fler än 35 modeller i en gemensam kreativ plattform. Kanalen Vic Verdict går igenom Cinema Studio, Marketing Studio, modellarbetsytan, kreditsystemet och plattformens begränsningar.",
+    "full": "Enligt YouTube-kanalen Vic Verdict är Higgsfield AI en AI-baserad kreativ plattform för videogenerering, filmiska kamerakontroller och marknadsföringsproduktion. Plattformen samlar fler än 35 modeller i en gemensam arbetsyta och riktar sig bland annat till innehållsskapare, marknadsförare, filmskapare och e-handelsföretag.\n\nVideons genomgång fokuserar på Cinema Studio, där användaren får tillgång till förinställningar för kamerarörelser. Beskrivningen nämner bland annat dolly zoom, drönarbanor, whip pan, tracking shots, kranrörelser och bullet time. Cinema Studio beskrivs också som ett arbetsflöde med kontroller för kameravinklar, ljus och färg.\n\nHiggsfield AI:s andra centrala del är Marketing Studio. Enligt Vic Verdict är den utformad för produktbilder, UGC-videor, annonser och virtuella provningar. Det gör plattformen relevant för varumärken och e-handelsföretag som vill skapa marknadsföringsmaterial med AI i stället för att arbeta med separata verktyg.\n\nPlattformen innehåller dessutom verktyg och funktioner som Soul engine, Popcorn, läppsynk och ett API. Den gemensamma modellarbetsytan omfattar enligt beskrivningen modeller från bland andra Kling, Veo, Seedance och MiniMax. Kanalens genomgång tar även upp hur olika modeller förbrukar krediter.\n\nVic Verdict lyfter fram kamerakontrollerna, stödet för flera modeller, marknadsföringsverktygen och communityn som styrkor. Samtidigt nämns förvirrande prissättning, AI-relaterade brister och en inlärningskurva som svagheter. Bedömningen kommer från kanalens egen videogenomgång, inte från en oberoende testredaktion.",
+    "deep": "Videobeskrivningen anger tre abonnemangsnivåer: Starter för 19 dollar per månad med 270 krediter, Plus för ett kampanjpris på 40 dollar per månad med 1 200 krediter och en angiven förnyelsekostnad på 59 dollar, samt Ultra för ett kampanjpris på 75 dollar per månad med 3 000 krediter och en angiven förnyelsekostnad på 129 dollar. Årsbetalning uppges kunna ge större besparing, men aktuella priser behöver kontrolleras på webbplatsen.\n\nBeskrivningen anger också att Vic Verdict använder en partnerlänk och kan få provision om tittare tecknar abonnemang genom länken. Den kommersiella uppgiften är separat från kanalens redaktionella genomgång och innebär att pris- och erbjudandeuppgifterna bör verifieras direkt hos Higgsfield AI. Videon uppger att en rabatt på 50 procent gäller under tre timmar efter registrering.",
+    "en": {
+      "ttl": "Vic Verdict reviews Higgsfield AI’s AI video platform",
+      "sum": "Higgsfield AI combines video generation, cinematic camera controls, marketing tools and more than 35 models in one creative platform. The channel Vic Verdict covers Cinema Studio, Marketing Studio, the multi-model workspace, the credit system and the platform’s limitations.",
+      "full": "According to the YouTube channel Vic Verdict, Higgsfield AI is an AI-based creative platform for video generation, cinematic camera controls and marketing production. The platform brings more than 35 models into a shared workspace and targets content creators, marketers, filmmakers and e-commerce businesses.\n\nThe review focuses on Cinema Studio, which provides presets for camera movements. The description mentions dolly zoom, drone moves, whip pan, tracking shots, crane movements and bullet time. Cinema Studio is also described as a workflow with controls for camera angles, lighting and color.\n\nHiggsfield AI’s other central component is Marketing Studio. According to Vic Verdict, it is designed for product shots, UGC videos, advertisements and virtual try-ons. This positions the platform for brands and e-commerce businesses that want to create AI-assisted marketing material without relying on separate tools.\n\nThe platform also includes tools and features such as Soul engine, Popcorn, lip-sync and an API. Its shared model workspace includes models from Kling, Veo, Seedance and MiniMax, according to the description. The review also discusses how different models consume credits.\n\nVic Verdict identifies the camera controls, multi-model support, marketing tools and community as strengths. The channel also cites confusing pricing, AI imperfections and a learning curve as weaknesses. These conclusions come from the channel’s own video review, not from an independent test.",
+      "deep": "The video description lists three subscription tiers: Starter at $19 per month with 270 credits, Plus at a promotional price of $40 per month with 1,200 credits and a stated renewal price of $59, and Ultra at a promotional price of $75 per month with 3,000 credits and a stated renewal price of $129. Annual billing is said to offer greater savings, but current prices should be checked on the website.\n\nThe description also states that Vic Verdict uses a partner link and may earn a commission if viewers subscribe through it. This commercial disclosure is separate from the channel’s review, and pricing and offer details should therefore be verified directly with Higgsfield AI. The video states that a 50% discount is available for three hours after signup."
+    },
+    "cat": "film",
+    "date": "2026-11-28T08:08:17Z",
+    "meta": "Vic Verdict · 2026-11-28",
+    "url": "https://www.youtube.com/watch?v=-BlDXXOaotU",
+    "img": "https://i.ytimg.com/vi/-BlDXXOaotU/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Vic Verdict"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Hook: What if you could turn any idea into a cinematic video?"
+      },
+      {
+        "t": 15,
+        "l": "What we're covering today"
+      },
+      {
+        "t": 30,
+        "l": "What Higgsfield AI actually is"
+      },
+      {
+        "t": 60,
+        "l": "The founding team & $400M Series B"
+      },
+      {
+        "t": 80,
+        "l": "Transition to features"
+      },
+      {
+        "t": 100,
+        "l": "Cinema Studio deep dive"
+      },
+      {
+        "t": 130,
+        "l": "Camera movement presets (dolly zoom, drone orbit, whip pan)"
+      },
+      {
+        "t": 150,
+        "l": "Marketing Studio for brands & e-commerce"
+      },
+      {
+        "t": 180,
+        "l": "Other tools: Soul engine, Popcorn, lipsync, API"
+      },
+      {
+        "t": 200,
+        "l": "Pricing breakdown (Starter, Plus, Ultra)"
+      },
+      {
+        "t": 230,
+        "l": "Annual vs monthly billing & renewal prices"
+      },
+      {
+        "t": 250,
+        "l": "Credit costs per model"
+      },
+      {
+        "t": 260,
+        "l": "Strengths: camera controls, multi-model, marketing tools, community"
+      },
+      {
+        "t": 290,
+        "l": "Weaknesses: confusing pricing, AI imperfections, learning curve"
+      },
+      {
+        "t": 320,
+        "l": "Final verdict & who it's best for"
+      },
+      {
+        "t": 340,
+        "l": "50% OFF partner link CTA"
+      }
+    ],
+    "views": 484,
+    "buzz": 52,
+    "sourceCheckedAt": "2026-11-28T21:43:35.848Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "f018ea498bf6df61af135d2c8a656fecdd210171e0463248fc922b8973006c25",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Higgsfield"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "AI 3D Model Generator: Transform 2D Art to 3D in Seconds Transform your AI-generated 2D artwork into stunning 3D models using multi-image 3D technology. Learn",
     "evidenceIds": [
       0,
