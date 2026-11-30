@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-11-29T21:44:51.814Z",
+  "startedAt": "2026-11-30T11:33:24.956Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 3
     },
     "3d": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
+      "checkedAt": "2026-11-30T11:33:24.956Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-11-29T21:44:51.814Z",
-      "found": 3
+      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "found": 2
     }
   },
-  "apiCalls": 7,
-  "cacheHits": 171,
+  "apiCalls": 6,
+  "cacheHits": 176,
   "rssChannels": 35,
   "selection": {
     "fetched": 171,
-    "relevant": 46,
-    "supported": 33
+    "relevant": 42,
+    "supported": 30
   },
   "rejected": [
     {
@@ -124,26 +124,18 @@
       ]
     },
     {
-      "video": "RCWfU-Whi_M",
-      "title": "MiniMax-H3-Image: 6-Step Text-to-Image and Editing #Shorts",
+      "video": "yTD6VOlzgOo",
+      "title": "Can Tripo H3.5 Really Recreate This? 🤯 True Fidelity 3D Model Generator Tested!",
       "stage": "classification-evidence",
       "evidenceIds": [
         0,
-        1
+        7,
+        10
       ]
     },
     {
       "video": "1zCPqQ-5RUk",
       "title": "Meshy 7.5 Cuts 3D Polygons 50x, Keeps the Detail",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
-    },
-    {
-      "video": "HMt-zgu2iYE",
-      "title": "Tencent's new AI turns one drawing into a detailed 3D model",
       "stage": "classification-evidence",
       "evidenceIds": [
         1,
@@ -170,18 +162,13 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "JZoqCoUefmI",
-      "title": "AI Movie Generation Bots - LIVE Stream",
+      "video": "RdDUBGOm_30",
+      "title": "ChatGPT AI Photo Editing 😱🔥 New Viral Photo Editing Prompt | ChatGPT AI Editing #shorts #trending",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "hl2QYat81A4",
-      "title": "Claude Design style exploration hack",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "HNs0sDH_9fI",
-      "title": "Happy New Year 2027 Ai Photo Edit ❤️💫 | Chatgpt New Photo Prompt #viral #shorts",
+      "video": "QBe_WYUKATM",
+      "title": "Happy New Year 2027 Photo Editing 🔥 #shorts #edit",
       "stage": "insufficient-article-source"
     },
     {
@@ -190,9 +177,29 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "xrVH-P-K4JE",
+      "title": "😱 Trending Ghost Bride Ai Video Editing | Ghost Bride Viral Video | #ghost #trendingvideo ",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "okomIAC-P24",
+      "title": "AI 3D 모델 생성, 언리얼 임포트부터 리깅까지 검증",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "OM9Fgi_-V10",
       "title": "😱 Google Gemini Photo Editing 🔥 |Viral AI Photo Editing Prompts |Gemini AI Editing Tutorial #shorts",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "Cp-updz7uEI",
+      "title": "Чи створить AI якісну 3D модель? Показую всі можливості Tripo3D",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        1,
+        8,
+        15
+      ]
     },
     {
       "video": "9-iMzvzNkZw",
@@ -210,29 +217,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "6lVWbyT4rUc",
-      "title": "AI and Images: Generation, Editing and Spotting Fakes | Learn AI Lesson 5 (Arabic)",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "SBXpJaGujrE",
       "title": "Free AI 3D Model Generator for 3D Printing: It Designs the Whole Case #shorts",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 3,
-  "completedAt": "2026-11-29T21:45:24.629Z",
+  "accepted": 0,
+  "completedAt": "2026-11-30T11:33:55.088Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 7,
+    "runRequests": 6,
     "blockedBy": null,
     "day": {
-      "requests": 14,
-      "reservedMicrousd": 186570
+      "requests": 6,
+      "reservedMicrousd": 74612
     },
     "month": {
-      "requests": 353,
-      "reservedMicrousd": 4861678
+      "requests": 359,
+      "reservedMicrousd": 4936290
     },
     "limits": {
       "dayMicrousd": 500000,
