@@ -1,8 +1,317 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T04:41:10.864Z",
-  "newsCheckedAt": "2026-12-01T04:41:10.864Z",
+  "updatedAt": "2026-12-01T19:14:35.114Z",
+  "newsCheckedAt": "2026-12-01T19:14:35.114Z",
   "news": [
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Still rewriting an entire image prompt just to fix one tiny detail? GPT Image 2.6 introduces a more precise way to edit AI-generated visuals. One",
+      "evidenceIds": [
+        1,
+        3,
+        4
+      ],
+      "id": "Mbm3jNXYA5Y",
+      "tag": "img",
+      "lab": "Bild",
+      "ico": "📷",
+      "ttl": "GPT Image 2.6 ger mer precisa AI-redigeringar med markeringar",
+      "sum": "Kanalen INSIDEA beskriver GPT Image 2.6 som ett verktyg för mer avgränsade redigeringar av AI-genererade bilder. Användaren kan markera ett område med en cirkel eller anteckningar, beskriva ändringen och undvika att skapa om hela bilden. Verktyget uppges även kunna skapa SVG-grafik och GIF-animationer.",
+      "full": "GPT Image 2.6 introducerar enligt YouTube-kanalen INSIDEA ett mer precist arbetsflöde för redigering av AI-genererade bilder. I stället för att skriva om hela bildprompten och generera om bilden för varje liten korrigering kan användaren peka ut det område som ska ändras och beskriva önskat resultat.\n\nDen centrala funktionen är markeringbaserad redigering. Ett område kan identifieras med en cirkel eller med anteckningar, varefter användaren instruerar modellen om ändringen. Enligt kanalens beskrivning är syftet att ge större kontroll över vad som förändras och vad som lämnas oförändrat.\n\nINSIDEA lyfter också fram stöd för SVG-skapande. Det gör det möjligt att skapa skalbar grafik och justera former och färger för olika varumärkeskrav. Därutöver uppges GPT Image 2.6 kunna skapa GIF-filer genom att omvandla en beskriven scen och rörelse till en loopad animation.\n\nKanalen kopplar funktionerna till designers, marknadsförare, utvecklare och andra kreatörer. Den möjliga nyttan som beskrivs är ett mer direkt visuellt itererande med mindre försök och misstag vid AI-baserad bildredigering. Beskrivningen nämner även OpenAI-utvecklarverktyg och API-funktioner, men ger inga ytterligare detaljer om dessa.",
+      "deep": "Det beskrivna arbetsflödet skiljer sig från en vanlig helomgenerering genom att användaren först anger vilket område som ska påverkas. En cirkel eller textanteckningar fungerar som visuell avgränsning, och instruktionen fokuserar därefter på den lokala ändringen. Källan anger inte hur stora eller komplexa redigeringar som stöds, hur väl övriga bilddetaljer bevaras eller vilka API-begränsningar som gäller.\n\nSVG-funktionen beskrivs på en övergripande nivå: GPT Image 2.6 ska kunna skapa skalbara grafiska element samt ändra former och färger efter olika varumärkeskrav. För GIF-funktionen anges att en beskriven scen och rörelse kan omvandlas till en loopad animation. Källmaterialet specificerar inte exportformat, upplösning, tidsgränser eller redigeringskontroller.\n\nArtikeln bygger enbart på INSIDEA:s publicerade videobeskrivning. Kanalens formuleringar beskriver funktionerna och deras tänkta användningsområden, men innehåller inga oberoende testresultat, mätvärden eller uppgifter om produktens lanseringsdatum.",
+      "en": {
+        "ttl": "GPT Image 2.6 enables more precise AI edits with markup",
+        "sum": "INSIDEA describes GPT Image 2.6 as a tool for targeted edits of AI-generated images. Users can mark an area with a circle or notes, describe the requested change, and avoid regenerating the entire image. The tool is also said to support SVG graphics and GIF animations.",
+        "full": "According to the YouTube channel INSIDEA, GPT Image 2.6 introduces a more precise workflow for editing AI-generated images. Instead of rewriting the entire image prompt and regenerating the image for every minor correction, users can point to the area they want to change and describe the desired result.\n\nThe central feature is markup-based editing. An area can be identified with a circle or notes, after which the user instructs the model about the change. The channel’s description says the workflow is intended to provide more control over what changes and what remains unchanged.\n\nINSIDEA also highlights SVG creation. This allows users to create scalable graphics and adjust shapes and colors for different brand requirements. In addition, GPT Image 2.6 is said to generate GIFs by turning a described scene and movement into a looping animation.\n\nThe channel connects these features to designers, marketers, developers, and other creators. The described potential benefit is more direct visual iteration with less trial and error in AI-based image editing. The description also mentions OpenAI developer tools and API capabilities, but provides no further details about them.",
+        "deep": "The described workflow differs from full-image regeneration by letting users first specify the area to be affected. A circle or text notes serve as a visual boundary, while the instruction focuses on the local change. The source does not state how large or complex the supported edits are, how well other image details are preserved, or what API limitations apply.\n\nThe SVG feature is described at a high level: GPT Image 2.6 can create scalable graphic elements and modify shapes and colors for different brand requirements. For GIFs, the source says that a described scene and movement can be turned into a looping animation. The supplied material does not specify export formats, resolution, duration limits, or editing controls.\n\nThis article is based only on INSIDEA’s published video description. The channel describes the features and their intended use cases, but provides no independent test results, measurements, or product release date information."
+      },
+      "cat": "foto",
+      "date": "2026-12-01T14:30:36Z",
+      "meta": "INSIDEA · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=Mbm3jNXYA5Y",
+      "img": "https://i.ytimg.com/vi/Mbm3jNXYA5Y/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "INSIDEA"
+      ],
+      "parts": [],
+      "views": 8,
+      "buzz": 31,
+      "sourceCheckedAt": "2026-12-01T19:14:35.114Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "870deac72adbaface14065885ebf67f8118f4a549ffe1696784a0ee85522af8c",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "GPT Image 2.6"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Bambu Lab's AIMIA just got a major upgrade inside MakerWorld MakerLab: AI templates! I've been given early access to the creator workbench, and I'm taking",
+      "evidenceIds": [
+        1,
+        4,
+        8
+      ],
+      "id": "8RH5juMwYJI",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Bambu Labs AIMIA får AI-mallar för text- och bildbaserad 3D-modellering",
+      "sum": "Bambu Labs AIMIA i MakerWorld MakerLab har fått AI-mallar som kombinerar text- och bildinmatning med AI-generering för att skapa 3D-modeller, STL-filer och flerfärgade 3MF-filer. Kanalen 3D Jesus visar ett arbetsflöde för bland annat cosplaydelar och miniatyrer.",
+      "full": "Bambu Labs AIMIA har enligt kanalen 3D Jesus fått en större uppdatering i MakerWorld MakerLab med AI-mallar för återkommande 3D-arbetsflöden. Arbetsytan samlar flera AI-generatorer och verktyg för nätredigering i ett gränssnitt, där användaren kan gå från text eller foto till en modell för 3D-utskrift.\n\nI videon beskriver kanalen ett arbetsflöde där en textprompt först används för att skapa en bild av en utsmyckad mask. Den valda bilden omvandlas därefter till en strukturerad och texturerad 3D-modell. Resultatet kan exporteras som STL eller som en flerfärgad 3MF-fil; videobeskrivningen nämner en export med fyra färger.\n\nAIMIA låter användaren jämföra resultat från Meshy, Tripo och Hi3D samt diskutera Hunyuan3D. Det går också att granska geometrin i mesh-läge, justera texturupplösning och andra genereringsinställningar samt redigera modellen med bland annat planskärningar, kurvskärningar, geometrisk uppdelning och borttagning av oönskade färger.\n\nDen nya mallfunktionen ska enligt kanalen förenkla upprepade arbetsflöden genom att kombinera bild- och textinmatning med flera AI-steg. Exempel som nämns är porträttmynt, bobbleheads, cosplayhjälmar och rustningar, husdjursstatyer samt minnesänglar. Kanalens egna mallar för en cosplay-propgenerator och en generator för minnesfigurer av husdjur var fortfarande under granskning den 1 december 2026.\n\nVideon visar också hur en AI-genererad mask kan anpassas efter verkliga mått. Arbetsflödet omfattar mätning med cosplayskjutmått, jämn och ojämn skalning, kontroll av ansiktsutrymme med RefMaker, tvärsnitt och export till en slicer. Enligt beskrivningen kan vissa AI-operationer kräva krediter, kallade potions, och åtkomsten till mallskapandet rullas ut stegvis.",
+      "deep": "Kanalens beskrivning framställer AIMIA som en samlad AI-arbetsyta snarare än ett enda modelleringsverktyg. Användaren kan välja mellan flera bild- och 3D-generatorer, jämföra Meshy, Tripo och Hi3D, inspektera modellens geometri och ändra texturupplösningen innan 3D-modellen genereras och exporteras.\n\nDet konkreta maskflödet omfattar text-till-bild, bild-till-3D, texturerad modellgenerering och export i både STL- och 3MF-format. För flerfärgsarbete nämns en fyrfärgad 3MF-export samt import i slicern för kontroll av färger. Beskrivningen anger även stöd för arbete med AMS och tool changers, men ger inga uppgifter om utskriftskvalitet, tidsvinster eller oberoende testresultat.\n\nMallarna är avsedda att paketera flera steg i ett återanvändbart flöde. De exempel som listas sträcker sig från foto-till-mynt och foto-till-bobblehead till personliga cosplayhjälmar, rustningar, husdjursfigurer och minnesänglar. Kanalens två egna mallar var enligt beskrivningen fortfarande under granskning, och åtkomsten till arbetsbänken för mallskapare var inbjudningsbaserad.\n\nBeskrivningen anger att AI-operationer kan förbruka krediter och att utrullningen sker stegvis. MakerWorld uppges ha gett kanalen tidig åtkomst och testkrediter. Uppgifterna i artikeln bygger därför på kanalens beskrivning av en tidig åtkomstversion, inte på en självständig granskning.",
+      "en": {
+        "ttl": "Bambu Lab's AIMIA gets AI templates for text- and image-based 3D modeling",
+        "sum": "According to 3D Jesus, Bambu Lab's AIMIA in MakerWorld MakerLab now includes AI templates that combine text and image inputs with AI generation to create 3D models, STL files and multicolor 3MF files. The workflow is aimed at use cases such as cosplay parts and figurines.",
+        "full": "Bambu Lab's AIMIA has, according to the channel 3D Jesus, received a major update in MakerWorld MakerLab with AI templates for repeatable 3D workflows. The workspace combines multiple AI generators with mesh-editing tools, allowing users to move from text or a photo to a model intended for 3D printing.\n\nThe video description outlines a workflow in which a text prompt first generates an image of an ornate mask. The selected image is then converted into a textured 3D model. The result can be exported as an STL or as a multicolor 3MF file; the description specifically mentions a four-color export.\n\nAIMIA lets users compare results from Meshy, Tripo and Hi3D, while Hunyuan3D is also discussed. Users can inspect geometry in mesh mode, adjust texture resolution and generation settings, and edit the model using plane cuts, curve cuts, geometric splitting and stray-color removal.\n\nThe new template feature is described as a way to streamline repeated workflows by combining image and text inputs with multiple AI steps. Examples include portrait coins, bobbleheads, cosplay helmets and armor, pet statues and memorial angels. The channel's own templates for a cosplay prop generator and a pet memorial figurine generator were still under review on December 1, 2026.\n\nThe video also shows how an AI-generated mask can be adapted to real-world measurements. The workflow includes cosplay caliper measurements, uniform and non-uniform scaling, facial-clearance checks with RefMaker, cross-section inspection and slicer export. According to the description, some AI operations may require credits called potions, and access to the templates is being rolled out in stages.",
+        "deep": "The channel describes AIMIA as a combined AI workspace rather than a single modeling tool. Users can choose among multiple image and 3D generators, compare Meshy, Tripo and Hi3D, inspect model geometry and change texture resolution before generating and exporting the 3D model.\n\nThe specific mask workflow covers text-to-image generation, image-to-3D conversion, textured model generation and export in STL and 3MF formats. For multicolor work, the description mentions a four-color 3MF export and slicer import for checking colors. It also references workflows involving AMS and tool changers, but provides no claims about print quality, time savings or independent test results.\n\nThe templates are designed to package several steps into reusable workflows. Listed examples range from photo-to-coin and photo-to-bobblehead templates to personalized cosplay helmets, armor, pet figures and memorial angels. The channel's two custom templates were still under review, and access to the creator workbench was invite-only according to the description.\n\nThe description states that AI operations may consume credits and that the rollout is staged. MakerWorld is said to have provided the channel with early access and testing credits. The article therefore relies on the channel's description of an early-access version rather than an independent review."
+      },
+      "cat": "3d",
+      "date": "2026-12-01T13:01:40Z",
+      "meta": "3D Jesus | 3D Printing & Design · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=8RH5juMwYJI",
+      "img": "https://i.ytimg.com/vi/8RH5juMwYJI/hqdefault.jpg",
+      "plat": "Hunyuan3D",
+      "platformIds": [
+        "hunyuan3d"
+      ],
+      "chans": [
+        "3D Jesus | 3D Printing & Design"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "AIMIA early-access reveal & introduction"
+        },
+        {
+          "t": 95,
+          "l": "Find MakerWorld and my free 3D models"
+        },
+        {
+          "t": 183,
+          "l": "Open MakerLab & access AIMIA"
+        },
+        {
+          "t": 238,
+          "l": "AI image generation workspace"
+        },
+        {
+          "t": 276,
+          "l": "Text-to-image mask prompt & model options"
+        },
+        {
+          "t": 339,
+          "l": "AI credits, potions & generation costs"
+        },
+        {
+          "t": 366,
+          "l": "Select an image for 3D generation"
+        },
+        {
+          "t": 404,
+          "l": "Image-to-STL AI generator options"
+        },
+        {
+          "t": 439,
+          "l": "Compare Meshy, Tripo & Hi3D"
+        },
+        {
+          "t": 540,
+          "l": "Inspect mesh quality & geometry detail"
+        },
+        {
+          "t": 574,
+          "l": "Texture resolution & generate 3D model"
+        },
+        {
+          "t": 609,
+          "l": "Cosplay calipers & real-world measurements"
+        },
+        {
+          "t": 650,
+          "l": "Inspect AI mask & export color 3MF"
+        },
+        {
+          "t": 691,
+          "l": "RefMaker head measurement overview"
+        },
+        {
+          "t": 726,
+          "l": "Four-color export for AMS & toolchangers"
+        },
+        {
+          "t": 776,
+          "l": "Import 3MF into slicer & inspect colors"
+        },
+        {
+          "t": 837,
+          "l": "Scale mask using measured dimensions"
+        },
+        {
+          "t": 924,
+          "l": "Non-uniform scaling for face proportions"
+        },
+        {
+          "t": 947,
+          "l": "RefMaker STL import & helmet fit"
+        },
+        {
+          "t": 1014,
+          "l": "Cross-section view & facial clearance"
+        },
+        {
+          "t": 1045,
+          "l": "Export fitted model & verify slicer scale"
+        },
+        {
+          "t": 1078,
+          "l": "Print orientation, splitting & joining pins"
+        },
+        {
+          "t": 1102,
+          "l": "AIMIA mesh editor & scaling"
+        },
+        {
+          "t": 1132,
+          "l": "Plane cuts, flattening & geometric splits"
+        },
+        {
+          "t": 1207,
+          "l": "Curve splits & geometric coloring"
+        },
+        {
+          "t": 1224,
+          "l": "Remove stray colors & clean up mesh"
+        },
+        {
+          "t": 1282,
+          "l": "NEW AIMIA Templates reveal"
+        },
+        {
+          "t": 1355,
+          "l": "Photo-to-coin template"
+        },
+        {
+          "t": 1422,
+          "l": "Photo-to-bobblehead template"
+        },
+        {
+          "t": 1475,
+          "l": "My custom cosplay template"
+        },
+        {
+          "t": 1563,
+          "l": "Dragon helmets & space marine armor examples"
+        },
+        {
+          "t": 1649,
+          "l": "Pet memorial figurine template"
+        },
+        {
+          "t": 1699,
+          "l": "Reference photos & AI pet portrait"
+        },
+        {
+          "t": 1742,
+          "l": "Memorial angel STL & multicolor options"
+        },
+        {
+          "t": 1817,
+          "l": "Community template ideas"
+        },
+        {
+          "t": 1926,
+          "l": "Invite-only template creator workbench"
+        },
+        {
+          "t": 2009,
+          "l": "Final thoughts & closing message"
+        }
+      ],
+      "views": 2477,
+      "buzz": 61,
+      "sourceCheckedAt": "2026-12-01T19:14:35.114Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "ef1f60ab43845ada8055adae7069bfdc00c16a166e333ee88a8dc0bcb445830d",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "AIMIA",
+        "Hi3D"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "What if you could turn a text prompt or a single image into a fully textured, rigged, and animated 3D model — in under a",
+      "evidenceIds": [
+        4,
+        5,
+        14
+      ],
+      "id": "-NLwDAi6q2A",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Tripo AI samlar text-till-3D, riggning och animering i ett AI-arbetsflöde",
+      "sum": "Collin Colma beskriver hur Tripo AI omvandlar text eller en enskild bild till texturerade, riggade och animerade 3D-modeller. Genom Smart Mesh, Agentic Canvas och H3.5 Preview omfattar arbetsflödet generering, topologisk bearbetning och vidare användning i spel- och 3D-projekt.",
+      "full": "Enligt YouTube-kanalen Collin Colma samlar Tripo AI flera AI-baserade steg för 3D-produktion i samma arbetsflöde. Plattformen kan enligt beskrivningen generera 3D-modeller från text eller en enda bild, med resultat på 30–60 sekunder. Modellerna kan textureras, riggas och animeras direkt i webbläsaren.\n\nVideon fokuserar särskilt på Smart Mesh, som beskrivs som AI-baserad fyrsidig topologisk bearbetning för spelklara modeller. Tripo AI:s Agentic Canvas presenteras som ett återanvändbart, nodbaserat system för 3D-arbetsflöden. Beskrivningen nämner också H3.5 Preview, som kan skapa modeller med upp till 5 miljoner polygoner.\n\nArbetsflödet omfattar även UV-uppackning, riggning, animering och export. De angivna formaten är FBX, GLB, OBJ, USD, STL och 3MF. Plattformen har dessutom bryggor till Blender, Unity och Unreal Engine, vilket enligt kanalens genomgång gör det möjligt att föra resultaten vidare till etablerade 3D- och spelutvecklingsmiljöer.\n\nCollin Colma framhåller samtidigt begränsningar som kräver efterarbete. Beskrivningen nämner behov av modellrensning, problem med UV-sömmar och begränsningar när modellen skapas från en enda bild. Videon innehåller även en genomgång av hur krediterna används i de olika prisnivåerna Free, Starter, Pro och Max, men kanalens beskrivning varnar för att priser, funktioner och rabatter kan ändras.",
+      "deep": "Det huvudsakliga AI-arbetsflödet består av text-till-3D och bild-till-3D, följt av AI-baserad topologisk bearbetning med Smart Mesh. Därefter kan användaren enligt beskrivningen arbeta vidare med UV-uppackning, riggning och animering i webbläsaren. Agentic Canvas lägger till ett nodbaserat upplägg där arbetsflöden kan återanvändas.\n\nKanalens beskrivning anger att H3.5 Preview stöder modeller med upp till 5 miljoner polygoner, men den lämnar inga ytterligare tekniska detaljer om kvalitet, prestanda eller vilka villkor som gäller för funktionen. Den anger inte heller att resultaten fungerar felfritt i produktion; tvärtom lyfts behovet av rensning, UV-problem och begränsningar från enbildsinmatning fram som viktiga reservationer.\n\nDe konkreta användningsområden som stöds av materialet är spelutveckling, 3D-animation och export till verktyg som Blender, Unity och Unreal Engine. Beskrivningen nämner också STL och 3MF bland exportformaten, men ger ingen grund för att bedöma utskriftskvalitet eller användning i 3D-skrivare.",
+      "en": {
+        "ttl": "Tripo AI brings text-to-3D, rigging and animation into one AI workflow",
+        "sum": "According to YouTube channel Collin Colma, Tripo AI turns text or a single image into textured, rigged and animated 3D models. Smart Mesh, Agentic Canvas and H3.5 Preview cover generation, topology processing and further use in game and 3D projects.",
+        "full": "According to YouTube channel Collin Colma, Tripo AI combines several AI-based steps for 3D production in one workflow. The platform can, according to the description, generate 3D models from text or a single image, with results in 30–60 seconds. Models can be textured, rigged and animated directly in the browser.\n\nThe video focuses particularly on Smart Mesh, described as AI-based quadrilateral topology processing for game-ready models. Tripo AI’s Agentic Canvas is presented as a reusable, node-based system for 3D workflows. The description also mentions H3.5 Preview, which can create models with up to 5 million faces.\n\nThe workflow also includes UV unwrapping, rigging, animation and export. The listed formats are FBX, GLB, OBJ, USD, STL and 3MF. The platform also has bridges to Blender, Unity and Unreal Engine, which according to the channel’s description allows results to be moved into established 3D and game-development environments.\n\nCollin Colma also highlights limitations requiring additional work. The description mentions cleanup requirements, UV seam issues and limitations when a model is generated from a single image. The video also includes a breakdown of credit usage across the Free, Starter, Pro and Max plans, while the channel’s description warns that prices, features and discounts may change.",
+        "deep": "The main AI workflow consists of text-to-3D and image-to-3D generation, followed by AI-based topology processing with Smart Mesh. Users can then, according to the description, continue with UV unwrapping, rigging and animation in the browser. Agentic Canvas adds a node-based setup in which workflows can be reused.\n\nThe channel’s description states that H3.5 Preview supports models with up to 5 million faces, but provides no further technical details about quality, performance or the conditions for using the feature. It also does not support a claim that the results work flawlessly in production; instead, cleanup needs, UV issues and single-image limitations are presented as important caveats.\n\nThe concrete use cases supported by the material are game development, 3D animation and export to tools such as Blender, Unity and Unreal Engine. The description also lists STL and 3MF among the export formats, but provides no basis for assessing print quality or use with 3D printers."
+      },
+      "cat": "3d",
+      "date": "2026-12-01T12:02:17Z",
+      "meta": "Collin Colma · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=-NLwDAi6q2A",
+      "img": "https://i.ytimg.com/vi/-NLwDAi6q2A/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Collin Colma"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "Hook: Can AI Really Build 3D Models This Fast?"
+        },
+        {
+          "t": 47,
+          "l": "What Is Tripo AI? (Company, Users, Funding)"
+        },
+        {
+          "t": 136,
+          "l": "Key Features Deep Dive (Smart Mesh, Agentic Canvas, H3.5)"
+        },
+        {
+          "t": 223,
+          "l": "The Workspace & Honest Limitations"
+        },
+        {
+          "t": 292,
+          "l": "Pricing Breakdown (Free, Starter, Pro, Max — Real Credit Math)"
+        },
+        {
+          "t": 376,
+          "l": "Final Verdict + 60% OFF Deal"
+        }
+      ],
+      "views": 408,
+      "buzz": 51,
+      "sourceCheckedAt": "2026-12-01T19:14:35.114Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "c68c2e8916b1fc54fb90b6199deb7ced0be7784afe60ad92bb1f2b964a7bb682",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Tripo AI"
+      ]
+    },
     {
       "editorialStatus": "approved",
       "aiEvidence": "On November 30, Tencent announced Hy3D 3.6, an AI model for generating 3D assets. Tencent says it produces cleaner surfaces, better-defined parts and richer fine",
@@ -484,6 +793,97 @@
         "DiffSinger",
         "Riffusion",
         "AudioGen"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "In this AI filmmaking tutorial, I'll show you how to create your own studio-quality anime from scratch, without needing to know how to draw or",
+      "evidenceIds": [
+        2,
+        6,
+        9
+      ],
+      "id": "olw4phYFtKY",
+      "tag": "vid",
+      "lab": "Film",
+      "ico": "🎬",
+      "ttl": "Så skapar du studioanimerad anime med AI",
+      "sum": "Jack Vs. AI beskriver ett arbetsflöde för att skapa en kort animefilm med konsekventa figurer, röster och miljöer genom Seedance 2.5, Seedream 5 Pro och ElevenLabs Flows.",
+      "full": "I videobeskrivningen från Jack Vs. AI presenteras ett AI-baserat arbetsflöde för att skapa en animekortfilm från grunden. Enligt kanalen kräver processen varken kunskaper i teckning eller animering och bygger på att figurer, röster och miljöer först görs konsekventa innan materialet sammanställs till en filmisk produktion.\n\nArbetsflödet använder Seedance 2.5 för filmiska sekvenser med flera bildutsnitt och Seedream 5 Pro för att skapa animefigurer, platser och rekvisita. Beskrivningen anger också att ElevenLabs Flows används för att skapa och upprätthålla konsekventa karaktärsröster över flera scener.\n\nJack Vs. AI uppger att guiden även tar upp hur fel i AI-genererat videomaterial kan korrigeras utan att onödigt många krediter förbrukas. Därutöver nämns redigering, ljuddesign och återskapandet av en retroestetik från 1980-talets anime som delar av arbetsflödet.\n\nBeskrivningen listar även Claude bland verktygen. Den specificerar däremot inte hur verktyget används i processen eller vilka tekniska begränsningar som gäller för de olika modellerna.",
+      "deep": "De konkreta delarna i det beskrivna arbetsflödet är konsekvens mellan scener och återanvändning av samma visuella och ljudmässiga identitet. Kanalen nämner särskilt figurer, platser och rekvisita som element som ska hållas konsekventa, samt röster som ska låta sammanhängande över flera scener.\n\nSeedance 2.5 kopplas uttryckligen till generering av filmiska sekvenser med flera bildutsnitt. ElevenLabs Flows kopplas till skapandet av anime och till konsekventa karaktärsröster, medan Seedream 5 Pro nämns i samband med visuellt material för figurer, miljöer och rekvisita.\n\nKällan beskriver också ett kostnadsmedvetet korrigeringsmoment: misstag i videogenereringen ska kunna rättas utan att krediter slösas bort. Den anger inte vilka feltyper som behandlas eller exakt vilka metoder som används. Retroinspirerade visuella effekter, professionell redigering och ljuddesign nämns som kompletterande delar, men inga ytterligare specifikationer anges.",
+      "en": {
+        "ttl": "How to create studio-quality anime with AI",
+        "sum": "Jack Vs. AI presents a workflow for creating an anime short film with consistent characters, voices and environments using Seedance 2.5, Seedream 5 Pro and ElevenLabs Flows.",
+        "full": "In the video description from Jack Vs. AI, the channel presents an AI-based workflow for creating an anime short film from scratch. According to the channel, the process does not require drawing or animation skills and is based on making characters, voices and environments consistent before assembling them into a cinematic production.\n\nThe workflow uses Seedance 2.5 for cinematic multi-shot sequences and Seedream 5 Pro for creating anime characters, locations and props. The description also states that ElevenLabs Flows is used to create and maintain consistent character voices across multiple scenes.\n\nJack Vs. AI says the guide also covers correcting mistakes in AI-generated video without wasting unnecessary credits. Editing, sound design and recreating a retro 1980s anime aesthetic are also listed as parts of the workflow.\n\nThe description additionally lists Claude among the tools. However, it does not specify how the tool is used or what technical limitations apply to the different models.",
+        "deep": "The concrete elements in the described workflow are consistency between scenes and reuse of the same visual and audio identity. The channel specifically mentions characters, locations and props that should remain consistent, as well as voices that should sound coherent across multiple scenes.\n\nSeedance 2.5 is explicitly linked to generating cinematic multi-shot sequences. ElevenLabs Flows is linked to creating anime and consistent character voices, while Seedream 5 Pro is mentioned in connection with visual material for characters, environments and props.\n\nThe source also describes a cost-conscious correction step: mistakes in video generation should be fixable without wasting credits. It does not state which types of errors are covered or exactly which methods are used. Retro-inspired visual effects, professional editing and sound design are mentioned as additional components, but no further specifications are provided."
+      },
+      "cat": "film",
+      "date": "2026-11-30T17:20:54Z",
+      "meta": "Jack Vs. AI · 2026-11-30",
+      "url": "https://www.youtube.com/watch?v=olw4phYFtKY",
+      "img": "https://i.ytimg.com/vi/olw4phYFtKY/hqdefault.jpg",
+      "plat": "Seedance 2.5",
+      "platformIds": [
+        "seedance-2-5"
+      ],
+      "chans": [
+        "Jack Vs. AI"
+      ],
+      "parts": [],
+      "views": 13937,
+      "buzz": 70,
+      "sourceCheckedAt": "2026-12-01T19:14:35.114Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "3e180559d7b01cb35e90fb6bc605cbae0f573de33cae901fe06da7713e9fa0e2",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Seedream 5 Pro",
+        "ElevenLabs Flows",
+        "Claude"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "I made this 3D model with one sentence (Tripo Agentic Canvas) #Shorts Create 3D models with AI and bring your ideas to life. In this",
+      "evidenceIds": [
+        0,
+        1
+      ],
+      "id": "zovKlhykUks",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Jag skapade en 3D-modell med en enda mening i Tripo Agentic Canvas",
+      "sum": "Kanalen Cracked intelligence visar hur Tripo Agentic Canvas kan omvandla ett textbaserat koncept till en texturerad 3D-tillgång.",
+      "full": "Kanalen Cracked intelligence beskriver ett arbetsflöde där Tripo Agentic Canvas används för att skapa 3D-modeller med AI. Utgångspunkten är en enda mening, som enligt videobeskrivningen kan omvandlas till en 3D-tillgång med textur.\n\nBeskrivningen framställer verktyget som ett sätt att förverkliga idéer genom att omvandla koncept till texturerade 3D-modeller. Den anger däremot inte vilken mening som användes, vilken modell som skapades, hur lång processen tog eller vilka exportformat och redigeringsmöjligheter som ingår.\n\nVideon är publicerad av Cracked intelligence och beskrivningen ger inte stöd för en oberoende utvärdering av kvalitet, precision eller användbarhet. Den visar ett exempel på ett AI-baserat arbetsflöde för att skapa 3D-tillgångar, men innehåller inga uppgifter om modellens tekniska prestanda eller begränsningar.",
+      "deep": "Det centrala i beskrivningen är Tripo Agentic Canvas för text-till-3D: ett koncept anges i naturligt språk och resultatet beskrivs som en texturerad 3D-tillgång. Formuleringen stöder att kanalen utforskar verktygets arbetsflöde, men inte att alla typer av objekt kan skapas eller att resultatet är färdigt för ett visst produktionssystem.\n\nBeskrivningen nämner också Blender i hashtaggarna, men anger inte hur Blender används i arbetsflödet. Därför går det inte att slå fast att Tripo Agentic Canvas exporterar direkt till Blender eller att någon särskild efterbearbetning genomförs.\n\nVideobeskrivningen innehåller dessutom ett tidsbegränsat Black Friday-erbjudande och en hänvisningskod. Det är ett kommersiellt inslag och tillför inga belagda uppgifter om själva AI-funktionen.",
+      "en": {
+        "ttl": "I made a 3D model with one sentence in Tripo Agentic Canvas",
+        "sum": "The channel Cracked intelligence shows how Tripo Agentic Canvas can turn a text-based concept into a textured 3D asset.",
+        "full": "The channel Cracked intelligence describes an AI workflow in which Tripo Agentic Canvas is used to create 3D models. The starting point is a single sentence, which the video description says can be transformed into a textured 3D asset.\n\nThe description presents the tool as a way to bring ideas to life by converting concepts into textured 3D models. It does not state which sentence was used, what model was created, how long the process took, or which export formats and editing options are available.\n\nThe video was published by Cracked intelligence, and the description does not support an independent evaluation of quality, accuracy, or usefulness. It provides an example of an AI-based workflow for creating 3D assets, but includes no information about technical performance or limitations.",
+        "deep": "The key detail is Tripo Agentic Canvas for text-to-3D: a concept is provided in natural language and the result is described as a textured 3D asset. This supports the claim that the channel is exploring the tool’s workflow, but not that every type of object can be created or that the result is production-ready for a particular system.\n\nThe description also mentions Blender in its hashtags, but does not explain how Blender is used. It therefore does not support a claim that Tripo Agentic Canvas exports directly to Blender or that any specific post-processing is performed.\n\nThe description additionally contains a time-limited Black Friday offer and a referral code. These are commercial elements and provide no supported information about the AI function itself."
+      },
+      "cat": "3d",
+      "date": "2026-11-30T13:29:54Z",
+      "meta": "Cracked intelligence · 2026-11-30",
+      "url": "https://www.youtube.com/watch?v=zovKlhykUks",
+      "img": "https://i.ytimg.com/vi/zovKlhykUks/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Cracked intelligence"
+      ],
+      "parts": [],
+      "views": 24,
+      "buzz": 37,
+      "sourceCheckedAt": "2026-12-01T19:14:35.114Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "26d1787d4808e6d996665174503ba98053cff511de260f2e3c9df70e58d02144",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Tripo Agentic Canvas"
       ]
     },
     {
@@ -52044,7 +52444,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCSpFnDQr88xCZ80N-X7t0nQ",
       "uploadsPlaylist": "UUSpFnDQr88xCZ80N-X7t0nQ",
@@ -52064,7 +52464,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC6P24bhhCmMPOcujA9PKPTA",
       "uploadsPlaylist": "UU6P24bhhCmMPOcujA9PKPTA",
@@ -52084,7 +52484,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCbvIIQc5Jo9-jIXnkPe03oA",
       "uploadsPlaylist": "UUbvIIQc5Jo9-jIXnkPe03oA",
@@ -52104,7 +52504,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCc0D1yh3TGE8dJSLm9VmEdg",
       "uploadsPlaylist": "UUc0D1yh3TGE8dJSLm9VmEdg",
@@ -52124,7 +52524,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC3DkFux8Iv-aYnTRWzwaiBA",
       "uploadsPlaylist": "UU3DkFux8Iv-aYnTRWzwaiBA",
@@ -52144,7 +52544,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5bp5_6h-ZxkBz6S_33ZUVg",
       "uploadsPlaylist": "UU5bp5_6h-ZxkBz6S_33ZUVg",
@@ -52164,7 +52564,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC_43mQmHwHPTBBqImFrWU3Q",
       "uploadsPlaylist": "UU_43mQmHwHPTBBqImFrWU3Q",
@@ -52184,7 +52584,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCOKHwx1VCdgnxwbjyb9Iu1g",
       "uploadsPlaylist": "UUOKHwx1VCdgnxwbjyb9Iu1g",
@@ -52204,7 +52604,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCGSJevmBuDyxjLLOBNaYMGA",
       "uploadsPlaylist": "UUGSJevmBuDyxjLLOBNaYMGA",
@@ -52224,7 +52624,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCWWybvw9jnpOdJq_6wTHryA",
       "uploadsPlaylist": "UUWWybvw9jnpOdJq_6wTHryA",
@@ -52244,7 +52644,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCdcemy56JtVTrsFIOoqvV8g",
       "uploadsPlaylist": "UUdcemy56JtVTrsFIOoqvV8g",
@@ -52264,7 +52664,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCpyUGZeMUtOvt57UACw3H2g",
       "uploadsPlaylist": "UUpyUGZeMUtOvt57UACw3H2g",
@@ -52284,7 +52684,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCIcCXe3iWo6lq-iWKV40Oug",
       "uploadsPlaylist": "UUIcCXe3iWo6lq-iWKV40Oug",
@@ -52304,7 +52704,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC9Tyxi96fEu0ho4mlxOEdOQ",
       "uploadsPlaylist": "UU9Tyxi96fEu0ho4mlxOEdOQ",
@@ -52324,7 +52724,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UChpleBmo18P08aKCIgti38g",
       "uploadsPlaylist": "UUhpleBmo18P08aKCIgti38g",
@@ -52344,7 +52744,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5Wz4fFacYuON6IKbhSa7Zw",
       "uploadsPlaylist": "UU5Wz4fFacYuON6IKbhSa7Zw",
@@ -52364,7 +52764,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UClnFtyUEaxQOCd1s5NKYGFA",
       "uploadsPlaylist": "UUlnFtyUEaxQOCd1s5NKYGFA",
@@ -52384,7 +52784,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCCKx8mAHiFus-XYQLy_WnaA",
       "uploadsPlaylist": "UUCKx8mAHiFus-XYQLy_WnaA",
@@ -52404,7 +52804,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCBJycsmduvYEL83R_U4JriQ",
       "uploadsPlaylist": "UUBJycsmduvYEL83R_U4JriQ",
@@ -52424,7 +52824,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
       "uploadsPlaylist": "UUXuqSBlHAE6Xw-yeJA0Tunw",
@@ -52444,7 +52844,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw",
       "uploadsPlaylist": "UUVYamHliCI9rw1tHR1xbkfw",
@@ -52464,7 +52864,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCO2x-p9gg9TLKneXlibGR7w",
       "uploadsPlaylist": "UUO2x-p9gg9TLKneXlibGR7w",
@@ -52484,7 +52884,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "uploadsPlaylist": "UUIgnGlGkVRhd4qNFcEwLL4A",
@@ -52504,7 +52904,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCED3hlYdD0SlCff7jJ8tF3Q",
       "uploadsPlaylist": "UUED3hlYdD0SlCff7jJ8tF3Q",
@@ -52524,7 +52924,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC_RovKmk0OCbuZjA8f08opw",
       "uploadsPlaylist": "UU_RovKmk0OCbuZjA8f08opw",
@@ -52544,7 +52944,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCqWZ4KJCEanRytZtqKk0I_w",
       "uploadsPlaylist": "UUqWZ4KJCEanRytZtqKk0I_w",
@@ -52564,7 +52964,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCwSozl89jl2zUDzQ4jGJD3g",
       "uploadsPlaylist": "UUwSozl89jl2zUDzQ4jGJD3g",
@@ -52584,7 +52984,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC9Ryt3XOGYBoAJVsBHNGDzA",
       "uploadsPlaylist": "UU9Ryt3XOGYBoAJVsBHNGDzA",
@@ -52604,7 +53004,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCHhYXsLBEVVnbvsq57n1MTQ",
       "uploadsPlaylist": "UUHhYXsLBEVVnbvsq57n1MTQ",
@@ -52624,7 +53024,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
       "uploadsPlaylist": "UUNJ1Ymd5yFuUPtn21xtRbbw",
@@ -52644,7 +53044,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCMrvLMUITAImCHMOhX88PYQ",
       "uploadsPlaylist": "UUMrvLMUITAImCHMOhX88PYQ",
@@ -52664,7 +53064,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNMK68M-Al4hRUcew07TnUA",
       "uploadsPlaylist": "UUNMK68M-Al4hRUcew07TnUA",
@@ -52684,7 +53084,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCGKjGGjdl-GzEcFPf1EQwqw",
       "uploadsPlaylist": "UUGKjGGjdl-GzEcFPf1EQwqw",
@@ -52704,7 +53104,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCzsd4-oyHhNbAXfceOQ5HTw",
       "uploadsPlaylist": "UUzsd4-oyHhNbAXfceOQ5HTw",
@@ -52724,7 +53124,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg",
       "uploadsPlaylist": "UUbfYPyITQ-7l4upoX8nvctg",
@@ -52734,75 +53134,75 @@
   ],
   "categoryChecks": {
     "foto": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 1
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-01T04:41:10.864Z",
+    "calculatedAt": "2026-12-01T19:14:35.114Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 1.9438236247247904,
-      "mai-image-2-6": 0.583105537493754,
+      "chatgpt-images-2-0": 1.8305156161982625,
+      "mai-image-2-6": 0.5491155569349148,
       "midjourney-v8-2": 0,
       "runway-gen-4-5": 0,
       "google-veo-3-1": 0,
-      "flux-2": 0.0582239492064607,
-      "elevenlabs": 3.9367279466575162,
+      "flux-2": 0.054829999442079225,
+      "elevenlabs": 3.7072509518969214,
       "elevenmusic": 0,
-      "heygen": 0.08188092385506372,
+      "heygen": 0.07710797825428008,
       "kling-3-0": 0,
       "freepik-ai": 0,
-      "adobe-firefly": 0.14782218906347183,
+      "adobe-firefly": 0.1392054413062336,
       "leonardo-ai": 0,
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 6.814655664612804,
+      "higgsfield": 6.417420518208704,
       "krea-ai": 0,
-      "spline-ai": 0.12589124792555137,
+      "spline-ai": 0.11855288326534039,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.5245499889792865,
+      "meshy-ai": 0.49397328753999303,
       "magnific-ai": 0,
-      "seedance-2-5": 3.664855244663837,
-      "ideogram-v3": 1.3244312059690184,
+      "seedance-2-5": 4.349896819169143,
+      "ideogram-v3": 1.247228387529159,
       "wan-2-7": 0,
-      "wan-3-0": 0.6316139645006426,
+      "wan-3-0": 0.5947963646089622,
       "nano-banana-pro": 0,
-      "nano-banana-2": 0.5388309476264248,
-      "seedream-4": 1.0438449678774346,
+      "nano-banana-2": 0.5074217905241922,
+      "seedream-4": 0.9829978863746693,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.6779222863157894,
-      "hunyuan3d": 0.7704162898786802,
+      "tripo-3-1": 0.6384053140858278,
+      "hunyuan3d": 1.700190129721978,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
@@ -52810,11 +53210,11 @@
       "vidu-q3": 0,
       "ltx-2": 0,
       "luma-genie": 0,
-      "hitem3d": 0.2865489927517944,
+      "hitem3d": 0.2698456790863968,
       "stable-audio-3-0": 0,
       "synthesia": 0,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.22582103202195575,
+      "gemini-omni-flash": 0.21265763021103484,
       "luma-agents": 0
     }
   },
@@ -52852,8 +53252,8 @@
   },
   "newsUpdate": {
     "status": "success",
-    "attemptedAt": "2026-12-01T04:41:10.864Z",
-    "completedAt": "2026-12-01T04:43:05.285Z"
+    "attemptedAt": "2026-12-01T19:14:35.114Z",
+    "completedAt": "2026-12-01T19:15:45.826Z"
   },
   "profileAudit": {
     "completedAt": "2026-11-25T05:41:36.300Z",

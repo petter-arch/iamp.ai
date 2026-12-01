@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-01T04:41:10.864Z",
+  "startedAt": "2026-12-01T19:14:35.114Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "checkedAt": "2026-12-01T19:14:35.114Z",
       "found": 1
     }
   },
-  "apiCalls": 18,
-  "cacheHits": 165,
+  "apiCalls": 9,
+  "cacheHits": 162,
   "rssChannels": 35,
   "selection": {
-    "fetched": 179,
-    "relevant": 47,
-    "supported": 38
+    "fetched": 166,
+    "relevant": 37,
+    "supported": 28
   },
   "rejected": [
     {
@@ -136,43 +136,13 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "9eTN1rlhWLE",
+      "title": "Kling AI 4.0 is here 🔥 New version, new possibilities #KlingAI #KlingAI40 #viral #AIVideo #techvideo",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "RdDUBGOm_30",
       "title": "ChatGPT AI Photo Editing 😱🔥 New Viral Photo Editing Prompt | ChatGPT AI Editing #shorts #trending",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "QBe_WYUKATM",
-      "title": "Happy New Year 2027 Photo Editing 🔥 #shorts #edit",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "HNs0sDH_9fI",
-      "title": "Happy New Year 2027 Ai Photo Edit ❤️💫 | Chatgpt New Photo Prompt #viral #shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "xrVH-P-K4JE",
-      "title": "😱 Trending Ghost Bride Ai Video Editing | Ghost Bride Viral Video | #ghost #trendingvideo ",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "5Qtm1quIhAE",
-      "title": "Happy New Year 2027 Photo Prompt ❤️💫 | Chatgpt New Ai Photo Editing #viral​ #shorts​",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "OM9Fgi_-V10",
-      "title": "😱 Google Gemini Photo Editing 🔥 |Viral AI Photo Editing Prompts |Gemini AI Editing Tutorial #shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "GFxHjrYwoFk",
-      "title": "They built cyborg cockroaches with built-in AI...",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "SxfddTb8nz8",
-      "title": "Google's New AI Filmmaking Tool Is Insane!",
       "stage": "insufficient-article-source"
     },
     {
@@ -186,34 +156,39 @@
       ]
     },
     {
-      "video": "okomIAC-P24",
-      "title": "AI 3D 모델 생성, 언리얼 임포트부터 리깅까지 검증",
+      "video": "QBe_WYUKATM",
+      "title": "Happy New Year 2027 Photo Editing 🔥 #shorts #edit",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "Cp-updz7uEI",
-      "title": "Чи створить AI якісну 3D модель? Показую всі можливості Tripo3D",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1,
-        8,
-        15
-      ]
+      "video": "HNs0sDH_9fI",
+      "title": "Happy New Year 2027 Ai Photo Edit ❤️💫 | Chatgpt New Photo Prompt #viral #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "OM9Fgi_-V10",
+      "title": "😱 Google Gemini Photo Editing 🔥 |Viral AI Photo Editing Prompts |Gemini AI Editing Tutorial #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "9-iMzvzNkZw",
+      "title": "How to Create Cinematic AI Motocross Videos | AI Filmmaking Tutorial for Beginners",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 11,
-  "completedAt": "2026-12-01T04:43:05.285Z",
+  "accepted": 5,
+  "completedAt": "2026-12-01T19:15:45.826Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 18,
+    "runRequests": 9,
     "blockedBy": null,
     "day": {
-      "requests": 18,
-      "reservedMicrousd": 220496
+      "requests": 27,
+      "reservedMicrousd": 340485
     },
     "month": {
-      "requests": 18,
-      "reservedMicrousd": 220496
+      "requests": 27,
+      "reservedMicrousd": 340485
     },
     "limits": {
       "dayMicrousd": 500000,
