@@ -1,6 +1,614 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "On November 30, Tencent announced Hy3D 3.6, an AI model for generating 3D assets. Tencent says it produces cleaner surfaces, better-defined parts and richer fine",
+    "evidenceIds": [
+      1
+    ],
+    "id": "RVHjNYwiKm0",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tencent Hy3D 3.6 ska skapa mer användbara 3D-modeller för konstnärer",
+    "sum": "FUTURMINT beskriver Tencent Hy3D 3.6 som en AI-modell för generering av 3D-tillgångar. Enligt Tencent ger modellen renare ytor, tydligare delar och rikare fin detalj, men kanalens beskrivning betonar att uppgifterna bör bedömas mot egna referensbilder eftersom de redovisade blindtesterna är Tencent egna.",
+    "full": "FUTURMINT lyfter Tencent Hy3D 3.6 som en AI-utveckling med fokus på professionell generering av 3D-tillgångar. Enligt kanalens beskrivning meddelade Tencent lanseringen den 30 november och uppger att modellen ska kunna skapa 3D-modeller med renare ytor, bättre definierade delar och rikare fin detalj.\n\nModellen är enligt beskrivningen tillgänglig via ett API på Tencent Cloud TokenHub. Det gör den relevant för arbetsflöden där AI-genererade 3D-tillgångar behöver nås programmatiskt, även om källmaterialet inte beskriver API:ets funktioner, begränsningar eller hur modellerna exporteras.\n\nTencent uppger också att Hy3D 3.6 överträffade jämförbara modeller i blindtester med hundratals professionella 3D-konstnärer. FUTURMINT klargör att detta är Tencents egna tester och att detaljerna inte har granskats i beskrivningen. Därför presenteras resultaten som ett företags påstående, inte som ett oberoende test.\n\nKanalens slutsats är att användare bör bedöma modellen mot sitt eget referensmaterial. Beskrivningen innehåller inga verifierade uppgifter om exakt noggrannhet, kompatibilitet med specifika produktionsverktyg, licensvillkor eller vilka typer av objekt som fungerar bäst.",
+    "deep": "Det centrala användningsfallet är att generera 3D-tillgångar som kan vara användbara för konstnärer, med särskild tonvikt på ytkvalitet, deldefinition och fin detalj. Källan säger däremot inte hur modellen hanterar topologi, texturer, riggning, material eller efterbearbetning, så sådana egenskaper kan inte tillskrivas Hy3D 3.6.\n\nDen angivna åtkomstvägen är ett API på Tencent Cloud TokenHub. Källan nämner inte pris, åtkomstnivåer, indataformat, utdataformat eller tillgänglighet i olika regioner. Den anger inte heller något separat produktlanseringsdatum utöver att Tencent meddelade modellen den 30 november.\n\nFUTURMINT beskriver bedömningen som något som bör göras med egna referensbilder. Det är en viktig begränsning eftersom Tencents jämförelse med andra modeller bygger på egna blindtester, medan testupplägg och fullständiga resultat saknas i det tillhandahållna materialet.",
+    "en": {
+      "ttl": "Tencent Hy3D 3.6 aims to create more usable 3D models for artists",
+      "sum": "FUTURMINT describes Tencent Hy3D 3.6 as an AI model for generating 3D assets. According to Tencent, it produces cleaner surfaces, better-defined parts and richer fine detail, but the channel notes that the claims should be assessed against users' own reference images because the reported blind tests were conducted by Tencent.",
+      "full": "FUTURMINT presents Tencent Hy3D 3.6 as an AI development focused on professional 3D asset generation. According to the channel description, Tencent announced the model on November 30 and says it can create 3D models with cleaner surfaces, better-defined parts and richer fine detail.\n\nThe model is described as available through an API on Tencent Cloud TokenHub. This makes it relevant to workflows where AI-generated 3D assets need to be accessed programmatically, although the source does not describe the API's features, limitations or export options.\n\nTencent also claims that Hy3D 3.6 outperformed comparable models in blind tests involving hundreds of professional 3D artists. FUTURMINT makes clear that these were Tencent's own tests and that the details have not been reviewed in the description. The results are therefore presented as a company claim, not an independent test.\n\nThe channel's conclusion is that users should evaluate the model against their own reference material. The supplied description provides no verified information about exact accuracy, compatibility with specific production tools, licensing terms or which types of objects perform best.",
+      "deep": "The main use case is generating 3D assets that may be useful to artists, with particular emphasis on surface quality, part definition and fine detail. The source does not say how the model handles topology, textures, rigging, materials or post-processing, so those capabilities cannot be attributed to Hy3D 3.6.\n\nThe stated access route is an API on Tencent Cloud TokenHub. The source does not mention pricing, access levels, input formats, output formats or regional availability. It also does not give a separate product release date beyond stating that Tencent announced the model on November 30.\n\nFUTURMINT frames evaluation as something users should conduct with their own reference images. This limitation matters because Tencent's comparison with other models is based on its own blind tests, while the test design and complete results are absent from the supplied material."
+    },
+    "cat": "3d",
+    "date": "2026-12-01T04:10:58Z",
+    "meta": "FUTURMINT · 2026-12-01",
+    "url": "https://www.youtube.com/watch?v=RVHjNYwiKm0",
+    "img": "https://i.ytimg.com/vi/RVHjNYwiKm0/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "FUTURMINT"
+    ],
+    "parts": [],
+    "views": 0,
+    "buzz": 20,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "8ff24f029115a6c5b03583ce8c66042ce3c5a774aa0e5b72271ee7bb6ece346e",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tencent Hy3D 3.6"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "What if you typed one prompt, and an AI handed you back not one 3D model, but two? Meshy 7.5 — fully available to all",
+    "evidenceIds": [
+      1,
+      2,
+      14
+    ],
+    "id": "qtQhigvOkKI",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Meshy 7.5 skapar två 3D-modeller från en prompt",
+    "sum": "FocusForge AI beskriver hur Meshy 7.5 genererar en detaljrik högpoly-modell och en spelanpassad lågpoly-modell i samma körning, med en normalmap bakad från högpoly-ytan. Kanalen redovisar samtidigt att videons gränssnitt och resultat är simulerade och att alla prestandasiffror kommer från Meshy och inte är oberoende verifierade.",
+    "full": "FocusForge AI beskriver Meshy 7.5 som ett arbetsflöde för text-till-3D där en enda prompt ger två tillgångar: en högpoly-modell med full detalj och en spelanpassad lågpoly-modell. Lågpoly-versionen ska enligt kanalens beskrivning ha omkring 2 procent av högpoly-modellens polygonantal, vilket motsvarar ungefär 50 gånger färre polygoner. En normalmap bakas från högpoly-ytan för att bevara ett liknande visuellt intryck utan en separat retopologi- eller städningsprocess.\n\nVideon går igenom funktionen Add Low-Poly och de två nivåerna More Faces och Fewer Faces. Den tar också upp Meshy 7.5:s nya UV-upplägg samt påstådd textåtergivning i 3D. Ett exempel som nämns är Pawprint Frieze, en spelbar webbläsarscen med 231 tillgångar, men beskrivningen ger inte tillräckligt underlag för att bedöma kvaliteten på scenen oberoende.\n\nEnligt kanalens uppgifter är Meshy 7.5 fullt tillgängligt för registrerade användare från den 27 november 2026. Prissättningen beskrivs som planer från gratisnivå, där en modell kostar 40 krediter och Add Low-Poly ytterligare 10 krediter per generering. Videon nämner också en uppskattning på omkring 80 cent per modell på Pro, men markerar att detta är kanalens beräkning utifrån kreditpriset och inte Meshys egen prisuppgift.\n\nDet finns tydliga begränsningar i underlaget. Kanalens gränssnitt och 3D-scener är simulerade och inte en liveinspelning. De angivna mätvärdena för UV-förvrängning, textåtergivning och jämförelser med Hi3D 3.0 och Tripo 3.1 kommer från Meshy och har inte verifierats oberoende. FocusForge AI påpekar dessutom att jämförelsen med Hi3D inte omfattar Tencent Hy3D 3.6, som enligt beskrivningen kom dagen efter Meshy 7.5 blev fullt tillgängligt.",
+    "deep": "Den centrala förändringen i det beskrivna arbetsflödet är att lågpoly-outputen skapas samtidigt som högpoly-versionen, i stället för att användaren först måste generera en detaljrik modell och därefter genomföra retopologi. Den lågpoly-modell som beskrivs är avsedd för spel och kompletteras med en normalmap från högpoly-ytan, vilket ska flytta mycket av den visuella detaljen till texturdata.\n\nFocusForge AI återger Meshys egna benchmarkvärden för UV-arbetet: vinkel 1,007, area 1,035, stretch 1,000 och 74,5 procent texturutrymme. Videon anger också 99,9 procent läsbar text i 3D. Dessa siffror ska inte läsas som oberoende testresultat, eftersom beskrivningen uttryckligen säger att de kommer från Meshy. Hi3D-jämförelsen är dessutom tidskänslig enligt kanalen, eftersom den inte inkluderar Tencent Hy3D 3.6.\n\nKanalens beskrivning anger inte detaljer om modellernas filformat, polygonantal i absoluta tal, exportbegränsningar eller hur resultaten fungerar i olika spelmotorer. Sådana egenskaper går därför inte att fastställa från videobeskrivningen.",
+    "en": {
+      "ttl": "Meshy 7.5 creates two 3D models from one prompt",
+      "sum": "FocusForge AI describes how Meshy 7.5 generates a detailed high-poly model and a game-ready low-poly model in one pass, with a normal map baked from the high-poly surface. The channel also states that the video's interface and scenes are simulated and that all performance figures come from Meshy rather than independent testing.",
+      "full": "FocusForge AI describes Meshy 7.5 as a text-to-3D workflow in which one prompt produces two assets: a full-detail high-poly model and a game-ready low-poly model. According to the channel's description, the low-poly version has about 2 percent of the high-poly model's polygon count, or roughly 50 times fewer polygons. A normal map is baked from the high-poly surface to preserve a similar visual appearance without a separate retopology or cleanup pass.\n\nThe video covers the Add Low-Poly function and its More Faces and Fewer Faces tiers. It also discusses Meshy 7.5's new UV workflow and claimed readable text in 3D. One cited example is Pawprint Frieze, a playable browser scene with 231 assets, although the description does not provide enough evidence to assess that scene independently.\n\nAccording to the channel, Meshy 7.5 became fully available to registered users on 27 November 2026. Pricing is described as plans starting from a free tier, with 40 credits per model and an additional 10 credits per generation for Add Low-Poly. The video also mentions an estimate of about 80 cents per model on Pro, but identifies this as the channel's calculation from credit pricing rather than Meshy's own price statement.\n\nThe source includes important limitations. The channel says its interface and 3D scenes are simulated rather than live recordings. The stated measurements for UV distortion, text recovery and comparisons with Hi3D 3.0 and Tripo 3.1 come from Meshy and have not been independently verified. FocusForge AI also notes that the Hi3D comparison does not include Tencent Hy3D 3.6, which the description says arrived the day after Meshy 7.5 became fully available.",
+      "deep": "The main workflow change described is that the low-poly output is created alongside the high-poly version instead of requiring the user to generate a detailed model and then perform retopology. The described low-poly model is intended for games and is paired with a normal map derived from the high-poly surface, moving much of the visual detail into texture data.\n\nFocusForge AI reports Meshy's own UV benchmark figures: angle 1.007, area 1.035, stretch 1.000 and 74.5 percent texture space, as well as 99.9 percent readable text in 3D. These figures should not be treated as independent test results because the description explicitly attributes them to Meshy. The Hi3D comparison is also time-sensitive because, according to the channel, it does not include Tencent Hy3D 3.6.\n\nThe description does not specify file formats, absolute polygon counts, export restrictions or how the results perform in different game engines. Those characteristics therefore cannot be established from the video description."
+    },
+    "cat": "3d",
+    "date": "2026-12-01T03:00:26Z",
+    "meta": "FocusForge AI · 2026-12-01",
+    "url": "https://www.youtube.com/watch?v=qtQhigvOkKI",
+    "img": "https://i.ytimg.com/vi/qtQhigvOkKI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "FocusForge AI"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "The Hook: One Prompt, Two 3D Models"
+      },
+      {
+        "t": 71,
+        "l": "What Is Meshy 7.5?"
+      },
+      {
+        "t": 159,
+        "l": "Add Low-Poly: Two Models, One Generation"
+      },
+      {
+        "t": 254,
+        "l": "UV Unwrapping & Readable Text"
+      },
+      {
+        "t": 348,
+        "l": "The Pawprint Frieze & How It Works"
+      },
+      {
+        "t": 441,
+        "l": "Pricing: What a Model Really Costs"
+      },
+      {
+        "t": 525,
+        "l": "The Honest Catches"
+      },
+      {
+        "t": 618,
+        "l": "Recap & Verdict"
+      }
+    ],
+    "views": 2,
+    "buzz": 26,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "0022aa967b465e5fc2d3824a04e58db6aa7cc21e0baa08b10bc9fbbe65508340",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Meshy 7.5"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Learn about Meshy in 2026 through an honest review of its AI 3D model generation, text-to-3D and image-to-3D tools, texturing features, and capabilities for creating",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "lKSDHtfh5XU",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "WebCraft granskar Meshy för AI-generering av 3D-modeller",
+    "sum": "WebCraft beskriver Meshy som ett AI-verktyg för text-till-3D, bild-till-3D och texturering. Granskningen riktar sig till 3D-konstnärer, spelutvecklare, designers och nybörjare som vill skapa 3D-tillgångar för spel, animationer och digitala projekt.",
+    "full": "WebCraft presenterar Meshy som en AI-baserad plattform för att skapa 3D-modeller och andra digitala tillgångar. Kanalens genomgång fokuserar på hur verktyget arbetar med text-till-3D och bild-till-3D, samt på de textureringsfunktioner som ingår i arbetsflödet.\n\nEn central del av beskrivningen är möjligheten att generera 3D-modeller från textbeskrivningar eller bilder. Det innebär enligt WebCraft att användaren kan börja med antingen en verbal idé eller ett visuellt underlag och använda Meshy för att ta fram ett 3D-objekt. Beskrivningen specificerar inte vilka filformat, modellbegränsningar eller kvalitetsnivåer som stöds.\n\nWebCraft riktar sig till flera användargrupper: 3D-konstnärer, spelutvecklare, designers och nybörjare. Användningsområdena som nämns är skapande av tillgångar för spel, animationer och andra digitala projekt. Kanalens vinkel är därmed ett AI-drivet arbetsflöde för 3D-produktion, snarare än traditionell manuell modellering.\n\nVideon beskrivs som en ärlig granskning av Meshys möjligheter och kapacitet. Den tillgängliga informationen anger dock inte något slutligt omdöme, jämförelser med andra plattformar eller resultat från ett oberoende test. Sådana slutsatser kan därför inte dras utifrån publicerarens beskrivning ensam.",
+    "deep": "WebCraft nämner fyra huvudsakliga delar i Meshys arbetsflöde: AI-generering av 3D-modeller, text-till-3D, bild-till-3D och texturering. Tillsammans pekar funktionerna på ett sammanhängande arbetsflöde där idéunderlag kan omvandlas till 3D-tillgångar och därefter kompletteras med ytegenskaper.\n\nDen angivna målgruppen omfattar både professionella och mindre erfarna användare. Spelutvecklare och animatörer kan enligt beskrivningen använda verktyget för tillgångar i sina projekt, medan designers och nybörjare nämns som andra användare som vill skapa 3D-innehåll med AI. Beskrivningen säger också att Meshy kan bidra till att snabba upp det kreativa arbetsflödet, men ger inga mätvärden eller konkreta tidsbesparingar.\n\nVarken video- eller produktbeskrivningen anger en produktlansering, en versionshistorik, tekniska specifikationer eller verifierade kvalitetsresultat. Artikeln kan därför endast fastställa vilka funktioner och användningsområden WebCraft uttryckligen lyfter fram.",
+    "en": {
+      "ttl": "WebCraft reviews Meshy for AI 3D model generation",
+      "sum": "WebCraft describes Meshy as an AI tool for text-to-3D, image-to-3D, and texturing. The review targets 3D artists, game developers, designers, and beginners who want to create 3D assets for games, animations, and digital projects.",
+      "full": "WebCraft presents Meshy as an AI-based platform for creating 3D models and other digital assets. The channel’s review focuses on text-to-3D and image-to-3D workflows, as well as the texturing features included in the process.\n\nA central part of the description is the ability to generate 3D models from text descriptions or images. According to WebCraft, users can start with either a verbal idea or visual input and use Meshy to produce a 3D object. The description does not specify supported file formats, model limits, or quality levels.\n\nWebCraft addresses several user groups: 3D artists, game developers, designers, and beginners. The stated use cases include creating assets for games, animations, and other digital projects. The channel therefore frames Meshy as an AI-driven 3D production workflow rather than traditional manual modeling.\n\nThe video is described as an honest review of Meshy’s features and capabilities. However, the available information does not provide a final verdict, comparisons with other platforms, or results from an independent test. Those conclusions cannot be drawn from the publisher’s description alone.",
+      "deep": "WebCraft identifies four main parts of Meshy’s workflow: AI 3D model generation, text-to-3D, image-to-3D, and texturing. Together, these features indicate a workflow in which an initial idea can be turned into a 3D asset and then supplemented with surface properties.\n\nThe stated audience includes both professional and less experienced users. Game developers and animators may use the tool for project assets, while designers and beginners are also mentioned as users who want to create AI-generated 3D content. The description also says Meshy can speed up the creative workflow, but it provides no measurements or specific time savings.\n\nNeither the video nor the product description gives a product launch date, version history, technical specifications, or verified quality results. The article can therefore only establish the features and use cases explicitly highlighted by WebCraft."
+    },
+    "cat": "3d",
+    "date": "2026-12-01T01:26:05Z",
+    "meta": "WebCraft · 2026-12-01",
+    "url": "https://www.youtube.com/watch?v=lKSDHtfh5XU",
+    "img": "https://i.ytimg.com/vi/lKSDHtfh5XU/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "WebCraft"
+    ],
+    "parts": [],
+    "views": 1,
+    "buzz": 24,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "3e49ec8563a80bdf20a15c2f2c64779f217a2822ef01947bd8365f70be8c8008",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "In this video, I reveal my complete AI filmmaking workflow, the AI tools I use, my YouTube journey, my earnings, and the creative process behind",
+    "evidenceIds": [
+      6,
+      7,
+      11
+    ],
+    "id": "J2tXfW-XXgs",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Abhishek Kushwaha visar sitt AI-filmworkflow och intäktsmodell",
+    "sum": "Abhishek Kushwaha beskriver ett komplett arbetsflöde för AI-filmer, från research och manusutveckling till bild- och videogenerering, ljud, redigering och publicering. Han uppger också att hans AI-genererade filmer har nått stor publik och att en enskild film gav cirka 57 000 indiska rupier i intäkter.",
+    "full": "I videobeskrivningen presenterar Abhishek Kushwaha sitt kompletta arbetsflöde för att skapa filmiskt AI-innehåll. Arbetsprocessen börjar med ämnesval och research, följt av AI-baserat manusarbete och berättelseutveckling. Därefter bearbetas manuset med en mänsklig insats innan scenerna bryts ned och det visuella upplägget planeras.\n\nWorkflowet omfattar även AI-baserad karaktärsdesign med fokus på konsekvens, bildgenerering och videogenerering. På ljudsidan nämner Kushwaha AI-röstpålägg och karaktärsröster samt AI-musik och ljuddesign. Processen avslutas med professionell videoredigering, framtagning av miniatyrbild, titel och beskrivning samt publicering och kanalutveckling på YouTube.\n\nEnligt kanalens beskrivning använder Kushwaha arbetsflödet för filmiska AI-filmer och 3D-animerade andliga berättelser. Han uppger att han har byggt två AI-drivna YouTube-kanaler, att den första videon på en av kanalerna fick över 9 miljoner visningar och att en enskild AI-genererad film gav ungefär 57 000 indiska rupier i intäkter. Beskrivningen anger också att vissa filmer skapades med kostnadsfria AI-verktyg utan utgifter för videogenerering.\n\nKushwaha kopplar workflowet till flera möjliga innehålls- och affärsmodeller: egna AI-drivna YouTube-kanaler, kortfilmer, videoproduktion åt kunder, manus- och berättartjänster, AI-genererade affischer och miniatyrbilder samt redigerings- och animationstjänster. Beskrivningen nämner dessutom dokumentärer, historiska filmer och samarbeten med varumärken och andra innehållsskapare. Uppgifterna kommer från kanalens egen videobeskrivning och är inte resultatet av en oberoende granskning.",
+    "deep": "Den centrala utvecklingen som beskrivs är ett sammanhängande AI-arbetsflöde för filmproduktion snarare än ett enskilt verktyg. Kushwaha delar upp processen i tydliga produktionssteg: research, manus och berättelse, mänsklig manusförfining, bildplanering, karaktärskontinuitet, bild- och videogenerering, röster, musik, ljuddesign, redigering och YouTube-publicering. Det ger en konkret struktur för skapare som vill gå från idé till färdig AI-film.\n\nBeskrivningen positionerar workflowet för flera målgrupper, däribland nybörjare, studenter, innehållsskapare, frilansare och yrkesverksamma som vill starta en AI-baserad YouTube-kanal. Den framhåller också att intäktsmöjligheterna enligt Kushwaha inte är begränsade till annonsintäkter på YouTube, utan kan omfatta kunduppdrag, manusförsäljning, miniatyrbilder, redigering, animation och arbete med varumärken.\n\nDe ekonomiska och publikrelaterade resultaten är kanalens egna uppgifter: över 9 miljoner visningar för den första videon på en av två kanaler samt cirka 57 000 indiska rupier från en AI-genererad film. Beskrivningen anger inte vilka specifika verktyg som användes i respektive steg och innehåller inga oberoende verifieringar av visnings- eller intäktsuppgifterna.",
+    "en": {
+      "ttl": "Abhishek Kushwaha presents his AI filmmaking workflow and revenue model",
+      "sum": "Abhishek Kushwaha describes a complete AI filmmaking workflow, from research and script development to image and video generation, audio, editing and publishing. He also claims that his AI-generated films have reached a large audience and that one film generated approximately 57,000 Indian rupees in revenue.",
+      "full": "In the video description, Abhishek Kushwaha presents his complete workflow for creating cinematic AI content. The process begins with topic selection and research, followed by AI-assisted scriptwriting and story development. The script is then refined with human input before shots are broken down and the visual plan is prepared.\n\nThe workflow also includes AI character design focused on consistency, image generation and video generation. On the audio side, Kushwaha mentions AI voiceovers and character voices, as well as AI music and sound design. The process ends with professional video editing, creating a thumbnail, title and description, and publishing and growing the channel on YouTube.\n\nAccording to the channel’s description, Kushwaha uses the workflow for cinematic AI films and 3D animated devotional stories. He claims to have built two AI-powered YouTube channels, that the first video on one channel received more than 9 million views, and that a single AI-generated film generated approximately 57,000 Indian rupees in revenue. The description also states that some films were created with free AI tools without spending money on video generation.\n\nKushwaha connects the workflow to several possible content and business models: running AI-powered YouTube channels, producing short films, offering video creation services, selling script and storytelling services, creating AI-generated posters and thumbnails, and providing editing and animation services. The description also mentions documentaries, historical films, and work with brands and other creators. These claims come from the channel’s own video description and are not the result of independent testing.",
+      "deep": "The main development described is an integrated AI workflow for film production rather than a single tool. Kushwaha divides the process into defined production stages: research, scripting and storytelling, human script refinement, shot planning, character consistency, image and video generation, voices, music, sound design, editing and YouTube publishing. This provides a concrete structure for creators who want to move from an idea to a finished AI film.\n\nThe description presents the workflow for several audiences, including beginners, students, content creators, freelancers and professionals who want to start an AI-powered YouTube channel. It also states that, according to Kushwaha, earning opportunities are not limited to YouTube advertising revenue, but can include client work, script sales, thumbnails, editing, animation and brand collaborations.\n\nThe audience and revenue figures are claims made by the channel: more than 9 million views for the first video on one of two channels and approximately 57,000 Indian rupees from an AI-generated film. The description does not identify which specific tools were used for each step and provides no independent verification of the view or revenue figures."
+    },
+    "cat": "film",
+    "date": "2026-12-01T01:15:33Z",
+    "meta": "Abhishek Kushwaha · 2026-12-01",
+    "url": "https://www.youtube.com/watch?v=J2tXfW-XXgs",
+    "img": "https://i.ytimg.com/vi/J2tXfW-XXgs/hqdefault.jpg",
+    "plat": "ElevenLabs",
+    "platformIds": [
+      "elevenlabs"
+    ],
+    "chans": [
+      "Abhishek Kushwaha"
+    ],
+    "parts": [],
+    "views": 35,
+    "buzz": 39,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "cd14cbd04e4323091f485675c157f7f1f15c148bdcf57a8635352cd5c60edeb9",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google Genie 4 recently dropped. And what’s so cool about it is that you can build a virtual world and actually move around inside it.",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "P6hjbT6pOFo",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Google Genie 4 gör virtuella världar utforskbara i realtid",
+    "sum": "Curious Refuge beskriver Project Genie, där användaren kan skapa en virtuell värld från en textprompt eller ett foto, ändra händelser och kameravinklar samt spela in resultatet.",
+    "full": "Curious Refuge uppger att Google Genie 4 nyligen har släppts och lyfter fram Project Genie som ett verktyg för att bygga virtuella världar som användaren kan röra sig i. Beskrivningen fokuserar därmed på en interaktiv AI-baserad arbetsprocess för filmskapande, snarare än på traditionell inspelning eller efterbearbetning.\n\nEnligt kanalen kan arbetsflödet börja med en textprompt som beskriver en scen, eller med att användaren laddar upp ett foto. Genie fyller därefter ut resten av världen. När scenen har skapats går det att be verktyget ändra innehållet i materialet genom ytterligare prompter.\n\nCurious Refuge beskriver också ett sätt att arbeta stegvis med en önskad handling. När användaren är nöjd med en viss sekvens kan kameravinkeln ändras, varefter resultatet kan spelas in. Det innebär att samma virtuella scen kan utforskas och komponeras från flera perspektiv inom det beskrivna arbetsflödet.\n\nKanalen framhåller att experimenterandet sker i realtid och kallar detta omvälvande. Curious Refuge kopplar utvecklingen till en framtida AI-baserad filmprocess, men beskrivningen innehåller ingen oberoende testning, inga prestandamätningar och inga uppgifter om releasedatum utöver kanalens formulering att Google Genie 4 nyligen har släppts.",
+    "deep": "Det centrala i den beskrivna utvecklingen är kombinationen av generering, interaktion och kamerastyrning. Användaren börjar antingen med en scenbeskrivning eller ett foto, låter Genie bygga ut miljön och kan sedan fortsätta med prompter som förändrar det som händer i materialet. Arbetsflödet stannar alltså inte vid att skapa en enskild bild eller videosekvens.\n\nBeskrivningen anger att användaren kan röra sig runt i den virtuella världen, prova olika händelser och därefter byta kameravinkel. För filmskapare innebär det enligt kanalens framställning ett sätt att först utforska handling och rumslighet och sedan spela in den valda versionen. Exakt hur verktyget fungerar tekniskt, vilka format som stöds eller vilka begränsningar som gäller framgår inte av källmaterialet.",
+    "en": {
+      "ttl": "Google Genie 4 makes virtual worlds explorable in real time",
+      "sum": "Curious Refuge describes Project Genie, where users can create a virtual world from a text prompt or photo, modify events and camera angles, and record the result.",
+      "full": "Curious Refuge says Google Genie 4 has recently launched and highlights Project Genie as a tool for building virtual worlds that users can move around in. The description focuses on an interactive AI-based filmmaking workflow rather than conventional filming or post-production.\n\nAccording to the channel, the workflow can start with a text prompt describing a scene or with an uploaded photo. Genie then fills out the rest of the world. Once the scene exists, the user can ask the tool to change the footage through additional prompts.\n\nCurious Refuge also describes a step-by-step process for working with a desired action. After choosing a sequence, the user can change the camera angle and ultimately record the result. This allows the same virtual scene to be explored and composed from different perspectives within the described workflow.\n\nThe channel emphasizes that experimentation happens in real time and calls this transformative. Curious Refuge connects the development to future AI filmmaking, but the description contains no independent testing, performance measurements or release-date information beyond the channel’s statement that Google Genie 4 has recently launched.",
+      "deep": "The key development described here is the combination of generation, interaction and camera control. Users can begin with either a scene description or a photo, have Genie expand the environment, and then continue with prompts that alter what happens in the footage. The workflow therefore goes beyond generating a single image or video sequence.\n\nThe description says users can move around in the virtual world, try different actions and then change the camera angle. For filmmakers, the channel presents this as a way to explore action and spatial relationships before recording the selected version. The source does not explain the underlying technology, supported formats or limitations."
+    },
+    "cat": "film",
+    "date": "2026-11-30T22:42:35Z",
+    "meta": "Curious Refuge · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=P6hjbT6pOFo",
+    "img": "https://i.ytimg.com/vi/P6hjbT6pOFo/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Curious Refuge"
+    ],
+    "parts": [],
+    "views": 787,
+    "buzz": 55,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "d51f74c17966e7883c642bdeec718f67bce8a510ae0168429e2d498c8154f61f",
+    "trusted": true,
+    "sourceId": "curiousrefuge",
+    "newPlatforms": [
+      "Google Genie 4",
+      "Project Genie"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Get 20% off any individual course, including our new Hybrid AI Filmmaking course. If you want to take that course and all the others with",
+    "evidenceIds": [
+      2,
+      3,
+      4
+    ],
+    "id": "v8N9nXAFIU8",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Curious Refuge lanserar kursen Hybrid AI Filmmaking och uppdaterar sitt AI-utbud",
+    "sum": "Curious Refuge meddelar att den nya kursen Hybrid AI Filmmaking ingår i årets Black Friday-erbjudande. Kanalen uppger också att AI Animation och Advanced AI Filmmaking har uppdaterats till version 2.0 och att flera nya kurser har tillkommit.",
+    "full": "Curious Refuge meddelar att årets Black Friday-kampanj omfattar den nya kursen Hybrid AI Filmmaking. Enligt kanalen får köpare 20 procent rabatt på valfri individuell kurs, vilket gör AI-baserad filmproduktion till kampanjens huvudsakliga fokus.\n\nKanalen uppger samtidigt att AI Animation och Advanced AI Filmmaking har uppgraderats till version 2.0. Beskrivningen anger inte vilka funktioner eller arbetsflöden som har ändrats, men uppdateringarna placeras i ett bredare kursutbud för kreatörer som arbetar med AI i film- och videoproduktion.\n\nCurious Refuge listar dessutom nya kurser om AI for YouTubers, AI for Micro-Dramas och Vibe Coding for Creatives. De kompletterar befintliga kurser inom AI Advertising, AI VFX, AI Documentary och AI Screenwriting. Materialet framställer därmed utbildningsutbudet som inriktat på flera produktionsformat och kreativa arbetsflöden, snarare än på ett enskilt AI-verktyg.\n\nFör den som vill samla kurserna erbjuder kanalen All Access för 1 188 dollar per år, jämfört med det ordinarie priset på 1 788 dollar. Enligt beskrivningen gäller det angivna priset livet ut. Kampanjen uppges avslutas måndagen den 30 november klockan 23.59 Pacific Time, och rabatten tillämpas automatiskt i kassan.",
+    "deep": "Den mest konkreta AI-utvecklingen i beskrivningen är lanseringen av Hybrid AI Filmmaking tillsammans med versionsuppdateringarna till AI Animation 2.0 och Advanced AI Filmmaking 2.0. Curious Refuge beskriver även ett växande utbildningsspår för specifika format: YouTube, mikrodramer, reklam, dokumentärer och manusarbete. Beskrivningen innehåller dock inga tekniska detaljer om kursinnehåll, modeller, verktyg, metoder eller praktiska projekt, så sådana uppgifter kan inte fastställas från källmaterialet.",
+    "en": {
+      "ttl": "Curious Refuge launches Hybrid AI Filmmaking course and updates its AI offering",
+      "sum": "Curious Refuge announces that the new Hybrid AI Filmmaking course is included in this year’s Black Friday offer. The channel also says that AI Animation and Advanced AI Filmmaking have been updated to version 2.0 and that several new courses have been added.",
+      "full": "Curious Refuge announces that this year’s Black Friday campaign includes the new Hybrid AI Filmmaking course. According to the channel, buyers receive 20% off any individual course, making AI-based film production the campaign’s main focus.\n\nThe channel also says that AI Animation and Advanced AI Filmmaking have been upgraded to version 2.0. The description does not specify which features or workflows have changed, but places the updates within a broader course offering for creators working with AI in film and video production.\n\nCurious Refuge additionally lists new courses on AI for YouTubers, AI for Micro-Dramas, and Vibe Coding for Creatives. They complement existing courses covering AI Advertising, AI VFX, AI Documentary, and AI Screenwriting. The material therefore presents the education offering as focused on multiple production formats and creative workflows rather than on a single AI tool.\n\nFor those who want access to the courses collectively, the channel offers All Access for $1,188 per year, compared with the regular price of $1,788. According to the description, the stated rate is locked in for life. The sale is said to end on Monday, November 30 at 11:59 p.m. Pacific Time, with the discount applied automatically at checkout.",
+      "deep": "The most concrete AI development in the description is the launch of Hybrid AI Filmmaking alongside the version updates to AI Animation 2.0 and Advanced AI Filmmaking 2.0. Curious Refuge also describes an expanding education track for specific formats: YouTube, micro-dramas, advertising, documentaries, and screenwriting. However, the description provides no technical details about course content, models, tools, methods, or practical projects, so such information cannot be established from the source material."
+    },
+    "cat": "film",
+    "date": "2026-11-30T22:40:56Z",
+    "meta": "Curious Refuge · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=v8N9nXAFIU8",
+    "img": "https://i.ytimg.com/vi/v8N9nXAFIU8/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Curious Refuge"
+    ],
+    "parts": [],
+    "views": 73,
+    "buzz": 42,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "fde3d29511e20337f4eb0e1c4b813d0d10b96c19fda2f66571eb10d657e23039",
+    "trusted": true,
+    "sourceId": "curiousrefuge",
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "ComfyUI nodes too complicated? In this video I show you how to vibe code your own custom ComfyUI nodes with ChatGPT or Claude – no",
+    "evidenceIds": [
+      1,
+      3,
+      4
+    ],
+    "id": "XAVciuSRUa0",
+    "tag": "mdl",
+    "lab": "Teknik",
+    "ico": "⚙️",
+    "ttl": "Skapa egna ComfyUI-noder med AI utan kodning",
+    "sum": "Olivio Sarikas visar hur ChatGPT eller Claude kan användas för att skapa egna ComfyUI-noder och förenkla komplexa noder för lokal AI-bildgenerering och uppskalning.",
+    "full": "I videon visar Olivio Sarikas ett AI-baserat arbetsflöde för att skapa egna noder i ComfyUI utan programmeringskunskaper. Enligt kanalens beskrivning används ChatGPT eller Claude för att skriva koden till nya anpassade noder, vilket ska göra det möjligt för nybörjare att bygga funktioner som passar deras egna arbetsflöden.\n\nEtt centralt exempel är att förenkla komplexa noder som Face Detailer och Ultimate SD Upscale. I stället för att exponera alla inställningar kan användaren skapa enklare versioner med endast de parametrar som behövs. Beskrivningen framställer detta som ett sätt att få ett renare och snabbare ComfyUI-arbetsflöde.\n\nArbetsflödet omfattar också de praktiska stegen efter kodgenereringen. Sarikas visar enligt beskrivningen hur filerna sparas i mappen ComfyUI/custom_nodes och hur de nya noderna laddas in och används i ComfyUI. Fokus ligger på lokal, kostnadsfri och öppen källkod-baserad AI-bildgenerering och uppskalning.",
+    "deep": "Det AI-relaterade huvudmomentet är så kallad vibe coding av ComfyUI-noder: användaren beskriver vad noden ska göra och tar hjälp av ChatGPT eller Claude för att skapa implementationen. Källbeskrivningen anger inte vilka modeller, kodspråk, systemkrav eller felsökningssteg som används, så sådana detaljer kan inte fastställas här.\n\nVideon behandlar både skapande av helt nya noder och anpassning av befintliga, mer avancerade noder. Face Detailer och Ultimate SD Upscale nämns uttryckligen som exempel på funktioner som kan omvandlas till enklare noder med ett begränsat urval av inställningar. Det innebär enligt beskrivningen en förenkling av användargränssnittet, men inga oberoende prestandavinster eller kvalitetsförbättringar är belagda.\n\nKanalen riktar sig till nybörjare och till användare som vill organisera ComfyUI bättre för lokal bildgenerering och uppskalning. Beskrivningen anger att lösningen är gratis, lokal och öppen källkod-baserad, men lämnar öppet exakt hur de genererade noderna valideras innan de används.",
+    "en": {
+      "ttl": "Create custom ComfyUI nodes with AI without coding",
+      "sum": "Olivio Sarikas shows how ChatGPT or Claude can be used to create custom ComfyUI nodes and simplify complex nodes for local AI image generation and upscaling.",
+      "full": "In the video, Olivio Sarikas presents an AI-based workflow for creating custom nodes in ComfyUI without programming skills. According to the channel’s description, ChatGPT or Claude is used to write the code for new custom nodes, allowing beginners to build functions suited to their own workflows.\n\nA central example is simplifying complex nodes such as Face Detailer and Ultimate SD Upscale. Instead of exposing every setting, users can create simpler versions with only the parameters they need. The description presents this as a way to achieve a cleaner and faster ComfyUI workflow.\n\nThe workflow also covers the practical steps after code generation. According to the description, Sarikas shows how to save the files in the ComfyUI/custom_nodes folder and load and use the new nodes in ComfyUI. The focus is on local, free and open-source AI image generation and upscaling.",
+      "deep": "The main AI-related process is so-called vibe coding of ComfyUI nodes: the user describes what the node should do and uses ChatGPT or Claude to generate the implementation. The source description does not specify the models, programming languages, system requirements or debugging steps involved, so those details cannot be established here.\n\nThe video covers both creating entirely new nodes and adapting existing, more advanced nodes. Face Detailer and Ultimate SD Upscale are explicitly mentioned as examples of functions that can be converted into simpler nodes with a limited selection of settings. This indicates a simplification of the user interface, but no independent performance gains or quality improvements are substantiated.\n\nThe channel targets beginners and users who want to organize ComfyUI more effectively for local image generation and upscaling. The description states that the approach is free, local and open-source based, but does not explain exactly how the generated nodes are validated before use."
+    },
+    "cat": "tech",
+    "date": "2026-11-30T22:11:18Z",
+    "meta": "Olivio Sarikas · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=XAVciuSRUa0",
+    "img": "https://i.ytimg.com/vi/XAVciuSRUa0/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Olivio Sarikas"
+    ],
+    "parts": [],
+    "views": 1675,
+    "buzz": 59,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "31ae480082dda460a2f8b6be8ce36ea2519703290bb1b02a80c9fd99ae6eaa00",
+    "trusted": true,
+    "sourceId": "oliviosarikas",
+    "newPlatforms": [
+      "ComfyUI",
+      "ChatGPT",
+      "Claude",
+      "Face Detailer",
+      "Ultimate SD Upscale"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "AI film shots that stay consistent from one shot to the next: same character, same look, same world. This AI filmmaking tutorial shows how to",
+    "evidenceIds": [
+      1,
+      2
+    ],
+    "id": "zTEZh_HYKsI",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Så håller du AI-filmklipp konsekventa mellan scener",
+    "sum": "Dreamfire Films visar ett arbetsflöde för att hålla karaktärer, stil, ljus och miljöer konsekventa genom flera AI-videogenereringar, så att en kortfilm, annons eller förklarande video kan klippas ihop som en sammanhängande helhet.",
+    "full": "Dreamfire Films beskriver ett AI-filmarbetsflöde för ett vanligt problem i generativ video: att hålla filmklipp konsekventa från en bildruta eller scen till nästa. Enligt kanalens beskrivning visar videon hur samma karaktär, visuella uttryck och värld kan bevaras genom flera AI-videogenereringar.\n\nFokus ligger på kontinuitet mellan klipp. Metoden omfattar enligt beskrivningen konsekvens i karaktärer, stil, ljussättning och inspelningsplatser. Målet är att materialet ska kunna klippas samman så att en kortfilm, annons eller förklarande video håller ihop från början till slut.\n\nVideon presenteras som en handledning för AI-filmproduktion, även för personer som är nya inom AI-video. Dreamfire Films uppger att John Eagan, som står bakom kanalen, har 20 års erfarenhet av videoproduktion och animation och numera arbetar med AI-filmer samt undervisning i AI-video.",
+    "deep": "Beskrivningen anger inte vilket AI-videverktyg eller vilken specifik modell som används, och den redovisar inte heller exakta promptar, inställningar eller steg i arbetsflödet. Därför går det inte att fastställa vilken plattform metoden gäller eller hur konsekvensen uppnås i praktiken.\n\nDet som uttryckligen stöds är arbetsflödets mål och omfattning: att matcha samma karaktär, utseende, stil, ljus och miljö över flera genereringar. Kanalens angivna användningsområden är kortfilm, reklam och förklarande video. Videon är publicerad av Dreamfire Films och ska enligt underlaget inte betraktas som ett oberoende test av någon produkt.",
+    "en": {
+      "ttl": "How to Keep AI Film Shots Consistent Between Scenes",
+      "sum": "Dreamfire Films presents a workflow for keeping characters, style, lighting and locations consistent across multiple AI video generations, helping short films, advertisements or explainers cut together as a coherent whole.",
+      "full": "Dreamfire Films describes an AI filmmaking workflow for a common generative-video problem: keeping film shots consistent from one shot or scene to the next. According to the channel’s description, the video shows how to preserve the same character, visual look and world across multiple AI video generations.\n\nThe focus is continuity between shots. The described method covers consistency in characters, style, lighting and locations. The goal is for the material to edit together so that a short film, advertisement or explainer remains cohesive from beginning to end.\n\nThe video is presented as a tutorial for AI filmmaking, including for people who are new to AI video. Dreamfire Films states that John Eagan, who runs the channel, has 20 years of experience in video production and animation and now makes AI films and teaches AI video.",
+      "deep": "The description does not identify the AI video tool or specific model used, nor does it provide exact prompts, settings or workflow steps. It is therefore not possible to establish which platform the method applies to or how consistency is achieved in practice.\n\nThe supported details are the workflow’s stated goal and scope: matching the same character, appearance, style, lighting and location across multiple generations. The use cases explicitly named by the channel are short films, advertisements and explainers. The video was published by Dreamfire Films and should not be treated as an independent product test."
+    },
+    "cat": "film",
+    "date": "2026-11-30T21:16:04Z",
+    "meta": "Dreamfire Films · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=zTEZh_HYKsI",
+    "img": "https://i.ytimg.com/vi/zTEZh_HYKsI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Dreamfire Films"
+    ],
+    "parts": [],
+    "views": 19,
+    "buzz": 36,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "30f479d08b6dcda70be7bf8ba48c495cd6ebcb497277ca724fc6b2c87dbb01bf",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "In this technical breakdown on Foss Pi, we review MusicGen (Meta), Stable Audio Open, AudioLDM 2, and 7 more open-source tools—covering real capabilities, system requirements,",
+    "evidenceIds": [
+      2,
+      5,
+      6
+    ],
+    "id": "sw4KItPC7aM",
+    "tag": "aud",
+    "lab": "Ljud",
+    "ico": "🎵",
+    "ttl": "Tio öppna AI-verktyg för musik och ljudeffekter som kan köras lokalt",
+    "sum": "Foss Pi beskriver MusicGen, Stable Audio Open, AudioLDM 2 och sju andra öppna AI-verktyg för musik- och ljudgenerering. Genomgången fokuserar på funktioner, systemkrav, licenser och avvägningar jämfört med Suno och Udio.",
+    "full": "Foss Pi presenterar en teknisk genomgång av tio öppna AI-verktyg för musik och ljudeffekter, med fokus på kostnadsfri och lokal körning. Kanalen uppger att genomgången omfattar verktygens faktiska funktioner, systemkrav, licenser och avvägningar jämfört med Suno och Udio. Beskrivningen innehåller däremot inga oberoende testresultat eller detaljerade mätningar.\n\nMusicGen från Meta lyfts fram som ett verktyg för neural musikgenerering, medan Stable Audio Open beskrivs som diffusionsbaserat. AudioLDM 2 presenteras som en mer generell ljudgenerator. Därutöver tar Foss Pi upp RVC för AI-baserad röstkonvertering, Bark Audio Generator för generativ ljudskapande, Amphion som en samlad ljudplattform och RAVE från IRCAM för realtidsskapande.\n\nListan omfattar också DiffSinger för sånggenerering, Riffusion som arbetar med spektrogram samt AudioGen för textstyrd generering av miljöljud. Tillsammans täcker verktygen musik, röster, sång, ljudeffekter och realtidsbaserade arbetsflöden, enligt kanalens beskrivning.\n\nFoss Pi anger dessutom installationsvägar och officiella kodarkiv för samtliga verktyg. Exemplen bygger bland annat på pip-installationer, kloning av GitHub-arkiv och kommandon för att starta gränssnitt eller inferens. Det gör materialet relevant för användare som vill prova självhostad AI-ljudgenerering, men beskrivningen specificerar inte vilka hårdvarukrav eller licensvillkor som gäller för varje enskilt verktyg.",
+    "deep": "Beskrivningen namnger tio projekt och kopplar dem till olika användningsområden: MusicGen för musik, Stable Audio Open för diffusionsbaserad ljudgenerering, AudioLDM 2 som universell ljudmodell, RVC för röstkonvertering, Bark för generativt ljud, Amphion som allt-i-ett-lösning, RAVE för realtid, DiffSinger för sång, Riffusion för spektrogrambaserad generering och AudioGen för textbaserade miljöljud.\n\nDe angivna installationskommandona visar ett huvudsakligen utvecklarorienterat arbetsflöde. MusicGen och AudioGen använder audiocraft, Stable Audio Open använder stable-audio-tools, medan flera andra projekt installeras genom att klona respektive GitHub-arkiv. För AudioLDM 2 anges även ett textprompt-exempel för episka filmiska trummor. Källbeskrivningen anger inte resultatkvalitet, kompatibilitet mellan verktygen eller exakta systemkrav, så sådana slutsatser kan inte dras här.\n\nKanalens centrala vinkel är integritet och självhosting: verktygen presenteras som öppna alternativ till abonnemangsbaserade tjänster. Foss Pi jämför uttryckligen med Suno AI och Udio, men de angivna priserna och jämförelserna återges här endast som kanalens beskrivna utgångspunkt, inte som en självständig pris- eller produktgranskning.",
+    "en": {
+      "ttl": "Ten open AI tools for music and sound effects that can run locally",
+      "sum": "Foss Pi presents MusicGen, Stable Audio Open, AudioLDM 2 and seven other open AI tools for music and sound generation. The overview focuses on capabilities, system requirements, licensing and trade-offs compared with Suno and Udio.",
+      "full": "Foss Pi presents a technical overview of ten open AI tools for music and sound effects, focusing on free local operation. The channel says the overview covers the tools’ real capabilities, system requirements, licenses and trade-offs compared with Suno and Udio. However, the description provides no independent test results or detailed measurements.\n\nMusicGen from Meta is highlighted as a neural music-generation tool, while Stable Audio Open is described as diffusion-based. AudioLDM 2 is presented as a more general audio generator. Foss Pi also covers RVC for AI voice conversion, Bark Audio Generator for generative audio, Amphion as an all-in-one audio platform and RAVE from IRCAM for real-time generation.\n\nThe list also includes DiffSinger for singing generation, Riffusion using spectrograms and AudioGen for text-to-environmental-sound generation. According to the channel’s description, the tools cover music, voices, singing, sound effects and real-time workflows.\n\nFoss Pi additionally provides installation routes and official code repositories for all the tools. The examples include pip installations, cloning GitHub repositories and commands for launching interfaces or inference. This makes the material relevant to users who want to try self-hosted AI audio generation, although the description does not specify the hardware requirements or licensing terms for each individual tool.",
+      "deep": "The description names ten projects and associates them with different use cases: MusicGen for music, Stable Audio Open for diffusion-based audio generation, AudioLDM 2 as a universal audio model, RVC for voice conversion, Bark for generative audio, Amphion as an all-in-one solution, RAVE for real time, DiffSinger for singing, Riffusion for spectrogram-based generation and AudioGen for text-based environmental sounds.\n\nThe listed installation commands show a mainly developer-oriented workflow. MusicGen and AudioGen use audiocraft, Stable Audio Open uses stable-audio-tools, while several other projects are installed by cloning their respective GitHub repositories. For AudioLDM 2, the description also gives a text-prompt example for epic cinematic drums. The source does not state output quality, tool compatibility or exact system requirements, so those conclusions cannot be drawn here.\n\nThe channel’s central angle is privacy and self-hosting: the tools are presented as open alternatives to subscription-based services. Foss Pi explicitly compares them with Suno AI and Udio, but the stated prices and comparisons are included here only as the channel’s described point of reference, not as an independent pricing or product review."
+    },
+    "cat": "ljud",
+    "date": "2026-11-30T21:00:28Z",
+    "meta": "Foss Pi · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=sw4KItPC7aM",
+    "img": "https://i.ytimg.com/vi/sw4KItPC7aM/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Foss Pi"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Introduction"
+      },
+      {
+        "t": 11,
+        "l": "#1 MusicGen (Meta) (State-of-the-Art)"
+      },
+      {
+        "t": 30,
+        "l": "#2 Stable Audio Open (Diffusion-Based)"
+      },
+      {
+        "t": 49,
+        "l": "#3 AudioLDM 2 (Universal)"
+      },
+      {
+        "t": 69,
+        "l": "#4 RVC (Voice Conversion) (AI)"
+      },
+      {
+        "t": 85,
+        "l": "#5 Bark Audio Generator (Generative)"
+      },
+      {
+        "t": 101,
+        "l": "#6 Amphion (All-in-One)"
+      },
+      {
+        "t": 117,
+        "l": "#7 RAVE (IRCAM) (Real-Time)"
+      },
+      {
+        "t": 132,
+        "l": "#8 DiffSinger (Singing)"
+      },
+      {
+        "t": 148,
+        "l": "#9 Riffusion (Spectrogram)"
+      },
+      {
+        "t": 165,
+        "l": "#10 AudioGen (Text-to-Environmental)"
+      },
+      {
+        "t": 182,
+        "l": "Summary Blueprint & Final Verdict"
+      }
+    ],
+    "views": 1,
+    "buzz": 24,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "969288713a36215baaf38bb78faf981af909b1521adb4eee88fbb22c5a3d68a5",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "MusicGen",
+      "Stable Audio Open",
+      "AudioLDM 2",
+      "RVC",
+      "Bark Audio Generator",
+      "Amphion",
+      "RAVE",
+      "DiffSinger",
+      "Riffusion",
+      "AudioGen"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Replace ElevenLabs and Suno for free with SoundBox — the open-source local AI studio for realistic voiceovers, voice cloning, sound effects, and AI music right",
+    "evidenceIds": [
+      3,
+      4,
+      12
+    ],
+    "id": "FSMVSwBJbS0",
+    "tag": "aud",
+    "lab": "Ljud",
+    "ico": "🎵",
+    "ttl": "SoundBox erbjuder lokal AI för röster, ljudeffekter och musik på Windows",
+    "sum": "SI NEWS beskriver SoundBox som en kostnadsfri, öppen och lokal AI-studio för realistiska röstpålägg, röstkloning, ljudeffekter och AI-musik. Enligt kanalens beskrivning kan verktyget köras på en egen Windows-dator, med Kokoro-motorn för lokal röstgenerering och ett lokalt HTTP-API för automatisering.",
+    "full": "SI NEWS lyfter fram SoundBox som ett öppet, lokalt AI-arbetsflöde för ljudproduktion på Windows. Kanalens beskrivning anger stöd för realistiska röstpålägg, röstkloning, ljudeffekter och AI-musik, med körning direkt på användarens egen dator i stället för via en extern API-tjänst. Beskrivningen positionerar därmed SoundBox som ett lokalt alternativ till ElevenLabs och Suno, men innehåller ingen oberoende jämförelse av resultat eller kvalitet.\n\nEnligt SI NEWS genererades hela videons röstpålägg lokalt med Kokoro-motorn i SoundBox, utan API-kostnad. Kanalens kapitelinformation nämner en genomgång av Kokoro för CPU respektive RTX GPU, vilket visar att arbetsflödet är tänkt att kunna anpassas efter tillgänglig hårdvara. Den angivna beskrivningen specificerar dock inte vilka modeller, GPU-klasser eller kvalitetsnivåer som stöds.\n\nSoundBox beskrivs också som tillgängligt genom en Windows-installation med ett klick. För utvecklare anges ett alternativt arbetsflöde från källkod med Node 22 eller senare. Programmet startar enligt beskrivningen en lokal server på port 17494, och generering kan anropas via endpointen http://127.0.0.1:17494/api/generate.\n\nEtt ytterligare integrationsspår är en MCP-server för Claude Code. SI NEWS anger en konfiguration som använder soundbox-mcp och pekar miljövariabeln SOUNDBOX_URL mot den lokala SoundBox-servern. Det innebär enligt den publicerade beskrivningen att ljudgenerering kan kopplas till ett agent- eller kodbaserat arbetsflöde, men beskrivningen visar inte vilka specifika kommandon eller funktioner som kan styras via MCP.",
+    "deep": "Den centrala utvecklingen i SI NEWS material är kombinationen av lokal AI-ljudgenerering och programmerbara gränssnitt. Beskrivningen anger både ett lokalt HTTP-API och MCP-konfiguration, vilket ger två uttryckliga integrationsvägar: direkta anrop till den lokala endpointen och anslutning via soundbox-mcp till Claude Code. De angivna startkommandona för källkod är git clone https://github.com/HamSanders/soundbox && cd soundbox && npm install && npm run dev, med Node 22 eller senare som krav enligt kanalens instruktioner.\n\nBeskrivningen namnger Kokoro som motorn bakom den lokalt genererade speakerrösten och hänvisar särskilt till CPU- och RTX GPU-varianter. Den anger också att SoundBox omfattar fler ljudfunktioner än röstsyntes, däribland röstkloning, ljudeffekter och AI-musik. Däremot finns inga underbyggda uppgifter i källmaterialet om språkstöd, licensvillkor, systemkrav utöver Node-versionen, prestanda, ljudkvalitet eller hur modellerna fördelas mellan olika GPU-storlekar.",
+    "en": {
+      "ttl": "SoundBox brings local AI for voiceovers, sound effects and music to Windows",
+      "sum": "SI NEWS describes SoundBox as a free, open and local AI studio for realistic voiceovers, voice cloning, sound effects and AI music. According to the channel’s description, it runs on a Windows PC, uses the Kokoro engine for local voice generation and provides a local HTTP API for automation.",
+      "full": "SI NEWS presents SoundBox as an open, local AI workflow for audio production on Windows. The channel’s description says it supports realistic voiceovers, voice cloning, sound effects and AI music, running directly on the user’s own computer rather than through an external API service. The description positions SoundBox as a local alternative to ElevenLabs and Suno, but it does not provide an independent comparison of output or quality.\n\nAccording to SI NEWS, the entire voiceover in the video was generated locally with the Kokoro engine inside SoundBox at no API cost. The chapter information mentions a guide to Kokoro for CPU and RTX GPU use, indicating that the workflow is intended to adapt to available hardware. The supplied description does not specify supported models, GPU classes or quality levels.\n\nSoundBox is also described as available through a one-click Windows installer. For developers, the description gives an alternative source-based workflow using Node 22 or later. The program starts a local server on port 17494, and generation can be called through http://127.0.0.1:17494/api/generate.\n\nA further integration path is an MCP server for Claude Code. SI NEWS provides a configuration using soundbox-mcp and points the SOUNDBOX_URL environment variable to the local SoundBox server. This means, according to the published description, that audio generation can be connected to an agent- or code-based workflow, although the description does not show which specific commands or functions can be controlled through MCP.",
+      "deep": "The main development in SI NEWS’s material is the combination of local AI audio generation and programmable interfaces. The description specifies both a local HTTP API and an MCP configuration, providing two explicit integration paths: direct requests to the local endpoint and a soundbox-mcp connection to Claude Code. The listed source commands are git clone https://github.com/HamSanders/soundbox && cd soundbox && npm install && npm run dev, with Node 22 or later required according to the channel’s instructions.\n\nThe description identifies Kokoro as the engine behind the locally generated narration and specifically refers to CPU and RTX GPU variants. It also states that SoundBox covers more audio functions than speech synthesis, including voice cloning, sound effects and AI music. However, the supplied source contains no supported information about language support, licensing, system requirements beyond the Node version, performance, audio quality or how models are distributed across different GPU sizes."
+    },
+    "cat": "ljud",
+    "date": "2026-11-30T13:00:38Z",
+    "meta": "SI NEWS · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=FSMVSwBJbS0",
+    "img": "https://i.ytimg.com/vi/FSMVSwBJbS0/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "SI NEWS"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Replace ElevenLabs & Suno Free on Windows"
+      },
+      {
+        "t": 8,
+        "l": "Step 1: Meet SoundBox Open-Source Audio Studio"
+      },
+      {
+        "t": 43,
+        "l": "Step 1: Download the 1-Click Windows Setup Installer"
+      },
+      {
+        "t": 72,
+        "l": "Step 2: Kokoro CPU vs RTX GPU Model Guide"
+      },
+      {
+        "t": 108,
+        "l": "Step 2: Verify Node & Start Local Server on Port 17494"
+      },
+      {
+        "t": 142,
+        "l": "Step 3: Generate Voice & SFX via Local HTTP API"
+      },
+      {
+        "t": 182,
+        "l": "Step 3: Connect SoundBox MCP Server to Claude Code"
+      },
+      {
+        "t": 219,
+        "l": "Bonus: Best Local Audio Models for Every GPU Size"
+      },
+      {
+        "t": 255,
+        "l": "Bonus: Next Free AI Superpowers Playlist"
+      }
+    ],
+    "views": 7,
+    "buzz": 31,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "710bb1347bf55af10ae70d542fde16989d77d86ce09c27cb69abee4dd424d189",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "SoundBox",
+      "Kokoro",
+      "soundbox-mcp"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "3D generation just grew up. The race is no longer about looking good — it's about whether the result can actually go straight into work.",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "QKv_uTBpxuA",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "AI 3D-modeller tar steget mot användbara arbetsflöden",
+    "sum": "AI Intel Station beskriver en ny 3D-generation som fokuserar på produktionsklara resultat snarare än enbart visuellt tilltalande modeller. Systemet ska kombinera hög polygonmängd, realistiska material och förbättrad yt- och strukturkvalitet från en referensbild.",
+    "full": "AI Intel Station beskriver en utveckling inom AI-genererade 3D-modeller där huvudfrågan inte längre bara är om en modell kan se bra ut, utan om den kan användas direkt i ett produktionsarbetsflöde. Enligt kanalen riktar den aktuella lanseringen in sig på högpolygonmodeller och realistiska materialtexturer.\n\nKanalen lyfter fram fyra förbättringar: renare ytor, tydligare struktur, rikare detaljrikedom och material som reagerar på ljus mer likt verkliga material. Det gör användbarhet i praktiskt arbete till det centrala ämnet, snarare än enbart modellernas visuella kvalitet.\n\nEnligt beskrivningen använder systemet en encoder som komprimerar form och textur till en gemensam representation. Därefter bygger en diffusionsmodell både form och material från en referensbild. Utvecklingen ska dessutom ha förfinats genom experturval och preferensträning.\n\nAI Intel Station hänvisar till ett blindtest där hundratals professionella 3D-artister och modellörer bedömde systemet utifrån form, textur och användarvänlighet. Kanalen betonar samtidigt en viktig begränsning: testet genomfördes av tillverkaren själv och det finns ännu ingen oberoende resultattavla.\n\nEnligt kanalen har modellfamiljen bakom systemet redan nått 6,5 miljoner nedladdningar från communityn. Beskrivningen anger dock inget produktnamn, ingen version och inget separat lanseringsdatum, så dessa uppgifter kan inte fastställas här.",
+    "deep": "Beskrivningen pekar på en teknisk förändring från fristående bildliknande resultat till en mer sammanhållen 3D-representation där geometri och material skapas tillsammans. Den gemensamma encodern och diffusionsmodellen från referensbilden beskrivs som kärnan i arbetsflödet.\n\nDe påstådda förbättringarna gäller både modellens yttre kvalitet och dess beteende i ljus: ytorna ska vara renare, strukturen tydligare, detaljerna rikare och materialen mer realistiska i hur de reagerar på belysning. Källan specificerar inte filformat, kompatibla program, redigeringsmöjligheter eller vilka produktionsmiljöer som stöds.\n\nTestresultaten ska tolkas med försiktighet eftersom de kommer från ett test som utförts av tillverkaren. Beskrivningen ger inga detaljer om testupplägg, deltagarnas urval eller poängfördelning, och kanalen uppger uttryckligen att oberoende jämförelser saknas. Siffran 6,5 miljoner avser modellfamiljens community-nedladdningar enligt kanalens beskrivning, inte en verifierad mätning av användning i professionell produktion.",
+    "en": {
+      "ttl": "AI 3D models take a step toward usable workflows",
+      "sum": "AI Intel Station describes a new generation of 3D generation focused on production-ready results rather than merely attractive models. The system is said to combine high-polygon models, realistic materials and improved surface and structural quality from a reference image.",
+      "full": "AI Intel Station describes a development in AI-generated 3D models where the key question is no longer only whether a model can look good, but whether it can be used directly in a production workflow. According to the channel, the release targets high-polygon models and realistic material textures.\n\nThe channel highlights four improvements: cleaner surfaces, clearer structure, richer detail and materials that react to light more like real materials. This makes practical usability the central topic rather than visual quality alone.\n\nAccording to the description, the system uses one encoder to compress shape and texture into a shared representation. A diffusion model then builds both form and materials from a reference image. The development was also refined through expert selection and preference training.\n\nAI Intel Station refers to a blind test in which hundreds of professional 3D artists and modelers judged the system on shape, texture and ease of use. The channel also stresses an important limitation: the test was run by the maker itself, and there is not yet an independent scoreboard.\n\nAccording to the channel, the model family behind the system has already reached 6.5 million community downloads. The description does not provide a product name, version or separate release date, so those details cannot be established here.",
+      "deep": "The description points to a shift from isolated image-like results toward a more unified 3D representation in which geometry and materials are created together. The shared encoder and the diffusion model operating from a reference image are described as the core of the workflow.\n\nThe claimed improvements cover both surface quality and behavior under light: surfaces should be cleaner, structure clearer, details richer and materials more realistic in their response to lighting. The source does not specify file formats, compatible software, editing capabilities or supported production environments.\n\nThe test results should be treated cautiously because the test was conducted by the maker. The description gives no details about the test design, participant selection or score distribution, and the channel explicitly says that independent comparisons are still missing. The figure of 6.5 million refers to community downloads for the model family according to the channel’s description, not a verified measure of professional production use."
+    },
+    "cat": "3d",
+    "date": "2026-11-30T12:47:10Z",
+    "meta": "AI Intel Station · 2026-11-30",
+    "url": "https://www.youtube.com/watch?v=QKv_uTBpxuA",
+    "img": "https://i.ytimg.com/vi/QKv_uTBpxuA/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "AI Intel Station"
+    ],
+    "parts": [],
+    "views": 7,
+    "buzz": 31,
+    "sourceCheckedAt": "2026-12-01T04:41:10.864Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "4e99014084e05048d4f7472fcdf5e5dd1c7b8956961142a891ad58a8ddaba22d",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "AI Technology ব্যবহার করে কীভাবে একটি গল্পকে পরিকল্পিতভাবে Cinematic Animated Film-এ রূপ দেওয়া যায়, শিখুন শুরু থেকে শেষ পর্যন্ত। ✅ AI Image Generation ✅ AI",
     "evidenceIds": [
       2,

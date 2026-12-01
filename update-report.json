@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-11-30T11:33:24.956Z",
+  "startedAt": "2026-12-01T04:41:10.864Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "checkedAt": "2026-12-01T04:41:10.864Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "checkedAt": "2026-12-01T04:41:10.864Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
-      "found": 3
+      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "found": 5
     },
     "3d": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "checkedAt": "2026-12-01T04:41:10.864Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "checkedAt": "2026-12-01T04:41:10.864Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
+      "checkedAt": "2026-12-01T04:41:10.864Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-11-30T11:33:24.956Z",
-      "found": 2
+      "checkedAt": "2026-12-01T04:41:10.864Z",
+      "found": 1
     }
   },
-  "apiCalls": 6,
-  "cacheHits": 176,
+  "apiCalls": 18,
+  "cacheHits": 165,
   "rssChannels": 35,
   "selection": {
-    "fetched": 171,
-    "relevant": 42,
-    "supported": 30
+    "fetched": 179,
+    "relevant": 47,
+    "supported": 38
   },
   "rejected": [
     {
@@ -58,14 +58,6 @@
         0,
         2,
         3
-      ]
-    },
-    {
-      "video": "r5l8Ud__hCo",
-      "title": "I love this new Blender feature…",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1
       ]
     },
     {
@@ -124,31 +116,13 @@
       ]
     },
     {
-      "video": "yTD6VOlzgOo",
-      "title": "Can Tripo H3.5 Really Recreate This? 🤯 True Fidelity 3D Model Generator Tested!",
+      "video": "sOhCj57y_P4",
+      "title": "FLUX 3 Klein FREE on Kaggle: Unlimited Free AI Image Generator + Editor (No GPU + No Subscription)",
       "stage": "classification-evidence",
       "evidenceIds": [
-        0,
-        7,
-        10
-      ]
-    },
-    {
-      "video": "1zCPqQ-5RUk",
-      "title": "Meshy 7.5 Cuts 3D Polygons 50x, Keeps the Detail",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
-    },
-    {
-      "video": "jFIRYTqARbo",
-      "title": "Xiaomi Taught One AI to Drive Cars and Run Robots #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
+        3,
+        6,
+        22
       ]
     },
     {
@@ -172,8 +146,8 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "5Qtm1quIhAE",
-      "title": "Happy New Year 2027 Photo Prompt ❤️💫 | Chatgpt New Ai Photo Editing #viral​ #shorts​",
+      "video": "HNs0sDH_9fI",
+      "title": "Happy New Year 2027 Ai Photo Edit ❤️💫 | Chatgpt New Photo Prompt #viral #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -182,13 +156,38 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "okomIAC-P24",
-      "title": "AI 3D 모델 생성, 언리얼 임포트부터 리깅까지 검증",
+      "video": "5Qtm1quIhAE",
+      "title": "Happy New Year 2027 Photo Prompt ❤️💫 | Chatgpt New Ai Photo Editing #viral​ #shorts​",
       "stage": "insufficient-article-source"
     },
     {
       "video": "OM9Fgi_-V10",
       "title": "😱 Google Gemini Photo Editing 🔥 |Viral AI Photo Editing Prompts |Gemini AI Editing Tutorial #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "GFxHjrYwoFk",
+      "title": "They built cyborg cockroaches with built-in AI...",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "SxfddTb8nz8",
+      "title": "Google's New AI Filmmaking Tool Is Insane!",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "_gmCir_vI_E",
+      "title": "Tencent's Hy3D 3.6 Turns One Photo Into a 2-Million-Face 3D Model",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        2,
+        5,
+        14
+      ]
+    },
+    {
+      "video": "okomIAC-P24",
+      "title": "AI 3D 모델 생성, 언리얼 임포트부터 리깅까지 검증",
       "stage": "insufficient-article-source"
     },
     {
@@ -200,41 +199,21 @@
         8,
         15
       ]
-    },
-    {
-      "video": "9-iMzvzNkZw",
-      "title": "How to Create Cinematic AI Motocross Videos | AI Filmmaking Tutorial for Beginners",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "yVVwodIadeI",
-      "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "WOHoCpfl3TI",
-      "title": "Create Amazing 3D Models Using AI | AI 3D Model Generator Tutorial",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "SBXpJaGujrE",
-      "title": "Free AI 3D Model Generator for 3D Printing: It Designs the Whole Case #shorts",
-      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 0,
-  "completedAt": "2026-11-30T11:33:55.088Z",
+  "accepted": 11,
+  "completedAt": "2026-12-01T04:43:05.285Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 6,
+    "runRequests": 18,
     "blockedBy": null,
     "day": {
-      "requests": 6,
-      "reservedMicrousd": 74612
+      "requests": 18,
+      "reservedMicrousd": 220496
     },
     "month": {
-      "requests": 359,
-      "reservedMicrousd": 4936290
+      "requests": 18,
+      "reservedMicrousd": 220496
     },
     "limits": {
       "dayMicrousd": 500000,
