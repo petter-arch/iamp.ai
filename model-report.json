@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-30T16:59:19.991Z",
+  "startedAt": "2026-12-01T23:56:10.070Z",
   "mode": "profiles",
   "total": 49,
   "attempted": 49,
@@ -45,16 +45,16 @@
       "message": "Official source HTTP 403"
     },
     {
+      "platform": "grok-imagine",
+      "message": "Source outside official domain"
+    },
+    {
       "platform": "happy-horse-1-0",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "grok-imagine",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
       "platform": "hunyuan3d",
-      "message": "Official source changed; manual verification needed"
+      "message": "Official source HTTP 503"
     },
     {
       "platform": "rodin-hyper3d",
@@ -98,28 +98,28 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 23,
-    "fetch-failed": 4,
-    "baseline": 4,
-    "changed": 18
+    "unchanged-unverified": 19,
+    "fetch-failed": 6,
+    "baseline": 8,
+    "changed": 16
   },
   "health": {
-    "stale": 45,
-    "failed": 4
+    "stale": 43,
+    "failed": 6
   },
   "scheduled": 49,
   "skipped": 0,
-  "completedAt": "2026-11-30T16:59:36.528Z",
+  "completedAt": "2026-12-01T23:56:32.541Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-11-30T16:59:36.530Z"
+      "checkedAt": "2026-12-01T23:56:32.545Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-11-30T16:59:36.530Z"
+      "checkedAt": "2026-12-01T23:56:32.545Z"
     }
   }
 }
