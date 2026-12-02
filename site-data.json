@@ -1,8 +1,253 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T19:14:35.114Z",
-  "newsCheckedAt": "2026-12-01T19:14:35.114Z",
+  "updatedAt": "2026-12-02T12:26:46.789Z",
+  "newsCheckedAt": "2026-12-02T12:26:46.789Z",
   "news": [
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Sound is half your picture, and ByteDance finally shipped Seed Audio 1.5: up to six minutes of scene audio, stem splitting, 30-language dubbing, and video-referenced",
+      "evidenceIds": [
+        1,
+        7,
+        9
+      ],
+      "id": "Q0eTGIT3QDo",
+      "tag": "aud",
+      "lab": "Ljud",
+      "ico": "🎵",
+      "ttl": "ByteDance Seed Audio 1.5 ger sex minuter långt scenljud och videogenerering",
+      "sum": "Theoretically Media beskriver Seed Audio 1.5 som ett AI-verktyg för professionell ljudproduktion med upp till sex minuter långa scener, stem-separering, dubbning på 30 språk och ljudgenerering utifrån video. Kanalen lyfter samtidigt en viktig begränsning: modellen genererar ljud men ändrar inte videobilden eller läppsynkningen.",
+      "full": "ByteDance har lanserat Seed Audio 1.5, enligt Theoretically Media. Modellen är inriktad på AI-baserad ljudskapande för professionell produktion och kan generera upp till sex minuter långt scenljud. Bland funktionerna som lyfts finns stem-separering, tidsstyrning, dubbning på 30 språk och ljudgenerering med video som referens.\n\nTheoretically Media beskriver ett arbetsflöde där Seed Audio 1.5 används för att skapa ljud från videomaterial. Kanalen tar upp användningsfall som foley till stumfilm, reparation av dialog, kinesisk lokalisering och en ljuddriven noir-scen. Video-till-ljud-funktionen innebär att modellen kan utgå från vad som händer i en videosekvens när den skapar ljudspåret.\n\nEn central begränsning är att Seed Audio 1.5 endast genererar ljud. Den ändrar inte själva videon, och läppar eller bildinnehåll anpassas inte automatiskt till det nya ljudet. Det gör funktionen mer lämpad som ett separat ljudsteg än som ett komplett verktyg för synkroniserad video- och ljudredigering.\n\nKanalen beskriver också ett arbetsflöde där ljudet skapas först och videon därefter drivs av ljudet. Det presenteras som ett sätt att få ljud och bild att fungera bättre tillsammans i AI-baserade filmsekvenser. Dubbningsdelen omfattar enligt beskrivningen översättning från engelska till mandarin, medan modellens stöd för totalt 30 språk lyfts som en separat egenskap.",
+      "deep": "Beskrivningen skiljer mellan Seed Audio 1.5 och Seed-TTS 3.0: Seed Audio 1.5 är avsett för scenljud och video-refererad ljudgenerering, medan Seed-TTS 3.0 beskrivs som text-till-tal. Theoretically Media nämner även ett saknat Seed Audio 2.0, men tillhandahåller inga ytterligare uppgifter om den modellen.\n\nI kanalens upplägg testas Seed Audio 1.5 på flera typer av material. Det omfattar foley till Buster Keaton-material och vintage science fiction, där tidsstämplade instruktioner skrivs med Gemini 4 Neon, samt dialogreparation och dubbning av Mercy the Monster Hunter från engelska till mandarin. Dessa är användningsfall och tester som beskrivs av Theoretically Media, inte en oberoende utvärdering.\n\nTheoretically Media kopplar dessutom Seed Audio 1.5 till ett ljud-först-arbetsflöde med figurerna Malloy the Doomed Detective och Tuesday Sinclair. Beskrivningen anger inte vilka kvalitetsmått, tekniska begränsningar eller produktionskostnader som gäller, och innehåller inga belägg för att Seed Audio 1.5 själv synkroniserar om ansikten eller videobilder.",
+      "en": {
+        "ttl": "ByteDance Seed Audio 1.5 generates six-minute scene audio and video-based sound",
+        "sum": "Theoretically Media describes Seed Audio 1.5 as an AI tool for professional audio production with scenes up to six minutes, stem splitting, dubbing in 30 languages, and video-referenced sound generation. The channel also highlights an important limitation: the model generates audio but does not change the video image or lip synchronization.",
+        "full": "ByteDance has released Seed Audio 1.5, according to Theoretically Media. The model focuses on AI-based audio creation for professional production and can generate scene audio up to six minutes long. Highlighted features include stem splitting, timing control, dubbing in 30 languages, and sound generation that references video.\n\nTheoretically Media describes a workflow in which Seed Audio 1.5 creates audio from video material. The channel covers use cases including silent-film foley, dialogue repair, Chinese localization, and an audio-first noir scene. The video-to-audio function allows the model to use events in a video sequence as a basis for generating the soundtrack.\n\nA central limitation is that Seed Audio 1.5 generates audio only. It does not change the video itself, and the lips or visual content are not automatically adapted to the new soundtrack. This makes the feature more suitable as a separate audio step than as a complete synchronized video and audio editing tool.\n\nThe channel also describes a workflow in which audio is created first and the video is then driven by that audio. This is presented as a way to make sound and image work together more effectively in AI-generated film sequences. The dubbing section includes a translation from English to Mandarin, while support for 30 languages is presented as a separate capability.",
+        "deep": "The description distinguishes Seed Audio 1.5 from Seed-TTS 3.0: Seed Audio 1.5 is intended for scene audio and video-referenced sound generation, while Seed-TTS 3.0 is described as text-to-speech. Theoretically Media also mentions a missing Seed Audio 2.0, but provides no further information about that model.\n\nThe channel’s coverage tests Seed Audio 1.5 on several types of material. These include foley for Buster Keaton footage and vintage science fiction, with timestamped instructions written using Gemini 4 Neon, as well as dialogue repair and dubbing Mercy the Monster Hunter from English into Mandarin. These are use cases and tests described by Theoretically Media, not an independent evaluation.\n\nTheoretically Media also connects Seed Audio 1.5 to an audio-first workflow involving Malloy the Doomed Detective and Tuesday Sinclair. The description does not provide quality metrics, technical constraints, or production costs, and offers no evidence that Seed Audio 1.5 itself retimes faces or video images."
+      },
+      "cat": "ljud",
+      "date": "2026-12-01T22:57:53Z",
+      "meta": "Theoretically Media · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo",
+      "img": "https://i.ytimg.com/vi/Q0eTGIT3QDo/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Theoretically Media"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "Sound is half the picture: Seed Audio 1.5, Seedream 5.5 & Seedance 3.0"
+        },
+        {
+          "t": 55,
+          "l": "ByteDance model sprawl: Seed Audio 1.5 vs. Seed-TTS 3.0"
+        },
+        {
+          "t": 105,
+          "l": "What Seed Audio 1.5 can do: 6-minute scenes, stems & video ref"
+        },
+        {
+          "t": 155,
+          "l": "Baseline audio test: Cairn Watch & the green watchfire"
+        },
+        {
+          "t": 196,
+          "l": "Video-to-audio on Scenario: Buster Keaton silent-film foley"
+        },
+        {
+          "t": 248,
+          "l": "Silent sci-fi foley test (and prompting timestamps with Gemini 4 Neon)"
+        },
+        {
+          "t": 298,
+          "l": "The catch: fixing the diner FBI agent (it doesn't edit the video)"
+        },
+        {
+          "t": 375,
+          "l": "30-language dubbing test: Mercy the Monster Hunter in Chinese"
+        },
+        {
+          "t": 430,
+          "l": "The workflow that actually works: audio-first Malloy & Tuesday Sinclair"
+        },
+        {
+          "t": 516,
+          "l": "Artlist Academy (sponsor)"
+        },
+        {
+          "t": 638,
+          "l": "Re-evaluating Seedream 5.5: a different look from the usual models"
+        },
+        {
+          "t": 705,
+          "l": "The Seedream 5.5 trick: real film stocks, banned buzzwords & Tom's GitHub skill"
+        },
+        {
+          "t": 738,
+          "l": "Where Seedream 5.5 struggles: identity drift vs. starting frames"
+        },
+        {
+          "t": 789,
+          "l": "Seedance 3.0 timeline: Chinese New Year vs. Dec 16 FORCE conference"
+        },
+        {
+          "t": 847,
+          "l": "Could ByteDance's World Model drop in December?"
+        },
+        {
+          "t": 865,
+          "l": "Seedance 3.0 feature rumors: single-pass length, multi-shot & native Seed Audio"
+        },
+        {
+          "t": 923,
+          "l": "Quick note on MAGI-2 (and buckle up for December)"
+        }
+      ],
+      "views": 34535,
+      "buzz": 74,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "6cbd8e464870b3f87aa2aa1d2d080aade77df94c913bcae659f1b8d878be8b5d",
+      "trusted": true,
+      "sourceId": "theoreticallymedia",
+      "newPlatforms": [
+        "Seed Audio 1.5"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Crystal just made AI upscaling a whole lot faster. A clip that used to take five and a half minutes to upscale from SD to",
+      "evidenceIds": [
+        1,
+        4
+      ],
+      "id": "Xs7qeWsQtIw",
+      "tag": "vid",
+      "lab": "Film",
+      "ico": "🎬",
+      "ttl": "Crystal gör AI-videouppskalning från SD till 4K på cirka 17 sekunder",
+      "sum": "Curious Refuge rapporterar att Crystal har minskat tiden för AI-videouppskalning från ungefär fem och en halv minut till cirka 17 sekunder för ett klipp som skalas från SD till 4K.",
+      "full": "Curious Refuge lyfter fram Crystal som ett nytt verktyg för AI-baserad videouppskalning. Enligt kanalens beskrivning kunde samma typ av uppgift tidigare ta omkring fem och en halv minut när ett klipp skalades från SD till 4K. Med Crystal tar processen enligt uppgiften cirka 17 sekunder.\n\nBeskrivningen anger inte vilket klipp, vilken dator eller vilka inställningar som användes, och Curious Refuge presenterar inte uppgiften som ett oberoende test. Tidsuppgiften bör därför läsas som kanalens rapporterade exempel, inte som en generell prestandagaranti.\n\nFör AI-video hänvisar Curious Refuge till modellen Crystal Video Upscaler på fal.ai. Beskrivningen nämner också en separat modell för AI-bilder, men den centrala nyheten här är den påstådda hastighetsökningen vid AI-baserad videouppskalning.",
+      "deep": "Det konkreta användningsfallet som stöds av källan är uppskalning från SD till 4K. Den rapporterade tiden förändras från cirka fem och en halv minut till cirka 17 sekunder, vilket gör bearbetningstiden till artikelns huvudsakliga AI-utveckling.\n\nKällan ger inga uppgifter om bildkvalitet, upplösningsstöd utöver SD till 4K, batchbearbetning, kostnad, tillgänglighet, maskinvarukrav eller modellens lanseringsdatum. Den anger endast en länk till Crystal Video Upscaler för AI-video och en separat länk till Crystal Upscaler för AI-bilder.",
+      "en": {
+        "ttl": "Crystal upscales AI video from SD to 4K in about 17 seconds",
+        "sum": "Curious Refuge reports that Crystal reduced AI video upscaling time from roughly five and a half minutes to about 17 seconds for a clip converted from SD to 4K.",
+        "full": "Curious Refuge highlights Crystal as a tool for AI-based video upscaling. According to the channel’s description, the same type of task previously took about five and a half minutes when a clip was upscaled from SD to 4K. With Crystal, the process reportedly takes about 17 seconds.\n\nThe description does not specify the clip, computer or settings used, and Curious Refuge does not present the result as an independent test. The timing should therefore be understood as the channel’s reported example, not as a general performance guarantee.\n\nFor AI video, Curious Refuge points to the Crystal Video Upscaler model on fal.ai. The description also mentions a separate model for AI images, but the central development here is the claimed speed increase for AI-based video upscaling.",
+        "deep": "The concrete use case supported by the source is upscaling from SD to 4K. The reported processing time changes from about five and a half minutes to roughly 17 seconds, making processing speed the article’s main AI development.\n\nThe source provides no information about image quality, resolution support beyond SD to 4K, batch processing, cost, availability, hardware requirements or the model’s release date. It only supplies a link to Crystal Video Upscaler for AI video and a separate link to Crystal Upscaler for AI images."
+      },
+      "cat": "film",
+      "date": "2026-12-01T22:16:34Z",
+      "meta": "Curious Refuge · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=Xs7qeWsQtIw",
+      "img": "https://i.ytimg.com/vi/Xs7qeWsQtIw/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Curious Refuge"
+      ],
+      "parts": [],
+      "views": 1669,
+      "buzz": 59,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "4a4b2c8f21815b250ba28221063367562d021f11e5cf2427d732cfbd31f6d5a3",
+      "trusted": true,
+      "sourceId": "curiousrefuge",
+      "newPlatforms": []
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Tripo AI has introduced H3.5 Preview, a new high-detail 3D generation model alongside an integrated workflow for preparing AI-generated assets for 3D printing. High-resolution geometry",
+      "evidenceIds": [
+        1,
+        2,
+        15
+      ],
+      "id": "SqM52zdXqkg",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Tripo H3.5 Preview kombinerar AI-generering med automatisk kontroll inför 3D-utskrift",
+      "sum": "ABV | AI, Technology & Creativity beskriver Tripo H3.5 Preview som en högdetaljerad 3D-modell för Tripo Studio, med upp till 5 miljoner trianglar, analys av utskriftsbarhet och automatisk reparation av vissa nätproblem. Arbetsflödet kan exportera STL och 3MF samt skicka modeller till Bambu Studio.",
+      "full": "ABV | AI, Technology & Creativity beskriver Tripo H3.5 Preview som en ny AI-modell för högdetaljerad 3D-generering, integrerad i ett arbetsflöde i Tripo Studio för att förbereda modeller för 3D-utskrift. Enligt kanalens beskrivning kombineras geometri med hög upplösning, nätdiagnostik, automatisk reparation och export till en slicer i samma miljö.\n\nHD Model-läget ska kunna skapa nät med upp till 5 miljoner trianglar, jämfört med omkring 2 miljoner ytor i den tidigare H3.1-modellen. I det exempel som beskrivs innehöll den genererade modellen 4 731 842 trianglar och 2 365 697 hörn, med fina sprickor och texturer, detaljerade veck i tyg samt små mekaniska och dekorativa element. Beskrivningen nämner också texturer i 8K och funktionen Generate in Part (v2).\n\nFör användare som prioriterar optimerad geometri framför mycket täta nät finns Smart Mesh-arbetsflödet, som använder Tripo P2.0. Det ska skapa renare fyrkantsbaserad topologi med upp till 25 000 ytor och riktar sig enligt kanalen till spelutveckling, animation och traditionella 3D-arbetsflöden.\n\nTripo Studio har dessutom en särskild panel för analys av utskriftsbarhet. Systemet bedömer geometrin utifrån avsedda fysiska mått, med en standardhöjd på 150 millimeter och stöd för millimeter, centimeter och tum. Analysen kontrollerar bland annat tunna väggar, om modellen är vattentät och om det finns icke-manifoldkanter som kan störa 3D-utskrift.\n\nNär problem upptäcks kan Auto-Fix enligt beskrivningen reparera vissa fel, exempelvis stänga hål och åtgärda icke-manifoldgeometri. Funktionen kostar 10 krediter per modellversion och ska kunna överföra de ursprungliga texturerna utan en ny texturgenerering. Arbetsflödet omfattar även STL- och 3MF-export samt funktionen Send to Slicer för direkt överföring till Bambu Studio. Fysiska utskriftsbeställningar via JuJubit nämns också.",
+      "deep": "Den centrala förändringen enligt ABV | AI, Technology & Creativity är att AI-generering och förberedelser för fysisk tillverkning kopplas samman i Tripo Studio. Beskrivningen framställer detta som ett sätt att minska behovet av separata program för manuell nätrensning och vidare bearbetning, även om den inte påstår att alla modeller blir utskriftsklara utan ingripande.\n\nAnalysen av utskriftsbarhet är inriktad på tre konkreta geometriska förhållanden: potentiellt för tunna väggar, öppna volymer som inte är vattentäta och icke-manifoldkanter. Auto-Fix kan enligt källan hantera vissa av dessa fel, men den automatiska kontrollen garanterar inte en lyckad fysisk utskrift. Materialegenskaper, skrivarinställningar, stödstrukturer, toleranser och modellens orientering måste fortfarande beaktas.\n\nDe beskrivna användningsområdena omfattar bland annat miniatyrer, samlarfigurer, spel- och bordsspelsresurser, karaktärsmodeller, produktprototyper, digital skulptering och personliga fysiska produkter. Skillnaden mellan HD Model och Smart Mesh ger samtidigt två separata arbetsflöden: hög polygonmängd och ytdetalj för komplexa objekt, eller lägre och mer optimerad topologi för produktion där hanterbar geometri är viktigare.",
+      "en": {
+        "ttl": "Tripo H3.5 Preview combines AI generation with automated checks for 3D printing",
+        "sum": "ABV | AI, Technology & Creativity describes Tripo H3.5 Preview as a high-detail 3D model for Tripo Studio, with up to 5 million triangles, printability analysis and automatic repair of certain mesh problems. The workflow can export STL and 3MF files and send models to Bambu Studio.",
+        "full": "ABV | AI, Technology & Creativity describes Tripo H3.5 Preview as a new AI model for high-detail 3D generation, integrated into a Tripo Studio workflow for preparing models for 3D printing. According to the channel’s description, high-resolution geometry, mesh diagnostics, automatic repair and slicer export are combined in one environment.\n\nHD Model mode is said to support meshes with up to 5 million triangles, compared with approximately 2 million faces in the earlier H3.1 model. In the described example, the generated model contained 4,731,842 triangles and 2,365,697 vertices, with fine cracks and textures, detailed fabric folds, and small mechanical and decorative elements. The description also mentions 8K textures and Generate in Part (v2).\n\nFor users who prioritize optimized geometry over extremely dense meshes, the Smart Mesh workflow uses Tripo P2.0. It is described as generating cleaner quad-based topology with up to 25,000 faces for game development, animation and conventional 3D workflows.\n\nTripo Studio also includes a dedicated printability analysis panel. The system evaluates geometry according to intended physical dimensions, with a default height of 150 millimeters and support for millimeters, centimeters and inches. The analysis checks thin walls, whether the model is watertight, and non-manifold edges that could interfere with 3D printing.\n\nWhen problems are detected, Auto-Fix can reportedly repair certain defects, including closing holes and fixing non-manifold geometry. The feature costs 10 credits per model version and can transfer the original textures without another texture-generation pass. The workflow also includes STL and 3MF export, plus Send to Slicer for direct transfer to Bambu Studio. Physical print orders through JuJubit are also mentioned.",
+        "deep": "The central development described by ABV | AI, Technology & Creativity is the combination of AI generation and physical-manufacturing preparation within Tripo Studio. The description presents this as a way to reduce the need for separate applications and manual mesh cleanup, but it does not claim that every model becomes printable without intervention.\n\nThe printability analysis focuses on three concrete geometric conditions: potentially thin walls, open volumes that are not watertight, and non-manifold edges. According to the source, Auto-Fix can address some of these problems, but automated checks do not guarantee a successful physical print. Material properties, printer settings, supports, tolerances and model orientation still need to be considered.\n\nThe listed use cases include miniatures, collectible figures, game and tabletop assets, character models, product prototypes, digital sculpting and personalized physical products. The HD Model and Smart Mesh options represent two different workflows: high polygon density and surface detail for complex objects, or lighter optimized topology when production-friendly geometry matters more."
+      },
+      "cat": "3d",
+      "date": "2026-12-01T20:46:14Z",
+      "meta": "ABV | AI, Technology & Creativity · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=SqM52zdXqkg",
+      "img": "https://i.ytimg.com/vi/SqM52zdXqkg/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "ABV | AI, Technology & Creativity"
+      ],
+      "parts": [],
+      "views": 16,
+      "buzz": 35,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "ba21fdfbfe87fc14bf6265a4600ad20f14bad02c92e020dc20cde4305a761d86",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Tripo H3.5 Preview",
+        "Tripo P2.0",
+        "Bambu Studio",
+        "JuJubit"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Turn images into 3D models with Tripo, import Meshy models with their textures, and get more control over your Scene Gen videos with the new",
+      "evidenceIds": [
+        3,
+        5
+      ],
+      "id": "8C0d8Ep8lfY",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Nwiro AI får bild-till-3D, Meshy-import och mer kontroll över Scene Gen i Unreal Engine",
+      "sum": "Leartes beskriver en ny Nwiro AI-uppdatering för Unreal Engine med bild-till-3D via Tripo, import av Meshy-modeller med texturer samt Duration- och Seed-inställningar för Scene Gen-videor. Uppdateringen omfattar Nwiro AI Pro v1.1.16 och Integration Kit v1.0.17.",
+      "full": "Leartes beskriver en ny uppdatering av Nwiro AI för arbetsflöden i Unreal Engine. Den centrala nyheten är att bilder kan omvandlas till 3D-modeller med Tripo direkt inom verktygets miljö, vilket enligt kanalens beskrivning samlar fler AI-baserade steg i Unreal Engine.\n\nUppdateringen lägger också till stöd för att importera Meshy-modeller tillsammans med deras texturer. Det ger ett mer sammanhållet arbetsflöde för användare som vill föra in AI-genererade 3D-resurser i projekt utan att beskrivningen anger att processen kräver separata manuella steg.\n\nFör Scene Gen-videor nämner Leartes nya inställningar för Duration och Seed. Dessa ger enligt beskrivningen mer kontroll över videogenereringen, men kanalen specificerar inte vilka värden som stöds eller exakt hur inställningarna påverkar resultatet.\n\nLeartes uppger att Nwiro AI Pro v1.1.16 och Integration Kit v1.0.17 är tillgängliga på Fab. Beskrivningen anger inte något separat lanseringsdatum för produkterna; videon laddades upp den 1 december 2026.",
+      "deep": "De namngivna AI-funktionerna är Tripo för bild-till-3D, Meshy för modellimport med texturer och Scene Gen med Duration- och Seed-kontroller. Källan beskriver funktionerna som delar av Nwiro AI:s arbetsflöde inuti Unreal Engine, men lämnar detaljer om modellkvalitet, kompatibilitet, prestanda och begränsningar ospecificerade.\n\nLeartes nämner versionsnumren Nwiro AI Pro v1.1.16 och Integration Kit v1.0.17 som aktuella i uppdateringen. Inga ytterligare produktversioner, mätvärden eller verifieringar av funktionerna anges i den medföljande beskrivningen.",
+      "en": {
+        "ttl": "Nwiro AI adds image-to-3D, Meshy imports and more Scene Gen control in Unreal Engine",
+        "sum": "Leartes describes a new Nwiro AI update for Unreal Engine with image-to-3D through Tripo, Meshy model imports with textures, and Duration and Seed settings for Scene Gen videos. The update includes Nwiro AI Pro v1.1.16 and Integration Kit v1.0.17.",
+        "full": "Leartes describes a new Nwiro AI update for workflows in Unreal Engine. The central feature is the ability to turn images into 3D models with Tripo inside the tool’s environment, which the channel presents as bringing more AI-based steps together in Unreal Engine.\n\nThe update also adds support for importing Meshy models together with their textures. This provides a more unified workflow for users who want to bring AI-generated 3D assets into projects, although the description does not state whether additional manual steps are required.\n\nFor Scene Gen videos, Leartes mentions new Duration and Seed settings. According to the description, these provide more control over video generation, but the channel does not specify the supported values or exactly how the settings affect results.\n\nLeartes states that Nwiro AI Pro v1.1.16 and Integration Kit v1.0.17 are available on Fab. The description does not give a separate product release date; the video was uploaded on December 1, 2026.",
+        "deep": "The named AI features are Tripo for image-to-3D, Meshy for model imports with textures, and Scene Gen with Duration and Seed controls. The source describes these features as part of the Nwiro AI workflow inside Unreal Engine, but does not provide details about model quality, compatibility, performance or limitations.\n\nLeartes names Nwiro AI Pro v1.1.16 and Integration Kit v1.0.17 as current in the update. No additional product versions, measurements or independent verification are provided in the supplied description."
+      },
+      "cat": "3d",
+      "date": "2026-12-01T15:00:23Z",
+      "meta": "Leartes · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=8C0d8Ep8lfY",
+      "img": "https://i.ytimg.com/vi/8C0d8Ep8lfY/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Leartes"
+      ],
+      "parts": [],
+      "views": 340,
+      "buzz": 50,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "fa7d6fcfbcf4254937b286089ec99ecba56c751d0993c3b737a748c4b81e9767",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Nwiro AI Pro v1.1.16",
+        "Integration Kit v1.0.17"
+      ]
+    },
     {
       "editorialStatus": "approved",
       "aiEvidence": "Still rewriting an entire image prompt just to fix one tiny detail? GPT Image 2.6 introduces a more precise way to edit AI-generated visuals. One",
@@ -310,6 +555,75 @@
       "sourceId": null,
       "newPlatforms": [
         "Tripo AI"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "TechDraw AI turns a sentence into a 3D CAD model and a dimensioned technical drawing. Here it models a turbofan jet engine from text: fan,",
+      "evidenceIds": [
+        1,
+        6,
+        11
+      ],
+      "id": "9CI9gXUj6G4",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "TechDraw AI skapar 3D-CAD och teknisk ritning från text",
+      "sum": "TechDraw AI visar hur en textprompt kan omvandlas till en 3D-CAD-modell av en turbofläktmotor, ändras med vanlig engelska och exporteras tillsammans med en måttsatt teknisk ritning. TechDraw AI betonar samtidigt att resultatet är en exteriör konceptmodell med tydliga avvikelser och inte en ingenjörsmodell av en verklig motor.",
+      "full": "TechDraw AI visar ett arbetsflöde där en mening används för att skapa en 3D-CAD-modell av en turbofläktmotor. Prompten beskriver bland annat en motor för ett passagerarflygplan, en total längd på 3,5 meter, en fläktdiameter på 2,0 meter, en rundad inloppskant, 22 svepta fläktblad, en spinner, en gondol, ett kärnutblås, en stjärtkona och en pylon för montering under en vinge.\n\nEfter den första genereringen ändras modellen med en textinstruktion. TechDraw AI ber systemet att göra gondolen längre och smalare, lägga till ett synligt mellanrum mellan fläktkåpan och kärnutblåset samt göra fläktbladen bredare och mer vridna. Den uppdaterade modellen innehåller delar och material och kan laddas ned i formaten STEP, STL, 3MF och GLB.\n\nArbetsflödet omfattar också skapandet av en teknisk ritning. TechDraw AI visar en ISO-ritning i A3-format med vyer framifrån, ovanifrån och från sidan, i tredje projektion. Resultatet är dock inte konsekvent i alla delar. Kanalens beskrivning anger att måtten i toppvyn inte stämmer överens med sidvyn, att fläktbladen blir svårtolkade i sidvyn och att pylonens hålangivelse inte motsvarar alla hål som ritats.\n\nTechDraw AI beskriver modellen som en exteriör konceptmodell. Den innehåller fläkt, spinner, gondol, kärnmunstycke och pylon, men inga verkliga kompressor- eller turbinsteg. Kanalen uppger också att fläkten blev 2020 millimeter i diameter i stället för de efterfrågade 2,0 meter, samt att material anges i noterna men saknas i ritningshuvudets materialfält. Varje AI-CAD-generering kostar enligt beskrivningen 80 krediter.",
+      "deep": "Beskrivningen visar ett textbaserat CAD-arbetsflöde i flera steg: först skapas en modell från geometriska och funktionella krav, därefter görs en förändring i vanlig engelska och slutligen genereras en teknisk ritning. Den första byggprocessen stoppades av skaparen för att lägga till ändringen, medan videons snabbspolade tidsförlopp döljer den faktiska väntetiden.\n\nDe exporterbara formaten är STEP, STL, 3MF och GLB. Ritningen anges som ISO, A3 och i tredje projektion, med fram-, topp- och sidovy. Kanalens egna kontrollpunkter visar att systemets dimensionshantering ännu kan ge motstridiga resultat: toppvyn anges med måtten 2340 i längd och 3500 i bredd, medan sidvyn anger 3500 i längd. Dessutom anges skalan som NTS och materialfältet i titelrutan är tomt, trots att Al 6061-T6 och Inconel 718 förekommer i noterna.\n\nTechDraw AI:s beskrivning stödjer därför ett användningsfall för snabb konceptframtagning och vidare granskning, men inte för att behandla resultatet som färdig konstruktionsdokumentation. Videon är en skärminspelning från TechDraw AI och kanalen uppger att den spelades in den 30 november 2026.",
+      "en": {
+        "ttl": "TechDraw AI creates 3D CAD and a technical drawing from text",
+        "sum": "TechDraw AI shows how a text prompt can be converted into a 3D CAD model of a turbofan engine, modified with plain English and exported alongside a dimensioned technical drawing. TechDraw AI also stresses that the result is an exterior concept model with clear discrepancies, not an engineering model of a real engine.",
+        "full": "TechDraw AI demonstrates a workflow in which a sentence is used to create a 3D CAD model of a turbofan engine. The prompt specifies a passenger-airliner engine, an overall length of 3.5 metres, a 2.0-metre fan diameter, a rounded inlet lip, 22 swept fan blades, a spinner, a nacelle, a core exhaust, a tail cone and a pylon for mounting under a wing.\n\nThe model is then modified with a text instruction. TechDraw AI asks the system to make the nacelle longer and slimmer, add a visible gap between the fan cowl and the core exhaust, and make the fan blades wider and more twisted. The updated model includes parts and materials and can be downloaded in STEP, STL, 3MF and GLB formats.\n\nThe workflow also includes generating a technical drawing. TechDraw AI shows an ISO A3 drawing with front, top and side views in third-angle projection. However, the result is not fully consistent. The channel’s description says that the dimensions in the top view do not match the side view, that the fan blades become difficult to interpret in the side view, and that the pylon hole callout does not correspond to all the holes that were drawn.\n\nTechDraw AI describes the model as an exterior concept model. It contains the fan, spinner, nacelle, core nozzle and pylon, but no actual compressor or turbine stages. The channel also reports that the fan measured 2020 millimetres instead of the requested 2.0 metres, while materials appear in the notes but not in the drawing title block’s material field. Each AI CAD generation costs 80 credits according to the description.",
+        "deep": "The description presents a text-based CAD workflow in several stages: a model is first created from geometric and functional requirements, then modified in plain English, and finally used to generate a technical drawing. The initial build was stopped by the creator to request the change, while the sped-up timelapse hides the actual waiting time.\n\nThe export formats are STEP, STL, 3MF and GLB. The drawing is specified as ISO, A3 and third-angle projection, with front, top and side views. The channel’s own checks show that the system can still produce conflicting dimensions: the top view is labelled 2340 long and 3500 wide, while the side view states 3500 long. The scale is also marked NTS, and the title block’s material field is empty even though Al 6061-T6 and Inconel 718 appear in the notes.\n\nTechDraw AI’s description therefore supports a use case for rapid concept development and subsequent review, but not treating the output as finished engineering documentation. The video is a screen recording from TechDraw AI, and the channel says it was recorded on 30 November 2026."
+      },
+      "cat": "3d",
+      "date": "2026-12-01T08:30:15Z",
+      "meta": "TechDraw AI · 2026-12-01",
+      "url": "https://www.youtube.com/watch?v=9CI9gXUj6G4",
+      "img": "https://i.ytimg.com/vi/9CI9gXUj6G4/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "TechDraw AI"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "The prompt: \"A turbofan jet engine for a passenger airliner. Overall length 3.5 m, fan diameter 2.0 m. Rounded inlet lip at the front, a large fan with 22 swept blades and a pointed spinner cone in the center. The nacelle tapers toward the rear to a narrower core exhaust nozzle with a tail cone sticking out. Add a pylon mount on top to attach it under a wing.\""
+        },
+        {
+          "t": 1,
+          "l": "AI CAD builds the 3D model step by step"
+        },
+        {
+          "t": 10,
+          "l": "A change in plain English: \"make the nacelle longer and slimmer, add a visible gap between the fan cowl and the core exhaust (separate bypass nozzle), and make the fan blades wider with more twist\""
+        },
+        {
+          "t": 13,
+          "l": "The updated model, with parts and materials; downloads as STEP, STL, 3MF and GLB"
+        },
+        {
+          "t": 18,
+          "l": "Create technical drawing: ISO, A3, third-angle, front, top and side views"
+        },
+        {
+          "t": 21,
+          "l": "The finished drawing"
+        }
+      ],
+      "views": 7,
+      "buzz": 31,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "e4fb995c4315beabca2b5baa9eb87de3d8f4a75433d9911da30d2dca03e5324a",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "TechDraw AI"
       ]
     },
     {
@@ -1517,6 +1831,50 @@
       "sourceId": null,
       "newPlatforms": [
         "Tripo3D"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Create a cute and realistic AI mirror selfie using this amazing ChatGPT photo editing prompt! 😍 Try this trending AI photo editing prompt to transform",
+      "evidenceIds": [
+        1,
+        2,
+        5
+      ],
+      "id": "TDyTf7s7HQs",
+      "tag": "img",
+      "lab": "Bild",
+      "ico": "📷",
+      "ttl": "Så skapar du en söt spegelselfie med ChatGPTs AI-bildredigering",
+      "sum": "Kanalen TECH SIKHO AT HOME visar hur en bildredigeringsprompt för ChatGPT kan förvandla ett foto till en realistisk spegelselfie med en vit hjärttröja, rörig knut, ljusblå jeans och ett mjukt estetiskt rum.",
+      "full": "TECH SIKHO AT HOME lyfter fram ett arbetsflöde för AI-bildredigering där en befintlig bild kombineras med en detaljerad ChatGPT-prompt. Enligt kanalens beskrivning är målet att skapa en söt och realistisk spegelselfie med en tydligt angiven stil och miljö.\n\nPrompten beskrivs som ett sätt att förändra fotot så att motivet får en fluffig vit tröja med hjärtmotiv, frisyr med rörig knut, ljusblå jeans och en mjuk, estetisk bakgrund som liknar ett rum. Kanalen framställer resultatet som en realistisk och stilren AI-bild snarare än som en vanlig fotojustering.\n\nArbetsflödet är avsett att vara enkelt: användaren provar den angivna prompten i ChatGPTs bildgenerering och använder den för att skapa eller redigera en spegelselfie. Beskrivningen positionerar metoden som en del av aktuella trender inom AI-fotoredigering och AI-porträtt, men redovisar inga oberoende tester, jämförelser eller mätningar av resultatens kvalitet.",
+      "deep": "Kanalens beskrivning nämner uttryckligen ChatGPTs fotoredigering, AI-bildgenerering och en kopierbar fotoprompt. Den konkreta användningen är att omvandla ett foto till en spegelselfie med flera fördefinierade visuella element: fluffig vit hjärttröja, rörig knut, ljusblå jeans och ett mjukt estetiskt rumsutseende.\n\nMaterialet beskriver även resultatet som realistiskt, modernt och estetiskt, samt kopplar arbetsflödet till AI-porträtt, AI-selfies och sociala mediers bildtrender. Det finns däremot inga uppgifter om exakt prompttext, vilka indataformat som stöds, hur många redigeringssteg som krävs eller hur väl olika ansikten och bakgrunder bevaras. Uppgifterna återges därför som kanalens instruktion och beskrivning, inte som verifierade prestandapåståenden.",
+      "en": {
+        "ttl": "How to create a cute mirror selfie with ChatGPT’s AI image editing",
+        "sum": "TECH SIKHO AT HOME presents a ChatGPT image-editing prompt that can transform a photo into a realistic mirror selfie with a white heart sweater, messy bun, light blue jeans and a soft room background.",
+        "full": "TECH SIKHO AT HOME presents an AI image-editing workflow that combines an existing photo with a detailed ChatGPT prompt. According to the channel’s description, the goal is to create a cute and realistic mirror selfie with a clearly defined style and setting.\n\nThe prompt is described as a way to alter the photo so the subject has a fluffy white heart sweater, a messy bun hairstyle, light blue jeans and a soft, aesthetic room-like background. The channel frames the result as a realistic and stylish AI image rather than a conventional photo adjustment.\n\nThe workflow is intended to be simple: users try the described prompt in ChatGPT’s image generation and use it to create or edit a mirror selfie. The description places the method within current AI photo-editing and AI portrait trends, but provides no independent tests, comparisons or quality measurements.",
+        "deep": "The channel’s description explicitly mentions ChatGPT photo editing, AI image generation and a copyable photo prompt. The concrete use case is transforming a photo into a mirror selfie with several predefined visual elements: a fluffy white heart sweater, messy bun, light blue jeans and a soft aesthetic room appearance.\n\nThe material also describes the result as realistic, stylish and aesthetic, and connects the workflow to AI portraits, AI selfies and social-media image trends. It does not provide the exact prompt text, supported input formats, the number of editing steps or information about how well faces and backgrounds are preserved. These details are therefore presented as the channel’s instructions and description, not as verified performance claims."
+      },
+      "cat": "foto",
+      "date": "2026-11-28T01:30:22Z",
+      "meta": "TECH SIKHO AT HOME · 2026-11-28",
+      "url": "https://www.youtube.com/watch?v=TDyTf7s7HQs",
+      "img": "https://i.ytimg.com/vi/TDyTf7s7HQs/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "TECH SIKHO AT HOME"
+      ],
+      "parts": [],
+      "views": 4527,
+      "buzz": 64,
+      "sourceCheckedAt": "2026-12-02T12:26:46.789Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "a9f20cb7061213fbbf35a9420fd7d032bf7e9216e155b695cbd9ddc61a32d1ed",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "ChatGPT"
       ]
     },
     {
@@ -52567,7 +52925,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCSpFnDQr88xCZ80N-X7t0nQ",
       "uploadsPlaylist": "UUSpFnDQr88xCZ80N-X7t0nQ",
@@ -52587,7 +52945,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC6P24bhhCmMPOcujA9PKPTA",
       "uploadsPlaylist": "UU6P24bhhCmMPOcujA9PKPTA",
@@ -52607,7 +52965,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCbvIIQc5Jo9-jIXnkPe03oA",
       "uploadsPlaylist": "UUbvIIQc5Jo9-jIXnkPe03oA",
@@ -52627,7 +52985,7 @@
       "group": "🎬 Film & video",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCc0D1yh3TGE8dJSLm9VmEdg",
       "uploadsPlaylist": "UUc0D1yh3TGE8dJSLm9VmEdg",
@@ -52647,7 +53005,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC3DkFux8Iv-aYnTRWzwaiBA",
       "uploadsPlaylist": "UU3DkFux8Iv-aYnTRWzwaiBA",
@@ -52667,7 +53025,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5bp5_6h-ZxkBz6S_33ZUVg",
       "uploadsPlaylist": "UU5bp5_6h-ZxkBz6S_33ZUVg",
@@ -52687,7 +53045,7 @@
       "group": "📷 Foto & bild",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC_43mQmHwHPTBBqImFrWU3Q",
       "uploadsPlaylist": "UU_43mQmHwHPTBBqImFrWU3Q",
@@ -52707,7 +53065,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCOKHwx1VCdgnxwbjyb9Iu1g",
       "uploadsPlaylist": "UUOKHwx1VCdgnxwbjyb9Iu1g",
@@ -52727,7 +53085,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCGSJevmBuDyxjLLOBNaYMGA",
       "uploadsPlaylist": "UUGSJevmBuDyxjLLOBNaYMGA",
@@ -52747,7 +53105,7 @@
       "group": "🧊 3D",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCWWybvw9jnpOdJq_6wTHryA",
       "uploadsPlaylist": "UUWWybvw9jnpOdJq_6wTHryA",
@@ -52767,7 +53125,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCdcemy56JtVTrsFIOoqvV8g",
       "uploadsPlaylist": "UUdcemy56JtVTrsFIOoqvV8g",
@@ -52787,7 +53145,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCpyUGZeMUtOvt57UACw3H2g",
       "uploadsPlaylist": "UUpyUGZeMUtOvt57UACw3H2g",
@@ -52807,7 +53165,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCIcCXe3iWo6lq-iWKV40Oug",
       "uploadsPlaylist": "UUIcCXe3iWo6lq-iWKV40Oug",
@@ -52827,7 +53185,7 @@
       "group": "🎵 Ljud & musik",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC9Tyxi96fEu0ho4mlxOEdOQ",
       "uploadsPlaylist": "UU9Tyxi96fEu0ho4mlxOEdOQ",
@@ -52847,7 +53205,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UChpleBmo18P08aKCIgti38g",
       "uploadsPlaylist": "UUhpleBmo18P08aKCIgti38g",
@@ -52867,7 +53225,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5Wz4fFacYuON6IKbhSa7Zw",
       "uploadsPlaylist": "UU5Wz4fFacYuON6IKbhSa7Zw",
@@ -52887,7 +53245,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UClnFtyUEaxQOCd1s5NKYGFA",
       "uploadsPlaylist": "UUlnFtyUEaxQOCd1s5NKYGFA",
@@ -52907,7 +53265,7 @@
       "group": "🤖 AI-verktyg",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCCKx8mAHiFus-XYQLy_WnaA",
       "uploadsPlaylist": "UUCKx8mAHiFus-XYQLy_WnaA",
@@ -52927,7 +53285,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCBJycsmduvYEL83R_U4JriQ",
       "uploadsPlaylist": "UUBJycsmduvYEL83R_U4JriQ",
@@ -52947,7 +53305,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
       "uploadsPlaylist": "UUXuqSBlHAE6Xw-yeJA0Tunw",
@@ -52967,7 +53325,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw",
       "uploadsPlaylist": "UUVYamHliCI9rw1tHR1xbkfw",
@@ -52987,7 +53345,7 @@
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCO2x-p9gg9TLKneXlibGR7w",
       "uploadsPlaylist": "UUO2x-p9gg9TLKneXlibGR7w",
@@ -53007,7 +53365,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "uploadsPlaylist": "UUIgnGlGkVRhd4qNFcEwLL4A",
@@ -53027,7 +53385,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCED3hlYdD0SlCff7jJ8tF3Q",
       "uploadsPlaylist": "UUED3hlYdD0SlCff7jJ8tF3Q",
@@ -53047,7 +53405,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC_RovKmk0OCbuZjA8f08opw",
       "uploadsPlaylist": "UU_RovKmk0OCbuZjA8f08opw",
@@ -53067,7 +53425,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCqWZ4KJCEanRytZtqKk0I_w",
       "uploadsPlaylist": "UUqWZ4KJCEanRytZtqKk0I_w",
@@ -53087,7 +53445,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCwSozl89jl2zUDzQ4jGJD3g",
       "uploadsPlaylist": "UUwSozl89jl2zUDzQ4jGJD3g",
@@ -53107,7 +53465,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC9Ryt3XOGYBoAJVsBHNGDzA",
       "uploadsPlaylist": "UU9Ryt3XOGYBoAJVsBHNGDzA",
@@ -53127,7 +53485,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCHhYXsLBEVVnbvsq57n1MTQ",
       "uploadsPlaylist": "UUHhYXsLBEVVnbvsq57n1MTQ",
@@ -53147,7 +53505,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
       "uploadsPlaylist": "UUNJ1Ymd5yFuUPtn21xtRbbw",
@@ -53167,7 +53525,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCMrvLMUITAImCHMOhX88PYQ",
       "uploadsPlaylist": "UUMrvLMUITAImCHMOhX88PYQ",
@@ -53187,7 +53545,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNMK68M-Al4hRUcew07TnUA",
       "uploadsPlaylist": "UUNMK68M-Al4hRUcew07TnUA",
@@ -53207,7 +53565,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCGKjGGjdl-GzEcFPf1EQwqw",
       "uploadsPlaylist": "UUGKjGGjdl-GzEcFPf1EQwqw",
@@ -53227,7 +53585,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCzsd4-oyHhNbAXfceOQ5HTw",
       "uploadsPlaylist": "UUzsd4-oyHhNbAXfceOQ5HTw",
@@ -53247,7 +53605,7 @@
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
       "subscriberCount": null,
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg",
       "uploadsPlaylist": "UUbfYPyITQ-7l4upoX8nvctg",
@@ -53257,75 +53615,75 @@
   ],
   "categoryChecks": {
     "foto": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 1
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-01T23:56:10.070Z",
+    "calculatedAt": "2026-12-02T12:26:46.789Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 1.795412444149514,
-      "mai-image-2-6": 0.5385853556631204,
+      "chatgpt-images-2-0": 1.7050922855982924,
+      "mai-image-2-6": 0.511491238723376,
       "midjourney-v8-2": 0,
       "runway-gen-4-5": 0,
       "google-veo-3-1": 0,
-      "flux-2": 0.05377854329124596,
-      "elevenlabs": 3.63615826804285,
+      "flux-2": 0,
+      "elevenlabs": 3.453237406400645,
       "elevenmusic": 0,
-      "heygen": 0.07562930492145559,
+      "heygen": 0.07182469120504553,
       "kling-3-0": 0,
       "freepik-ai": 0,
-      "adobe-firefly": 0.13653594615795225,
+      "adobe-firefly": 0.12966735819360345,
       "leonardo-ai": 0,
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 6.294355839291786,
+      "higgsfield": 5.977711483152243,
       "krea-ai": 0,
-      "spline-ai": 0.1162794351607121,
+      "spline-ai": 0.11042987281965515,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.4845005307131406,
+      "meshy-ai": 0.41090019889353624,
       "magnific-ai": 0,
-      "seedance-2-5": 4.26648033526352,
-      "ideogram-v3": 1.2233107152164542,
+      "seedance-2-5": 4.051850442509706,
+      "ideogram-v3": 1.16177075089472,
       "wan-2-7": 0,
-      "wan-3-0": 0.5833901581084127,
+      "wan-3-0": 0.5540420872797434,
       "nano-banana-pro": 0,
-      "nano-banana-2": 0.49769113635416773,
-      "seedream-4": 0.964147272032121,
+      "nano-banana-2": 0.4726542472028621,
+      "seedream-4": 0.9156448041114869,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.626162833672723,
-      "hunyuan3d": 1.6675861649641326,
+      "tripo-3-1": 0.5946630372886152,
+      "hunyuan3d": 1.583696445190729,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
@@ -53333,11 +53691,11 @@
       "vidu-q3": 0,
       "ltx-2": 0,
       "luma-genie": 0,
-      "hitem3d": 0.2646709407690837,
+      "hitem3d": 0.25135638376461306,
       "stable-audio-3-0": 0,
       "synthesia": 0,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.20857956755223017,
+      "gemini-omni-flash": 0.1980867475468599,
       "luma-agents": 0
     }
   },
@@ -53375,8 +53733,8 @@
   },
   "newsUpdate": {
     "status": "success",
-    "attemptedAt": "2026-12-01T19:14:35.114Z",
-    "completedAt": "2026-12-01T19:15:45.826Z"
+    "attemptedAt": "2026-12-02T12:26:46.789Z",
+    "completedAt": "2026-12-02T12:28:25.872Z"
   },
   "profileAudit": {
     "completedAt": "2026-11-25T05:41:36.300Z",

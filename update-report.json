@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-01T19:14:35.114Z",
+  "startedAt": "2026-12-02T12:26:46.789Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-01T19:14:35.114Z",
+      "checkedAt": "2026-12-02T12:26:46.789Z",
       "found": 1
     }
   },
-  "apiCalls": 9,
-  "cacheHits": 162,
+  "apiCalls": 13,
+  "cacheHits": 165,
   "rssChannels": 35,
   "selection": {
-    "fetched": 166,
-    "relevant": 37,
-    "supported": 28
+    "fetched": 168,
+    "relevant": 42,
+    "supported": 33
   },
   "rejected": [
     {
@@ -136,24 +136,29 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "C7_8II_9lsI",
+      "title": "Tripo AI H3.5 Overview True 3D Fidelity – Next Level AI 3D Model Generation #tripo3d #3d #3dmodeling",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "Aacb8ZOKZrE",
+      "title": "Can AI Create an Entire Movie? 🤯 | The Future of Cinema Explained in Telugu #Shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "4EI16l0IT_U",
+      "title": "Secret AI Tool 😱 Unlimited AI Video Generation | No Limits?अन्य अच्छे विकल्प:",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "9eTN1rlhWLE",
       "title": "Kling AI 4.0 is here 🔥 New version, new possibilities #KlingAI #KlingAI40 #viral #AIVideo #techvideo",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "RdDUBGOm_30",
-      "title": "ChatGPT AI Photo Editing 😱🔥 New Viral Photo Editing Prompt | ChatGPT AI Editing #shorts #trending",
+      "video": "9-iH0Lb_vnc",
+      "title": "30 November 2026",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "_gmCir_vI_E",
-      "title": "Tencent's Hy3D 3.6 Turns One Photo Into a 2-Million-Face 3D Model",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        2,
-        5,
-        14
-      ]
     },
     {
       "video": "QBe_WYUKATM",
@@ -166,29 +171,29 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "OM9Fgi_-V10",
-      "title": "😱 Google Gemini Photo Editing 🔥 |Viral AI Photo Editing Prompts |Gemini AI Editing Tutorial #shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "9-iMzvzNkZw",
       "title": "How to Create Cinematic AI Motocross Videos | AI Filmmaking Tutorial for Beginners",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "yVVwodIadeI",
+      "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-01T19:15:45.826Z",
+  "accepted": 6,
+  "completedAt": "2026-12-02T12:28:25.872Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 9,
+    "runRequests": 13,
     "blockedBy": null,
     "day": {
-      "requests": 27,
-      "reservedMicrousd": 340485
+      "requests": 13,
+      "reservedMicrousd": 159007
     },
     "month": {
-      "requests": 27,
-      "reservedMicrousd": 340485
+      "requests": 40,
+      "reservedMicrousd": 499492
     },
     "limits": {
       "dayMicrousd": 500000,
