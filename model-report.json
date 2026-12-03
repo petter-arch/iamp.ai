@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-01T23:56:10.070Z",
+  "startedAt": "2026-12-03T05:07:10.002Z",
   "mode": "profiles",
   "total": 49,
   "attempted": 49,
@@ -17,19 +17,19 @@
       "message": "Official source HTTP 403"
     },
     {
-      "platform": "luma-ray3",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
       "platform": "suno-v5-5",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "stable-diffusion-3-5",
+      "platform": "luma-ray3",
       "message": "Official source changed; manual verification needed"
     },
     {
       "platform": "krea-ai",
+      "message": "Official source changed; manual verification needed"
+    },
+    {
+      "platform": "stable-diffusion-3-5",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -53,11 +53,11 @@
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "hunyuan3d",
-      "message": "Official source HTTP 503"
+      "platform": "rodin-hyper3d",
+      "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "rodin-hyper3d",
+      "platform": "hunyuan3d",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -98,28 +98,28 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 19,
-    "fetch-failed": 6,
-    "baseline": 8,
-    "changed": 16
+    "unchanged-unverified": 18,
+    "fetch-failed": 5,
+    "baseline": 9,
+    "changed": 17
   },
   "health": {
-    "stale": 43,
-    "failed": 6
+    "stale": 44,
+    "failed": 5
   },
   "scheduled": 49,
   "skipped": 0,
-  "completedAt": "2026-12-01T23:56:32.541Z",
+  "completedAt": "2026-12-03T05:07:36.241Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-01T23:56:32.545Z"
+      "checkedAt": "2026-12-03T05:07:36.246Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-12-01T23:56:32.545Z"
+      "checkedAt": "2026-12-03T05:07:36.246Z"
     }
   }
 }
