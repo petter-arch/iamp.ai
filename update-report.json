@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-03T00:26:37.471Z",
+  "startedAt": "2026-12-03T16:32:27.712Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
+      "checkedAt": "2026-12-03T16:32:27.712Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
+      "checkedAt": "2026-12-03T16:32:27.712Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
-      "found": 4
+      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "found": 3
     },
     "3d": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
+      "checkedAt": "2026-12-03T16:32:27.712Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
+      "checkedAt": "2026-12-03T16:32:27.712Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
+      "checkedAt": "2026-12-03T16:32:27.712Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-03T00:26:37.471Z",
-      "found": 4
+      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "found": 2
     }
   },
-  "apiCalls": 11,
-  "cacheHits": 156,
+  "apiCalls": 7,
+  "cacheHits": 161,
   "rssChannels": 35,
   "selection": {
-    "fetched": 166,
-    "relevant": 40,
-    "supported": 30
+    "fetched": 160,
+    "relevant": 36,
+    "supported": 27
   },
   "rejected": [
     {
@@ -98,26 +98,6 @@
       ]
     },
     {
-      "video": "sOhCj57y_P4",
-      "title": "FLUX 3 Klein FREE on Kaggle: Unlimited Free AI Image Generator + Editor (No GPU + No Subscription)",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        3,
-        6,
-        22
-      ]
-    },
-    {
-      "video": "jos8mWccVNE",
-      "title": "Einsia Launches RoboUniverse Robot Simulators #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
       "video": "sOMpe69Zq1Y",
       "title": "One Prompt Built This AAA Shooter",
       "stage": "classification-evidence",
@@ -134,13 +114,18 @@
       ]
     },
     {
-      "video": "OZNN85TWzeo",
-      "title": "REVIVER | 15-Minute AI Film",
-      "stage": "insufficient-article-source"
+      "video": "sOhCj57y_P4",
+      "title": "FLUX 3 Klein FREE on Kaggle: Unlimited Free AI Image Generator + Editor (No GPU + No Subscription)",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        6,
+        22
+      ]
     },
     {
-      "video": "4omPdu3mAEE",
-      "title": "Get Your Uber Eats Via Drone",
+      "video": "OZNN85TWzeo",
+      "title": "REVIVER | 15-Minute AI Film",
       "stage": "insufficient-article-source"
     },
     {
@@ -149,8 +134,23 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "C7_8II_9lsI",
+      "title": "Tripo AI H3.5 Overview True 3D Fidelity – Next Level AI 3D Model Generation #tripo3d #3d #3dmodeling",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "Aacb8ZOKZrE",
       "title": "Can AI Create an Entire Movie? 🤯 | The Future of Cinema Explained in Telugu #Shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "4omPdu3mAEE",
+      "title": "Get Your Uber Eats Via Drone",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "9-iH0Lb_vnc",
+      "title": "30 November 2026",
       "stage": "insufficient-article-source"
     },
     {
@@ -159,34 +159,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "9-iMzvzNkZw",
-      "title": "How to Create Cinematic AI Motocross Videos | AI Filmmaking Tutorial for Beginners",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "C7_8II_9lsI",
-      "title": "Tripo AI H3.5 Overview True 3D Fidelity – Next Level AI 3D Model Generation #tripo3d #3d #3dmodeling",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "yVVwodIadeI",
       "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 6,
-  "completedAt": "2026-12-03T00:27:56.662Z",
+  "accepted": 5,
+  "completedAt": "2026-12-03T16:33:25.239Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 11,
+    "runRequests": 7,
     "blockedBy": null,
     "day": {
-      "requests": 11,
-      "reservedMicrousd": 139000
+      "requests": 18,
+      "reservedMicrousd": 219254
     },
     "month": {
-      "requests": 51,
-      "reservedMicrousd": 638492
+      "requests": 58,
+      "reservedMicrousd": 718746
     },
     "limits": {
       "dayMicrousd": 500000,
