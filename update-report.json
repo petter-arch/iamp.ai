@@ -1,65 +1,46 @@
 {
-  "startedAt": "2026-12-03T16:32:27.712Z",
+  "startedAt": "2026-12-04T03:10:23.290Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "checkedAt": "2026-12-04T03:10:23.290Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "checkedAt": "2026-12-04T03:10:23.290Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
-      "found": 3
+      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "found": 2
     },
     "3d": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "checkedAt": "2026-12-04T03:10:23.290Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "checkedAt": "2026-12-04T03:10:23.290Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
+      "checkedAt": "2026-12-04T03:10:23.290Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-03T16:32:27.712Z",
-      "found": 2
+      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "found": 5
     }
   },
-  "apiCalls": 7,
-  "cacheHits": 161,
+  "apiCalls": 5,
+  "cacheHits": 155,
   "rssChannels": 35,
   "selection": {
-    "fetched": 160,
-    "relevant": 36,
-    "supported": 27
+    "fetched": 154,
+    "relevant": 33,
+    "supported": 24
   },
   "rejected": [
-    {
-      "video": "GOX594srvU4",
-      "title": "How We Built CorridorKey 2.0 | Live Demo & Q&A (REPLAY)",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        4
-      ]
-    },
-    {
-      "video": "Dl3dmbaJNwE",
-      "title": "Can it Eliminate the Flickering?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        2,
-        3
-      ]
-    },
     {
       "video": "gUlFwEG_lD0",
       "title": "They're Making Robot Bees Now?",
@@ -124,13 +105,27 @@
       ]
     },
     {
-      "video": "OZNN85TWzeo",
-      "title": "REVIVER | 15-Minute AI Film",
-      "stage": "insufficient-article-source"
+      "video": "jFIRYTqARbo",
+      "title": "Xiaomi Taught One AI to Drive Cars and Run Robots #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
+      ]
     },
     {
-      "video": "4EI16l0IT_U",
-      "title": "Secret AI Tool 😱 Unlimited AI Video Generation | No Limits?अन्य अच्छे विकल्प:",
+      "video": "jos8mWccVNE",
+      "title": "Einsia Launches RoboUniverse Robot Simulators #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "video": "OZNN85TWzeo",
+      "title": "REVIVER | 15-Minute AI Film",
       "stage": "insufficient-article-source"
     },
     {
@@ -139,18 +134,13 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "4EI16l0IT_U",
+      "title": "Secret AI Tool 😱 Unlimited AI Video Generation | No Limits?अन्य अच्छे विकल्प:",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "Aacb8ZOKZrE",
       "title": "Can AI Create an Entire Movie? 🤯 | The Future of Cinema Explained in Telugu #Shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "4omPdu3mAEE",
-      "title": "Get Your Uber Eats Via Drone",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "9-iH0Lb_vnc",
-      "title": "30 November 2026",
       "stage": "insufficient-article-source"
     },
     {
@@ -162,21 +152,26 @@
       "video": "yVVwodIadeI",
       "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "9-iH0Lb_vnc",
+      "title": "30 November 2026",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-03T16:33:25.239Z",
+  "accepted": 2,
+  "completedAt": "2026-12-04T03:10:55.092Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 7,
+    "runRequests": 5,
     "blockedBy": null,
     "day": {
-      "requests": 18,
-      "reservedMicrousd": 219254
+      "requests": 5,
+      "reservedMicrousd": 61918
     },
     "month": {
-      "requests": 58,
-      "reservedMicrousd": 718746
+      "requests": 63,
+      "reservedMicrousd": 780664
     },
     "limits": {
       "dayMicrousd": 500000,
