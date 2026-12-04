@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-03T05:07:10.002Z",
+  "startedAt": "2026-12-04T05:59:37.874Z",
   "mode": "profiles",
   "total": 49,
   "attempted": 49,
@@ -25,11 +25,11 @@
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "krea-ai",
+      "platform": "stable-diffusion-3-5",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "stable-diffusion-3-5",
+      "platform": "krea-ai",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -98,9 +98,9 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 18,
+    "unchanged-unverified": 19,
+    "baseline": 8,
     "fetch-failed": 5,
-    "baseline": 9,
     "changed": 17
   },
   "health": {
@@ -109,17 +109,17 @@
   },
   "scheduled": 49,
   "skipped": 0,
-  "completedAt": "2026-12-03T05:07:36.241Z",
+  "completedAt": "2026-12-04T05:59:59.070Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-03T05:07:36.246Z"
+      "checkedAt": "2026-12-04T05:59:59.071Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-12-03T05:07:36.246Z"
+      "checkedAt": "2026-12-04T05:59:59.071Z"
     }
   }
 }
