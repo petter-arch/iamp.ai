@@ -1,6 +1,685 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "Turn any image into a real, editable SVG vector file with Unlimited-SVG, a FREE open-source AI model from Baidu, running 100% locally in ComfyUI. In",
+    "evidenceIds": [
+      1,
+      4,
+      7
+    ],
+    "id": "io09xKsBDQc",
+    "tag": "mdl",
+    "lab": "Teknik",
+    "ico": "⚙️",
+    "ttl": "Gratis lokal AI från Baidu gör bilder till redigerbara SVG-filer",
+    "sum": "Olivio Sarikas visar hur Unlimited-SVG, en kostnadsfri AI-modell med öppen källkod från Baidu, kan omvandla bilder till redigerbara SVG-vektorfiler lokalt i ComfyUI. Videon går igenom installation, modellfil, viktiga inställningar och kända begränsningar.",
+    "full": "Enligt kanalen Olivio Sarikas kan Unlimited-SVG omvandla en vanlig bild till en riktig, redigerbar SVG-vektorfil. Modellen beskrivs som kostnadsfri och öppen källkod från Baidu, och körs helt lokalt i ComfyUI i stället för genom en extern tjänst.\n\nVideon fokuserar på den praktiska arbetsgången för att få systemet att fungera. Sarikas visar hur den anpassade ComfyUI-noden installeras, vilken modellfil som behövs och vilka inställningar som spelar störst roll för resultatet. Syftet är att undvika att processen tar flera minuter och ändå slutar med en trasig fil.\n\nKanalen beskriver också arbetsflödets begränsningar. Videon lovar därför inte att alla bilder konverteras felfritt, utan tar upp var Unlimited-SVG fungerar bra och var modellen fortfarande har problem. En separat länk nämns dessutom till ett bild-till-SVG-arbetsflöde med Potrace, men beskrivningen ger inga ytterligare detaljer om hur det jämförs med Unlimited-SVG.",
+    "deep": "Unlimited-SVG presenteras som ett lokalt AI-arbetsflöde för bild-till-vektor-konvertering, där resultatet ska vara en SVG-fil som går att redigera. ComfyUI fungerar som körmiljö, och en särskild nod från Nynxz nämns i källmaterialet. Olivio Sarikas hänvisar även till en egen modifierad version av noden.\n\nDet källstödda användningsområdet är alltså inte allmän bildgenerering, utan att skapa redigerbara vektorfiler från befintliga bilder. De konkreta installationsdelarna som nämns är ComfyUI-noden, rätt modellfil och relevanta inställningar. Beskrivningen anger inte vilka filformat som stöds utöver den resulterande SVG-filen, vilka maskinvarukrav som gäller eller hur kvaliteten mäts.\n\nVideon är publicerad av Olivio Sarikas och uppgifterna återges som kanalens demonstration och bedömning. Källan innehåller ingen oberoende testning, inga prestandasiffror och inget produktlanseringsdatum.",
+    "en": {
+      "ttl": "Free local AI from Baidu turns images into editable SVG files",
+      "sum": "Olivio Sarikas shows how Unlimited-SVG, a free open-source AI model from Baidu, can convert images into editable SVG vector files locally in ComfyUI. The video covers installation, the model file, important settings, and known limitations.",
+      "full": "According to the Olivio Sarikas channel, Unlimited-SVG can convert an ordinary image into a real, editable SVG vector file. The model is described as free and open source from Baidu, and it runs entirely locally in ComfyUI rather than through an external service.\n\nThe video focuses on the practical workflow required to make the system work. Sarikas shows how to install the custom ComfyUI node, which model file is needed, and which settings matter most for the result. The aim is to avoid waiting several minutes only to receive a broken file.\n\nThe channel also discusses the workflow’s limitations. The video therefore does not claim that every image will convert flawlessly, but addresses where Unlimited-SVG works well and where the model still struggles. A separate link to an image-to-SVG workflow using Potrace is also mentioned, although the description provides no further comparison details.",
+      "deep": "Unlimited-SVG is presented as a local AI workflow for converting images into editable vector files, with an SVG file as the output. ComfyUI serves as the runtime environment, and a dedicated node by Nynxz is mentioned in the source. Olivio Sarikas also links to a modified version of the node.\n\nThe supported use case is therefore not general image generation, but producing editable vector files from existing images. The concrete setup elements named in the source are the ComfyUI node, the correct model file, and relevant settings. The description does not specify supported input formats beyond the resulting SVG file, hardware requirements, or how quality is measured.\n\nThe video was published by Olivio Sarikas, and the claims are presented as the channel’s demonstration and assessment. The source contains no independent testing, performance figures, or product release date."
+    },
+    "cat": "tech",
+    "date": "2026-12-04T21:23:00Z",
+    "meta": "Olivio Sarikas · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=io09xKsBDQc",
+    "img": "https://i.ytimg.com/vi/io09xKsBDQc/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Olivio Sarikas"
+    ],
+    "parts": [],
+    "views": 157,
+    "buzz": 46,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "d499664025ab34460596ecc1466dea1640e0a68308d50d2b5c6132ccf445e24e",
+    "trusted": true,
+    "sourceId": "oliviosarikas",
+    "newPlatforms": [
+      "Unlimited-SVG"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Black Forest Labs has introduced FLUX 3.1 Image, bringing faster AI image generation, targeted editing and support for up to 4K resolution. With mask-based editing,",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "mWO-4gDyJjc",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "FLUX 3.1 Image kombinerar snabb bildgenerering med maskbaserad redigering",
+    "sum": "AI@GermanBhashi beskriver FLUX 3.1 Image som en bildmodell från Black Forest Labs med generering på ungefär tre sekunder, riktad redigering och stöd för upplösningar på upp till 4K. Beskrivningen nämner också maskbaserad redigering och API-priser för 1-megapixelbilder.",
+    "full": "AI@GermanBhashi rapporterar om FLUX 3.1 Image från Black Forest Labs, en AI-modell för bildgenerering som enligt kanalens beskrivning fokuserar på högre hastighet, riktad redigering och stöd för upplösningar på upp till 4K. Kanalen anger att modellen siktar på att skapa bilder på ungefär tre sekunder.\n\nEn central funktion är maskbaserad redigering. Den låter skapare markera ett specifikt område i en bild och beskriva vilka ändringar som ska göras där. Arbetsflödet är därmed inriktat på lokala justeringar snarare än att hela bilden måste genereras om, även om kanalens beskrivning inte anger hur exakt redigeringen fungerar i praktiken.\n\nBeskrivningen anger publicerade API-priser för 1-megapixelbilder: 0,015 dollar per bild i Fast Mode och 0,030 dollar per bild i Quality Mode. AI@GermanBhashi kopplar användningsområdet till designers, marknadsföringsbyråer och e-handelsföretag, men presenterar detta som modellens målgrupper och en möjlig påverkan på kreativ produktion, inte som resultat från ett oberoende test.",
+    "deep": "AI@GermanBhashi framhåller tre konkreta delar av FLUX 3.1 Image: snabb bildgenerering, riktad redigering och stöd för upp till 4K. Den uppgivna genereringstiden är cirka tre sekunder, men kanalen betonar att den faktiska hastigheten och redigeringsprecisionen kan variera.\n\nMaskredigeringen bygger på att användaren väljer ett område i bilden och anger önskade förändringar med en beskrivning. Källmaterialet specificerar inte vilka redigeringstyper som stöds, hur stora områden som kan markeras eller hur modellen hanterar bildens övriga innehåll.\n\nAPI-priserna gäller 1-megapixelbilder och är uppdelade efter läge: Fast Mode kostar 0,015 dollar per bild, medan Quality Mode kostar 0,030 dollar per bild. Källan anger inte priser för andra upplösningar eller ytterligare användningsvillkor.",
+    "en": {
+      "ttl": "FLUX 3.1 Image combines fast image generation with mask-based editing",
+      "sum": "AI@GermanBhashi describes FLUX 3.1 Image as an image model from Black Forest Labs with generation in approximately three seconds, targeted editing and support for resolutions up to 4K. The description also mentions mask-based editing and API prices for 1-megapixel images.",
+      "full": "AI@GermanBhashi reports on FLUX 3.1 Image from Black Forest Labs, an AI model for image generation that the channel describes as focusing on higher speed, targeted editing and support for resolutions up to 4K. The channel states that the model aims to create images in approximately three seconds.\n\nA central feature is mask-based editing. It allows creators to select a specific area of an image and describe the changes they want made there. The workflow is therefore designed for local adjustments rather than requiring the entire image to be regenerated, although the channel’s description does not state how accurately the editing works in practice.\n\nThe description lists published API prices for 1-megapixel images: $0.015 per image in Fast Mode and $0.030 per image in Quality Mode. AI@GermanBhashi connects the use case to designers, marketing agencies and e-commerce businesses, but presents these as the model’s target audiences and possible impact on creative production, not as results from an independent test.",
+      "deep": "AI@GermanBhashi highlights three concrete aspects of FLUX 3.1 Image: fast image generation, targeted editing and support for up to 4K. The stated generation time is approximately three seconds, but the channel notes that actual speed and editing accuracy may vary.\n\nThe mask-based editing workflow involves selecting an area in the image and describing the desired changes. The source does not specify which editing types are supported, how large selected areas can be or how the model preserves the rest of the image.\n\nThe API prices apply to 1-megapixel images and are divided by mode: Fast Mode costs $0.015 per image, while Quality Mode costs $0.030 per image. The source does not provide prices for other resolutions or additional usage terms."
+    },
+    "cat": "foto",
+    "date": "2026-12-04T17:00:28Z",
+    "meta": "AI@GermanBhashi · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=mWO-4gDyJjc",
+    "img": "https://i.ytimg.com/vi/mWO-4gDyJjc/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "AI@GermanBhashi"
+    ],
+    "parts": [],
+    "views": 4,
+    "buzz": 28,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "52e32e821a83291f6a184667f30b338dcf26b2b7ca4e29152c030983062cdc9f",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "FLUX 3.1 Image"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Otoy Studio is a new node-based workspace for 3D artists and filmmakers. See how it integrates AI-powered creative tools into your workflow. 123 AI Model",
+    "evidenceIds": [
+      1,
+      34,
+      35
+    ],
+    "id": "pG59JrAc9P0",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Otoy Studio samlar AI-verktyg i ett nodbaserat arbetsflöde för 3D och film",
+    "sum": "askNK beskriver Otoy Studio som en ny nodbaserad arbetsyta för 3D-konstnärer och filmskapare, med AI-generering, bild-till-3D, procedurgenererad video och Gaussian Splat-rekonstruktion i samma kreativa arbetsflöde.",
+    "full": "Enligt YouTube-kanalen askNK är Otoy Studio en ny nodbaserad arbetsyta som integrerar AI-drivna kreativa verktyg för 3D-konstnärer och filmskapare. Presentationen fokuserar på ett enhetligt arbetsflöde där användaren kan gå från idé och bildgenerering till 3D, video och komposition utan att lämna samma kreativa miljö.\n\nBland de funktioner som nämns finns nodbaserad bildgenerering, redigering och iteration, text-till-3D, bild-till-3D och bild-till-värld-generering. Plattformen uppges även stödja generering med flera referenser, AI-reljusättning, VFX-komposition och skapande av alfamattor. Det gör Otoy Studio relevant för arbetsflöden där visuellt material behöver utvecklas stegvis från referensbilder till mer komplexa 3D- och filmsekvenser.\n\nFör video beskriver askNK procedurgenerering, realtidsstyrning av video, direkta kamerakontroller och skriptbaserad videostyrning. Beskrivningen tar också upp Gaussian Splat-rekonstruktion och kameraarbete, vilket placerar rumslig rekonstruktion och kamerastyrning bland de centrala delarna av arbetsflödet.\n\nOtoy Studio ska dessutom innehålla en Jobs Composer Director, återanvändbara arbetsflöden, tillgångshantering, visuell historik och delning av arbetsflöden. Plattformen uppges samla 123 AI-modellvarianter och 46 modellfamiljer samt erbjuda ett gemensamt kreditsystem och fria månadskrediter. askNK nämner även integrationer med Hugging Face och MCP.",
+    "deep": "Den namngivna kanalen presenterar Otoy Studio som en samlad kreativ arbetsyta snarare än som ett enskilt genereringsverktyg. Den angivna funktionslistan omfattar AI-bild- och videogenerering, ljud- och röstgenerering, läppsynk, uppskalning av bild och video samt stöd för återanvändbara arbetsflöden och delning. Beskrivningen nämner inte vilka specifika AI-modeller som ingår, hur resultaten presterar eller vilka begränsningar som gäller för de olika funktionerna.\n\nFör 3D-arbete anges både text-till-3D och bild-till-3D, tillsammans med Gaussian Splat-rekonstruktion. För film- och VFX-arbete nämns realtidsbaserad videostyrning, livekamerakontroller, skriptad regi, AI-reljusättning, VFX-komposition och alfamattor. Dessa uppgifter kommer från kanalens beskrivning och funktionslista; de utgör inte en oberoende utvärdering.\n\nBeskrivningen anger även MCP-integration, Hugging Face-integration, visuell historik samt ett gemensamt kreditsystem med fria månadskrediter. Några priser, kvoter eller produktens lanseringsdatum anges inte. Videons uppladdningsdatum ska därför inte tolkas som Otoy Studios lanseringsdatum.",
+    "en": {
+      "ttl": "Otoy Studio brings AI tools into a node-based workflow for 3D and film",
+      "sum": "The YouTube channel askNK describes Otoy Studio as a new node-based workspace for 3D artists and filmmakers, combining AI generation, image-to-3D, procedural video and Gaussian Splat reconstruction in one creative workflow.",
+      "full": "According to the YouTube channel askNK, Otoy Studio is a new node-based workspace that integrates AI-powered creative tools for 3D artists and filmmakers. The presentation focuses on a unified workflow in which users can move from ideation and image generation to 3D, video and compositing within the same creative environment.\n\nThe listed features include node-based image generation, editing and iteration, text-to-3D, image-to-3D and image-to-world generation. The platform is also said to support multi-reference generation, AI relighting, VFX compositing and alpha matte generation. These capabilities are presented as part of workflows in which visual material can be developed progressively from reference images into more complex 3D and film sequences.\n\nFor video, askNK describes procedural generation, real-time video direction, live camera controls and scripted video direction. The description also mentions Gaussian Splat reconstruction and camera work, placing spatial reconstruction and camera control among the workflow’s central elements.\n\nOtoy Studio is additionally said to include Jobs Composer Director, reusable workflows, asset management, visual history and workflow sharing. The platform reportedly brings together 123 AI model variants and 46 model families, along with a unified credit system and free monthly credits. askNK also mentions Hugging Face and MCP integrations.",
+      "deep": "The named channel presents Otoy Studio as a unified creative workspace rather than as a single generation tool. The feature list covers AI image and video generation, audio and voice generation, lip sync, image and video upscaling, reusable workflows and workflow sharing. The description does not identify the specific AI models included, explain how the outputs perform or detail the limitations of each feature.\n\nFor 3D work, the description lists both text-to-3D and image-to-3D, together with Gaussian Splat reconstruction. For film and VFX workflows, it mentions real-time video direction, live camera controls, scripted direction, AI relighting, VFX compositing and alpha matte generation. These details come from the channel’s description and feature list; they are not an independent evaluation.\n\nThe description also cites MCP integration, Hugging Face integration, visual history and a unified credit system with free monthly credits. No prices, quotas or product release date are provided. The video upload date should therefore not be interpreted as Otoy Studio’s release date."
+    },
+    "cat": "3d",
+    "date": "2026-12-04T15:00:13Z",
+    "meta": "askNK · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=pG59JrAc9P0",
+    "img": "https://i.ytimg.com/vi/pG59JrAc9P0/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "askNK"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Meet Otoy Studio"
+      },
+      {
+        "t": 42,
+        "l": "Unified AI Workflow"
+      },
+      {
+        "t": 72,
+        "l": "Getting Started Projects"
+      },
+      {
+        "t": 107,
+        "l": "Node Image Generation"
+      },
+      {
+        "t": 188,
+        "l": "Edit And Iterate"
+      },
+      {
+        "t": 225,
+        "l": "From Images To 3D"
+      },
+      {
+        "t": 306,
+        "l": "Procedural Video Generation"
+      },
+      {
+        "t": 387,
+        "l": "Gaussian Splats And Camera"
+      },
+      {
+        "t": 455,
+        "l": "Jobs Composer Director"
+      },
+      {
+        "t": 583,
+        "l": "Plans Credits Wrap Up"
+      }
+    ],
+    "views": 7059,
+    "buzz": 66,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "5bf1f74cfb8b93acb7d7e598e4225c58b941128e3925e941d67bfb3847079724",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Otoy Studio"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Direct3D V3 is a new local 3D AI refiner, released together with VecShape, a new open source 3D generator from the same team. It adds",
+    "evidenceIds": [
+      5,
+      10,
+      11
+    ],
+    "id": "a6HRIrXJEkA",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Direct3D V3 är en lokal 3D-AI-förfinare för detaljerade modeller med 8 GB VRAM",
+    "sum": "PixelArtistry beskriver Direct3D V3 som en lokal 3D-AI-förfinare som kan lägga till detaljer i 3D-meshar och samtidigt följa den ursprungliga bilden. Videon går igenom sju arbetsflöden, installation, viktiga inställningar och jämförelser med Trellis 2 och Hy3D.",
+    "full": "Enligt kanalen PixelArtistry är Direct3D V3 en ny lokal 3D-AI-förfinare som släpptes tillsammans med VecShape, en ny öppen 3D-generator från samma team. Verktyget är inriktat på att förädla 3D-meshar: det ska tillföra en stor mängd detaljer och samtidigt bevara överensstämmelsen med inmatningsbilden.\n\nVideon fokuserar på ett praktiskt arbetsflöde i ComfyUI. PixelArtistry visar en ettklicksinstallerare, sju arbetsflöden och de inställningar som påverkar resultatet. Beskrivningen anger också att Direct3D V3 kan användas med antingen en VecShape- eller Trellis 2-baserad mesh. Bland de visade användningsfallen finns färg- och lerbilder som indata, förfining av en egen mesh, flervyflöde, lågpolyflöde och ett arbetsflöde för begränsat videominne.\n\nKanalen beskriver även en jämförelse mellan Trellis 2 och VecShape som basmesh samt mellan Direct3D V3 och Hy3D. Det framgår inte av beskrivningen vilka mätmetoder eller exakta resultat som används, så jämförelsen ska förstås som PixelArtistrys demonstration och inte som ett oberoende test.\n\ndirect3D V3 är avsett att köras lokalt. Kravet för låg-VRAM-arbetsflödet anges till 8 GB VRAM, medan standardarbetsflödet använder omkring 8–10 GB och läget för maximal detalj omkring 14 GB. ComfyUI på Windows krävs för Direct3D-noderna, som enligt beskrivningen endast stöds på Windows i nuläget. Linux-installationen täcker i stället UltraText.",
+    "deep": "Arbetsflödet kräver att Trellis 2 är installerat, Python 3.12 finns tillgängligt och att användaren har åtkomst till DINOv3-modellen. DINOv3 beskrivs som kostnadsfri men åtkomst kräver godkännande. Beskrivningen anger inte någon produktversion utöver namnet Direct3D V3 och ger inget separat releasedatum; videons uppladdningsdatum ska därför inte tolkas som verktygets lanseringsdatum.\n\nPixelArtistrys kapitel visar en sekvens från projektsida, exempel och GitHub-repositorium till installation och körning. Därefter behandlas standardflödet, färg- och lerbild som indata, första körningen, inställningar för maximal detalj, flervy, lågpoly och låg VRAM. Videon tar också upp hur en egen mesh kan förfinas och avslutar med råd om grövre meshmaterial.\n\nBeskrivningen nämner att MostAadTech har skapat ComfyUI:s anpassade noder. Den innehåller dessutom länkar till ett kommande Trellis2- och Pixal3D-arbetsflödespaket samt flera externa 3D-tjänster, men dessa länkar och affiliateomnämnanden utgör inte huvudämnet för artikeln.",
+    "en": {
+      "ttl": "Direct3D V3 is a local 3D AI refiner for detailed models with 8 GB of VRAM",
+      "sum": "According to PixelArtistry, Direct3D V3 is a local 3D AI refiner that can add detail to 3D meshes while staying faithful to the input image. The video covers seven workflows, installation, important settings, and comparisons with Trellis 2 and Hy3D.",
+      "full": "According to the PixelArtistry channel, Direct3D V3 is a new local 3D AI refiner released together with VecShape, a new open-source 3D generator from the same team. The tool is designed to refine 3D meshes: it is described as adding a large amount of detail while preserving fidelity to the input image.\n\nThe video focuses on a practical ComfyUI workflow. PixelArtistry demonstrates a one-click installer, seven workflows, and the settings that affect the output. The description also states that Direct3D V3 can use either a VecShape- or Trellis 2-based mesh. Demonstrated use cases include color and clay images as inputs, refining an existing mesh, multi-view processing, a low-poly workflow, and a workflow for limited video memory.\n\nThe channel also describes a comparison between Trellis 2 and VecShape as base meshes, as well as between Direct3D V3 and Hy3D. The description does not specify the measurement methods or exact results, so the comparison should be understood as PixelArtistry’s demonstration rather than an independent test.\n\nDirect3D V3 is intended to run locally. The low-VRAM workflow is listed as requiring 8 GB of VRAM, while the default workflow uses about 8–10 GB and maximum detail uses about 14 GB. ComfyUI on Windows is required for the Direct3D nodes, which are described as Windows-only for now. The Linux installer covers UltraText instead.",
+      "deep": "The workflow requires Trellis 2 to be installed, Python 3.12, and access to the DINOv3 model. DINOv3 is described as free but requiring approval. The description does not provide a product version beyond the name Direct3D V3 and does not give a separate release date; the upload date should therefore not be treated as the tool’s launch date.\n\nPixelArtistry’s chapter list shows a sequence from the project page, examples, and GitHub repository through installation and execution. It then covers the default workflow, color and clay image input, the first run, maximum-detail settings, multi-view, low-poly, and low-VRAM workflows. The video also addresses refining an existing mesh and ends with advice about coarse mesh input.\n\nThe description credits MostAadTech with creating the custom ComfyUI nodes. It also includes links to an upcoming Trellis2 and Pixal3D workflow pack and several external 3D services, but those links and affiliate disclosures are not the article’s main subject."
+    },
+    "cat": "3d",
+    "date": "2026-12-04T14:50:21Z",
+    "meta": "PixelArtistry · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=a6HRIrXJEkA",
+    "img": "https://i.ytimg.com/vi/a6HRIrXJEkA/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "PixelArtistry"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Intro"
+      },
+      {
+        "t": 63,
+        "l": "Direct3D V3 project page and examples"
+      },
+      {
+        "t": 149,
+        "l": "GitHub repo and the 7 workflows"
+      },
+      {
+        "t": 228,
+        "l": "Requirements"
+      },
+      {
+        "t": 276,
+        "l": "Running the installer"
+      },
+      {
+        "t": 380,
+        "l": "Default workflow (VecShape or Trellis 2 base)"
+      },
+      {
+        "t": 534,
+        "l": "Color + clay image input"
+      },
+      {
+        "t": 606,
+        "l": "First run and results"
+      },
+      {
+        "t": 744,
+        "l": "Max detail settings"
+      },
+      {
+        "t": 912,
+        "l": "Multi-view workflow"
+      },
+      {
+        "t": 1043,
+        "l": "Low poly workflow"
+      },
+      {
+        "t": 1113,
+        "l": "Low VRAM workflow"
+      },
+      {
+        "t": 1201,
+        "l": "Refine your own mesh"
+      },
+      {
+        "t": 1264,
+        "l": "Trellis 2 vs VecShape as base mesh"
+      },
+      {
+        "t": 1348,
+        "l": "Direct3D V3 vs Hy3D"
+      },
+      {
+        "t": 1496,
+        "l": "Coarse mesh tips"
+      }
+    ],
+    "views": 17892,
+    "buzz": 71,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "109330333787236fab619de2f611cdb3f45b11dfa269003e686ead100abf3ff5",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Direct3D V3",
+      "VecShape",
+      "Trellis 2",
+      "Hy3D",
+      "DINOv3",
+      "ComfyUI",
+      "UltraText"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Hunyuan3D V3.6 by Tencent is now available on Blyth AI! 🚀 Generate highly detailed 3D assets from text prompts, images, and multiple reference views. •",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "ay-74mYFhRI",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Hunyuan3D V3.6 ger AI-generering av detaljerade 3D-modeller på Blyth AI",
+    "sum": "Blyth AI uppger att Tencent Hunyuan3D V3.6 nu finns tillgänglig på Blyth AI och kan skapa 3D-objekt från text, bilder och flera referensvyer. Modellen anges stödja nät med upp till 2 miljoner polygoner, texturer upp till 8K och realistiska PBR-material.",
+    "full": "Blyth AI presenterar Tencent Hunyuan3D V3.6 som en AI-modell för generering av 3D-tillgångar. Enligt kanalens beskrivning finns modellen nu tillgänglig på Blyth AI och kan skapa modeller från textbeskrivningar, enskilda bilder eller flera referensvyer.\n\nArbetsflödet omfattar tre lägen: text till 3D, bild till 3D och flervy till 3D. Beskrivningen anger också att användaren kan välja mellan texturerad generering och generering som endast innehåller geometri.\n\nBlyth AI uppger att Hunyuan3D V3.6 kan skapa detaljerade nät med upp till 2 miljoner polygoner. Modellen anges dessutom kunna generera högupplösta texturer på upp till 8K, realistiska PBR-material samt förbättrad geometri och finare ytdetaljer.\n\nKanalen beskriver modellen som användbar för spelutveckling, 3D-artister, produktvisualisering och andra kreativa arbetsflöden. Beskrivningen innehåller däremot inga uppgifter om oberoende tester, prestandamätningar, pris eller releasedatum för själva modellen.",
+    "deep": "Källmaterialet kopplar Hunyuan3D V3.6 till Tencent och anger att åtkomsten sker via Blyth AI. De konkreta inmatningsmetoderna är text, bild och flera referensvyer, vilket ger stöd för både konceptbaserad och referensstyrd 3D-generering.\n\nDe angivna tekniska egenskaperna är nät med upp till 2 miljoner polygoner, texturer med upplösning upp till 8K, PBR-material samt förbättrad geometri och ytdetaljer. Beskrivningen skiljer också mellan texturerade modeller och modeller som genereras utan texturer, en uppgift som kan vara relevant när geometrin ska bearbetas vidare i ett 3D-arbetsflöde.\n\nBlyth AI nämner spelutveckling, 3D-konst, produktvisualisering och kreativa processer som användningsområden. Underlaget visar inte hur resultaten presterar i praktiken och innehåller inga detaljer om modellens licens, filformat, bearbetningstid eller kompatibilitet med specifika program.",
+    "en": {
+      "ttl": "Hunyuan3D V3.6 brings AI-generated detailed 3D models to Blyth AI",
+      "sum": "Blyth AI says that Tencent Hunyuan3D V3.6 is now available on Blyth AI and can create 3D assets from text, images, and multiple reference views. The model is described as supporting meshes with up to 2 million faces, textures up to 8K, and realistic PBR materials.",
+      "full": "Blyth AI presents Tencent Hunyuan3D V3.6 as an AI model for generating 3D assets. According to the channel’s description, the model is now available on Blyth AI and can create models from text prompts, single images, or multiple reference views.\n\nThe workflow includes three modes: text to 3D, image to 3D, and multi-view to 3D. The description also says that users can choose between textured generation and geometry-only generation.\n\nBlyth AI states that Hunyuan3D V3.6 can create detailed meshes with up to 2 million faces. The model is also described as supporting high-resolution textures up to 8K, realistic PBR materials, and enhanced geometry with finer surface details.\n\nThe channel identifies game development, 3D artists, product visualization, and other creative workflows as target use cases. The description does not provide independent test results, performance measurements, pricing, or a release date for the model itself.",
+      "deep": "The source identifies Hunyuan3D V3.6 with Tencent and says that access is provided through Blyth AI. The stated input methods are text, images, and multiple reference views, supporting both concept-driven and reference-based 3D generation.\n\nThe listed technical characteristics are meshes of up to 2 million faces, textures up to 8K, PBR materials, and improved geometry and surface detail. The description also distinguishes between textured models and models generated without textures, which may matter when geometry is processed further in a 3D workflow.\n\nBlyth AI mentions game development, 3D art, product visualization, and creative processes as use cases. The source does not show how the results perform in practice and provides no details about licensing, file formats, processing time, or compatibility with specific software."
+    },
+    "cat": "3d",
+    "date": "2026-12-04T12:43:45Z",
+    "meta": "Blyth AI · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=ay-74mYFhRI",
+    "img": "https://i.ytimg.com/vi/ay-74mYFhRI/hqdefault.jpg",
+    "plat": "Hunyuan3D",
+    "platformIds": [
+      "hunyuan3d"
+    ],
+    "chans": [
+      "Blyth AI"
+    ],
+    "parts": [],
+    "views": 4,
+    "buzz": 28,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "335d64ce792b1cbe27863e147dc20cc304cca5196182027364ed319c196bdf96",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Hunyuan3D V3.6"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "What is the best AI image to 3D model generator for 3D printing in 2026? I tested Hi3D (formerly Hitem3D), Meshy AI, Tripo AI 3.5",
+    "evidenceIds": [
+      3,
+      10,
+      12
+    ],
+    "id": "dFiRqmj4Hkg",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Fyra AI-generatorer gör 3D-modell av samma bild – Hi3D vinner kanalens jämförelse",
+    "sum": "Kanalen 3D Jesus jämför Hi3D, Meshy AI, Tripo AI 3.5 och Tencent Hunyuan3D 3.6 med samma porträttbild och utan extra textprompter. Hi3D utses till vinnare i just detta test, medan videon samtidigt betonar att resultatet inte är en universell ranking eller ett genomfört fysiskt test.",
+    "full": "Kanalen 3D Jesus granskar hur fyra AI-baserade bild-till-3D-tjänster omvandlar samma porträttbild till 3D-modeller för möjlig 3D-utskrift. Jämförelsen omfattar Hi3D, som tidigare hette Hitem3D, Meshy AI, Tripo AI 3.5 och Tencent Hunyuan3D 3.6. Samma referensbild används genomgående, utan extra textprompter, och kanalen väljer de högsta kvalitetsinställningar som finns tillgängliga i testet.\n\nPorträttet är avsiktligt detaljrikt och innehåller bland annat ansiktshår, tänder, ögon, fingrar, ett armbandsur, klädveck, text på tröjan och en Bambu Lab-logotyp. En central fråga är om systemen återskapar detaljerna som faktisk 3D-geometri i stället för att bara lägga dem på en textur. Kanalen jämför bland annat genereringshastighet, geometrinät, texturkvalitet, ansiktslikhet och lämplighet för FDM-utskrift.\n\nI kanalens resultat blev Hi3D totalvinnare för just denna människofigur, med en balans mellan ansiktsdetaljer, text, händer och potentiellt mer utskrivbart hår. Tripo AI placerade sig nära efter och visade starka fingrar, naglar, klockdetaljer och igenkännbar text, även om vissa tecken blev fel. Meshy AI blev färdig först och gav imponerande färgtexturer och hårdetaljer, men saknade texten på tröjan. Tencent Hunyuan3D beskrivs som ett användbart gratisalternativ för enklare modeller, men mindre övertygande i detta porträtt och när det gäller texten.\n\nEfter jämförelsen förbereder kanalen den vinnande modellen för en Bambu Lab P3C med verktygsväxlare. I slicern granskas en modell på 200 mm, stödmaterial gås igenom och en uppskattning på cirka 200 gram filament och 10 timmar anges för en enfärgad utskrift. För en flerfärgsarbetsgång minskas AI:ns färgpalett från 19 färger till fem, och text, skägg och ögon förfinas med smart fyllning, kantdetektering och penselmålning.\n\nVideon understryker att vackra 8K-texturer inte automatiskt innebär fysisk detalj. STL lagrar geometri, inte standardiserade färgtexturer, så flerfärgsutskrift kräver en lämplig färgkompatibel arbetsgång eller målning i slicern. Resultatet gäller dessutom endast denna visuella jämförelse och slicertest; kanalen beskriver det inte som en universell ranking och rapporterar ingen färdig fysisk utskrift.",
+    "deep": "Stressprovet fokuserar på små detaljer som ofta blir avgörande när en bild ska bli en utskrivbar figur: fingrar, naglar, klocka, tänder, ögon, hår, klädveck och bokstäver. Kanalens jämförelse skiljer därmed mellan ytans visuella kvalitet och om detaljerna faktiskt finns i modellens geometri.\n\nVideobeskrivningen nämner också att samma underliggande generator kan väljas via MakerWorld MakerLab, Aimia (AIMIA) eller Creality Print AI 3D Workspace. Syftet är enligt kanalen att välja rätt generator och undvika att förbruka krediter på olämpliga försök. Prestanda, kreditpriser och gratisnivåer kan förändras, vilket är en uttrycklig begränsning i beskrivningen.\n\nHi3D marknadsförs i videon med en kampanjkod och länk, men dessa sponsor- och hänvisningsuppgifter är inte en del av den tekniska bedömningen. Videon nämner även Hyper3D Rodin som ett verktyg som inte testades.",
+    "en": {
+      "ttl": "Four AI generators turn one image into a 3D model – Hi3D wins the channel’s comparison",
+      "sum": "The channel 3D Jesus compares Hi3D, Meshy AI, Tripo AI 3.5 and Tencent Hunyuan3D 3.6 using the same portrait image without extra text prompts. Hi3D is named the winner in this particular test, while the video stresses that the result is not a universal ranking or a completed physical print test.",
+      "full": "The channel 3D Jesus examines how four AI-based image-to-3D services convert the same portrait image into 3D models for possible 3D printing. The comparison includes Hi3D, formerly Hitem3D, Meshy AI, Tripo AI 3.5 and Tencent Hunyuan3D 3.6. The same reference image is used throughout without additional text prompts, and the channel selects the highest quality settings available in the test.\n\nThe portrait is deliberately detailed, featuring facial hair, teeth, eyes, fingers, a wristwatch, clothing folds, shirt lettering and a Bambu Lab logo. A central question is whether the systems reconstruct these details as actual 3D geometry rather than simply applying them to a texture. The channel compares generation speed, mesh geometry, texture quality, facial likeness and suitability for FDM printing.\n\nIn the channel’s results, Hi3D is the overall winner for this particular human figurine, balancing facial detail, lettering, hands and potentially more printable hair. Tripo AI is a close runner-up with strong fingers, nails, watch detail and recognizable lettering, although some characters are incorrect. Meshy AI finishes first and produces impressive color textures and hair detail, but misses the shirt lettering. Tencent Hunyuan3D is described as a useful free option for simpler models, but less convincing on this portrait and its lettering.\n\nThe channel then prepares the winning model for a Bambu Lab P3C tool changer. In the slicer, it inspects a 200 mm model, reviews supports and gives an estimate of approximately 200 grams of filament and 10 hours for a single-color print. For a multicolor workflow, the AI color palette is reduced from 19 colors to five, while the lettering, beard and eyes are refined with smart fill, edge detection and brush painting.\n\nThe video stresses that attractive 8K textures do not automatically mean physical detail. STL stores geometry rather than standard color textures, so multicolor printing requires a suitable color-capable workflow or painting in the slicer. The result applies only to this visual comparison and slicer test; the channel does not present it as a universal ranking and does not report a completed physical print.",
+      "deep": "The stress test focuses on small details that can determine whether an image becomes a printable figure: fingers, nails, a watch, teeth, eyes, hair, clothing folds and lettering. The channel’s comparison therefore distinguishes between visual surface quality and whether details are actually present in the model geometry.\n\nThe description also says that the same underlying generator can be selected through MakerWorld MakerLab, Aimia (AIMIA) or Creality Print AI 3D Workspace. According to the channel, choosing the appropriate generator helps avoid wasting credits on unsuitable attempts. Performance, credit prices and free allowances may change, an explicit limitation noted in the description.\n\nHi3D is promoted in the video with a campaign code and link, but those sponsorship and referral details are not part of the technical assessment. The video also mentions Hyper3D Rodin as a tool that was not tested."
+    },
+    "cat": "3d",
+    "date": "2026-12-04T12:00:02Z",
+    "meta": "3D Jesus | 3D Printing & Design · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=dFiRqmj4Hkg",
+    "img": "https://i.ytimg.com/vi/dFiRqmj4Hkg/hqdefault.jpg",
+    "plat": "Hitem3D",
+    "platformIds": [
+      "hitem3d",
+      "hunyuan3d"
+    ],
+    "chans": [
+      "3D Jesus | 3D Printing & Design"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Best AI image-to-STL generators: the showdown"
+      },
+      {
+        "t": 100,
+        "l": "Layerling livestream & community announcements"
+      },
+      {
+        "t": 178,
+        "l": "Meet the four competing AI 3D platforms"
+      },
+      {
+        "t": 201,
+        "l": "Creating a challenging portrait with ChatGPT"
+      },
+      {
+        "t": 294,
+        "l": "Hi3D upload & Master quality settings"
+      },
+      {
+        "t": 324,
+        "l": "Meshy AI image-to-3D setup"
+      },
+      {
+        "t": 403,
+        "l": "MakerWorld MakerLab Aimia model selection"
+      },
+      {
+        "t": 449,
+        "l": "MakerLab Image to 3D Model tool"
+      },
+      {
+        "t": 480,
+        "l": "Creality Print AI 3D Workspace"
+      },
+      {
+        "t": 543,
+        "l": "Tencent Hunyuan3D 3.6 free generation setup"
+      },
+      {
+        "t": 588,
+        "l": "Tripo AI 3.5: 8K textures & polygon count"
+      },
+      {
+        "t": 636,
+        "l": "Credit costs & final generation settings"
+      },
+      {
+        "t": 666,
+        "l": "Starting all four AI generators"
+      },
+      {
+        "t": 686,
+        "l": "Meshy geometry, color & lettering results"
+      },
+      {
+        "t": 790,
+        "l": "Tripo: raised text, hands, nails & watch detail"
+      },
+      {
+        "t": 899,
+        "l": "Hunyuan3D results & facial likeness"
+      },
+      {
+        "t": 941,
+        "l": "Hair geometry and FDM printability"
+      },
+      {
+        "t": 1018,
+        "l": "Free AI model limitations & SVG/text fixes"
+      },
+      {
+        "t": 1089,
+        "l": "Hi3D results: facial details & geometry"
+      },
+      {
+        "t": 1168,
+        "l": "All four STL models compared in the slicer"
+      },
+      {
+        "t": 1287,
+        "l": "Winner revealed: Hi3D vs Tripo"
+      },
+      {
+        "t": 1349,
+        "l": "Hi3D multicolor model generation"
+      },
+      {
+        "t": 1382,
+        "l": "Bambu Lab P3C slice, supports & print estimates"
+      },
+      {
+        "t": 1445,
+        "l": "Reduce 19 colors to five for multicolor printing"
+      },
+      {
+        "t": 1462,
+        "l": "Smart fill, edge detection & lettering repair"
+      },
+      {
+        "t": 1531,
+        "l": "Brush painting beard, facial hair & eyes"
+      },
+      {
+        "t": 1582,
+        "l": "Final verdict: which AI 3D generator to use?"
+      },
+      {
+        "t": 1639,
+        "l": "Closing message from 3D Jesus"
+      }
+    ],
+    "views": 3026,
+    "buzz": 62,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "0d3bf3a75302371887eb2ce07c45f8953ab4f96c78aaddfeb20cb0158481a771",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Hi3D",
+      "Tripo AI 3.5",
+      "Tencent Hunyuan3D 3.6",
+      "Aimia (AIMIA)"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Forma a.k.a Blender in Rust claims to be significantly faster, but does it hold up? We test this 77x performance boost on 3D character generation.",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "qiBo8qJhzMM",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Forma prövas mot Blender och AI-modeller för 3D-karaktärer",
+    "sum": "UnderJim granskar den nya Rust-baserade 3D-mjukvaran Forma i ett arbetsflöde där AI-modeller skapar 3D-karaktärer från en tecknad avatar. Videon jämför hastighet, resultat och produktionsanvändning med Blender, men kanalens egna mätningar är lägre än utvecklarnas påstående om 77 gånger högre prestanda.",
+    "full": "UnderJim testar Forma, ett nytt Blender-liknande verktyg skrivet i Rust, mot Blender i ett AI-baserat arbetsflöde för 3D-karaktärer. Enligt kanalens beskrivning går testet ut på att mata en tecknad avatar till olika AI-modeller och jämföra hur de hanterar uppgiften, samtidigt som Forma och standardversionen av Blender ställs mot varandra i fråga om hastighet och resultatkvalitet.\n\nVideon fokuserar inte enbart på rå prestanda. UnderJim undersöker också om Forma är tillräckligt tillförlitligt för dagliga produktionsflöden och om AI-integrationen förändrar den traditionella modelleringsprocessen. Frågan är därmed både om verktyget är snabbare och om hastighetsökningen motiverar ett byte av programstack för 3D-artister.\n\nI kanalens faktagranskning framgår att testet genomfördes den 3 december 2026 på en Ryzen 9 5950X och ett RTX 3080 Ti med 12 GB grafikminne, med Forma 0.4.2 och Blender 5.3. Forma blev offentligt på GitHub den 2 december 2026, och senare versionerna 0.4.3 och 0.4.4 hade inte testats om i videon.\n\nUtvecklarnas uppgift om 77 gånger högre hastighet avser enligt UnderJim uppstart, byggande av en mindre del och sparande: 16,9 millisekunder jämfört med 1,3 sekunder. Kanalens egen mätning med npm-versionen genom Node.js på Windows gav däremot ungefär tio gånger högre hastighet, 99 millisekunder jämfört med 986 millisekunder. UnderJim beskriver därför inte utvecklarnas siffra som ett resultat från en oberoende mätning i samma konfiguration.\n\nAI-jämförelsen omfattar flera modeller från Gemma-, Gemini-, Claude- och GPT-familjerna. Resultaten bedöms i videons eget granskningssteg, där en AI poängsätter varje modell mot UnderJims teckning utifrån fem kriterier. Poängen är alltså inte kanalens personliga betyg. Videon tar även upp hur modellerna körs på den egna grafikprocessorn samt jämför kostnader baserade på standardiserade API-priser, medan själva körningarna gjordes via abonnemang och kostnadsfria nivåer.",
+    "deep": "Beskrivningen anger att Forma och Blender jämförs i en konkret uppgift för generering av en 3D-karaktär från en tecknad avatar. Det gör AI-modellernas resultat till en del av samma arbetsflödestest som mjukvarans prestanda, i stället för en separat lista över AI-tjänster.\n\nUnderJim skiljer mellan flera typer av resultat. Formas tillförlitlighet bygger enligt faktagranskningen på sex delar med identiska mått som kontrollerades genom mätning, medan kanalens eget resultat för den tecknade karaktären är ett likhetsvärde. Beskrivningen påpekar därför att resultaten mäter olika saker och kan stå sida vid sida.\n\nStorleken på installationen är ytterligare en uttalad skillnad. Formas README anger en installation omkring 530 gånger mindre än Blenders. På UnderJims dator var skillnaden cirka 1,175 gånger: ungefär 1,0 GB för Blender mot 0,86 MB för Forma. GitHub-projektet hade enligt beskrivningen mellan cirka 3 300 och 3 600 stjärnor under inspelningen och omkring 4 300 senare samma kväll.\n\nTestet är samtidigt tidsbegränsat. Det genomfördes med Forma 0.4.2, medan versionerna 0.4.3 och 0.4.4 släpptes senare samma dag och inte testades på nytt. Kanalens beskrivning ger därför underlag för en aktuell jämförelse av den testade versionen, men inte för slutsatser om de senare versionernas prestanda eller kvalitet.",
+    "en": {
+      "ttl": "Forma tested against Blender and AI models for 3D characters",
+      "sum": "UnderJim examines the new Rust-based 3D software Forma in a workflow where AI models create 3D characters from a cartoon avatar. The video compares speed, output and production use with Blender, but the channel’s own measurements are lower than the developers’ claim of a 77-fold performance increase.",
+      "full": "UnderJim tests Forma, a new Blender-like tool written in Rust, against Blender in an AI-based workflow for 3D characters. According to the channel’s description, the test feeds a cartoon avatar to several AI models and compares how they handle the task, while Forma and the standard Blender build are evaluated for speed and output quality.\n\nThe video does not focus only on raw performance. UnderJim also examines whether Forma is reliable enough for daily production workflows and whether AI integration changes the traditional modeling pipeline. The central question is therefore not simply whether the tool is faster, but whether the speed increase justifies changing a 3D artist’s software stack.\n\nThe channel’s fact-checking notes say the test was run on 3 December 2026 using a Ryzen 9 5950X and an RTX 3080 Ti with 12 GB of graphics memory, with Forma 0.4.2 and Blender 5.3. Forma became public on GitHub on 2 December 2026, and the later 0.4.3 and 0.4.4 versions were not retested in the video.\n\nThe developers’ 77-fold figure refers, according to UnderJim, to starting up, building a small part and saving it: 16.9 milliseconds compared with 1.3 seconds. The channel’s own measurement with the npm build through Node.js on Windows produced roughly a tenfold difference, 99 milliseconds compared with 986 milliseconds. UnderJim therefore does not present the developers’ figure as an independent measurement in the same configuration.\n\nThe AI comparison includes models from the Gemma, Gemini, Claude and GPT families. In the video’s review step, an AI scores each model against UnderJim’s drawing using five criteria. The scores are therefore not the channel’s personal ratings. The video also covers models running on the creator’s own graphics card and compares costs based on standard API prices, while the actual runs used subscriptions and free tiers.",
+      "deep": "The description says Forma and Blender are compared in a concrete task involving the generation of a 3D character from a cartoon avatar. This makes AI model output part of the same workflow test as software performance, rather than a generic list of AI services.\n\nUnderJim distinguishes between different types of results. According to the fact-checking section, Forma’s reliability figures come from six exact-size parts checked by measurement, while the channel’s own result for the cartoon character is a likeness score. The description therefore notes that the results measure different things and can coexist.\n\nInstallation size is another stated difference. Forma’s README places its installation at about 530 times smaller than Blender’s. On UnderJim’s computer, the difference was approximately 1,175 times: about 1.0 GB for Blender versus 0.86 MB for Forma. The GitHub project had roughly 3,300 to 3,600 stars during recording and about 4,300 later that evening.\n\nThe test is also version-specific. It used Forma 0.4.2, while versions 0.4.3 and 0.4.4 were released later that day and were not retested. The description therefore supports a comparison of the tested version, but not conclusions about the performance or quality of the later releases."
+    },
+    "cat": "3d",
+    "date": "2026-12-04T08:00:09Z",
+    "meta": "UnderJim · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=qiBo8qJhzMM",
+    "img": "https://i.ytimg.com/vi/qiBo8qJhzMM/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "UnderJim"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "77 times faster than Blender?"
+      },
+      {
+        "t": 82,
+        "l": "The short answer"
+      },
+      {
+        "t": 104,
+        "l": "What is Forma?"
+      },
+      {
+        "t": 193,
+        "l": "What does Forma promise?"
+      },
+      {
+        "t": 252,
+        "l": "How the test works"
+      },
+      {
+        "t": 307,
+        "l": "Is Forma quicker?"
+      },
+      {
+        "t": 395,
+        "l": "Did it work first time?"
+      },
+      {
+        "t": 463,
+        "l": "The models: AIs on my own graphics card"
+      },
+      {
+        "t": 490,
+        "l": "Gemma 4 12B"
+      },
+      {
+        "t": 526,
+        "l": "Gemma 4 31B"
+      },
+      {
+        "t": 572,
+        "l": "Gemini 4 Hydrogen"
+      },
+      {
+        "t": 604,
+        "l": "Claude vs OpenAI"
+      },
+      {
+        "t": 615,
+        "l": "Claude Haiku 5.5"
+      },
+      {
+        "t": 665,
+        "l": "Claude Sonnet 5.5"
+      },
+      {
+        "t": 686,
+        "l": "Claude Opus 5.5"
+      },
+      {
+        "t": 718,
+        "l": "Claude Fable 5.2"
+      },
+      {
+        "t": 809,
+        "l": "GPT-6.1 Terra"
+      },
+      {
+        "t": 860,
+        "l": "GPT-6.2 Sol"
+      },
+      {
+        "t": 933,
+        "l": "GPT-6.2 Astra"
+      },
+      {
+        "t": 991,
+        "l": "Who takes the crown?"
+      },
+      {
+        "t": 1065,
+        "l": "Smooth or faceted, and 3D printing"
+      },
+      {
+        "t": 1099,
+        "l": "The cheapest decent me"
+      },
+      {
+        "t": 1110,
+        "l": "Quicker, or better? The verdict"
+      }
+    ],
+    "views": 3273,
+    "buzz": 62,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "d3a311e432644e27fb8a9139cfc95a2706a6b384ec53edeeb9f95c705fa629c3",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Forma 0.4.2",
+      "Blender 5.3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Black Forest Labs says Flux 3.1 makes a one-megapixel image in 2.7 seconds for 1.5 cents — but what did it give up to get",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "lpGP4_a2t-Q",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Flux 3.1 Image prioriterar snabb bildgenerering och maskbaserad redigering",
+    "sum": "RichWiki beskriver Flux 3.1 Image som en bildmodell med ett snabbt läge som enligt Black Forest Labs kan skapa en enmegapixelbild på 2,7 sekunder för 0,015 dollar. Modellen erbjuder också kvalitetsläge, bildredigering, maskbaserade lokala ändringar, färgsättning med exakta hexkoder, kombination av referensbilder och omskrivning av text i bilder.",
+    "full": "RichWiki rapporterar att Flux 3.1 Image lanserades den 3 december 2026 och finns i Image Studio samt via BFL API. Enligt Black Forest Labs har modellen två lägen: snabbt läge för 0,015 dollar per enmegapixelbild och kvalitetsläge för 0,030 dollar. Inmatningsbilder ingår i båda priserna.\n\nI RichWikis genomgång anges att text-till-bild-generering i en megapixels upplösning tar 2,7 sekunder i snabbt läge och 3,2 sekunder i kvalitetsläge. Bildredigering tar enligt samma beskrivning 4,0 respektive 4,5 sekunder. Vid 16 megapixel tar generering 13 sekunder i snabbt läge och 14 sekunder i kvalitetsläge, medan redigering tar omkring 20 sekunder.\n\nArbetsflödet omfattar maskbaserad redigering, vilket gör det möjligt att ändra den markerade delen av en bild. RichWiki nämner även att modellen kan färgsätta en byggnad enligt en exakt hexkod, kombinera referensbilder och skriva om text direkt i en bild.\n\nRichWiki framhåller hastigheten som Flux 3.1 Images främsta styrka. I den jämförelse som beskrivs placerade sig modellen 14 platser över Flux 3 Image i ett externt Elo-test från Artificial Analysis och över Google Nano Banana 2.1. Beskrivningen anger samtidigt att GPT Image 2.6 Sunburst och Flare samt MAI-Image 2.7 hade högre kvalitetsplaceringar, medan MAI-Image 2.7 Flash var billigare och hade högre redigeringskvalitet. Alla pris- och hastighetsuppgifter kommer enligt RichWiki från Black Forest Labs och är inte ett oberoende test av kanalen.",
+    "deep": "Den centrala avvägningen i RichWikis beskrivning är hastighet mot bildkvalitet och redigeringskvalitet. Flux 3.1 Image beskrivs som den snabbaste av tio modeller i den redovisade jämförelsen, men flera andra modeller placerar sig högre på kvalitet. Uppgifterna om placeringar kommer från Artificial Analysis, medan pris, tidsåtgång och tillgänglighet bygger på Black Forest Labs egna publicerade siffror.\n\nFör praktiska bildarbetsflöden lyfter beskrivningen fram lokala korrigeringar med mask, exakt färgstyrning och arbete med flera referensbilder. Den nämner också redigering av text i bilder, vilket gör modellen relevant för uppgifter där både bildinnehåll och befintlig typografi behöver ändras. Källmaterialet specificerar däremot inte vilka bildformat, gränser för maskstorlek eller andra tekniska API-parametrar som stöds.",
+    "en": {
+      "ttl": "Flux 3.1 Image prioritizes fast image generation and mask-based editing",
+      "sum": "RichWiki describes Flux 3.1 Image as an image model with a fast mode that Black Forest Labs says can create a one-megapixel image in 2.7 seconds for $0.015. The model also offers a quality mode, image editing, mask-based local changes, exact hex-code recoloring, reference-image combination, and text rewriting inside images.",
+      "full": "RichWiki reports that Flux 3.1 Image launched on December 3, 2026, and is available in Image Studio and through the BFL API. According to Black Forest Labs, the model has two modes: fast mode at $0.015 per one-megapixel image and quality mode at $0.030. Input images are included in both prices.\n\nRichWiki’s description says that one-megapixel text-to-image generation takes 2.7 seconds in fast mode and 3.2 seconds in quality mode. Image editing takes 4.0 and 4.5 seconds respectively. At 16 megapixels, generation takes 13 seconds in fast mode and 14 seconds in quality mode, while editing takes around 20 seconds.\n\nThe workflow includes mask-based editing, allowing changes to the marked part of an image. RichWiki also says the model can recolor a building using an exact hex code, combine reference images, and rewrite text directly inside an image.\n\nRichWiki presents speed as Flux 3.1 Image’s main strength. In the comparison described, the model climbed 14 places above Flux 3 Image in an external Elo test from Artificial Analysis and ranked above Google Nano Banana 2.1. The description also says that GPT Image 2.6 Sunburst and Flare and MAI-Image 2.7 ranked higher for quality, while MAI-Image 2.7 Flash was cheaper and had higher editing quality. According to RichWiki, all price and speed figures come from Black Forest Labs and are not an independent test by the channel.",
+      "deep": "The main trade-off in RichWiki’s description is speed versus image quality and editing quality. Flux 3.1 Image is described as the fastest of ten models in the comparison, while several other models ranked higher for quality. The ranking information comes from Artificial Analysis; price, timing, and availability are based on Black Forest Labs’ published figures.\n\nFor practical image workflows, the description highlights local corrections with masks, exact color control, and work with multiple reference images. It also mentions editing text inside images, making the model relevant for tasks where both visual content and existing typography must be changed. The source does not specify supported file formats, mask-size limits, or other technical API parameters."
+    },
+    "cat": "foto",
+    "date": "2026-12-04T05:30:01Z",
+    "meta": "RichWiki · 2026-12-04",
+    "url": "https://www.youtube.com/watch?v=lpGP4_a2t-Q",
+    "img": "https://i.ytimg.com/vi/lpGP4_a2t-Q/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "RichWiki"
+    ],
+    "parts": [],
+    "views": 2,
+    "buzz": 26,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "671f53e8b3cd3c8d4aff2da09ff9227d70230be576531bee4ea9a429695a9cbd",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Flux 3.1 Image"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "Introducing Regizora — an upcoming AI filmmaking platform designed for creators, filmmakers and visual storytellers worldwide. From idea to screenplay to screen, Regizora aims to",
     "evidenceIds": [
       2,
@@ -531,6 +1210,48 @@
     "newPlatforms": [
       "Cinema Studio"
     ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Imagine creating cinematic worlds, digital characters, stunning visual effects and entire movie sequences using Artificial Intelligence! From scriptwriting and previsualization to video generation, dubbing and",
+    "evidenceIds": [
+      2,
+      3,
+      9
+    ],
+    "id": "Aacb8ZOKZrE",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Kan AI skapa en hel film? Så kan tekniken förändra filmskapandet",
+    "sum": "Kanalen 👑Mr.ChotuWorld🌎 beskriver hur AI kan användas genom hela filmprocessen – från manus och förvisualisering till videogenerering, dubbning och efterbearbetning. Beskrivningen betonar samtidigt att AI:s förmågor varierar och att mänsklig kreativitet fortfarande är viktig.",
+    "full": "Kanalen 👑Mr.ChotuWorld🌎 lyfter frågan om huruvida AI i framtiden kan skapa en hel film. Enligt kanalens beskrivning kan artificiell intelligens användas för att skapa filmiska världar, digitala karaktärer, visuella effekter och hela filmsekvenser.\n\nDet centrala är inte ett enskilt verktyg, utan ett AI-baserat arbetsflöde som omfattar flera delar av produktionen. Kanalen nämner användning från manusförfattande och förvisualisering till videogenerering, dubbning och efterbearbetning. Det innebär att AI framställs som en teknik som kan påverka både den kreativa planeringen och det praktiska genomförandet av filmproduktion.\n\nBeskrivningen ställer också frågan om AI kan ersätta traditionellt filmskapande eller snarare bli ett kraftfullt verktyg för filmskapare. Något definitivt svar anges inte. I stället framhålls att tekniken öppnar nya kreativa möjligheter samtidigt som mänsklig kreativitet fortfarande har en viktig roll.\n\nKanalen klargör dessutom att de AI-genererade filmiska bilderna används i utbildande och illustrativt syfte. AI:s förmågor kan variera beroende på teknik, så beskrivningen ger inget stöd för att en komplett långfilm redan kan produceras automatiskt eller utan mänsklig medverkan.",
+    "deep": "Det AI-arbetsflöde som beskrivs sträcker sig över flera produktionsstadier: manusförfattande, förvisualisering, videogenerering, dubbning och efterbearbetning. Därmed handlar ämnet om en möjlig kedja från idé och planering till färdiga audiovisuella sekvenser, snarare än om en enskild visuell effekt.\n\nKanalens formuleringar beskriver möjligheter och framtidsscenarier, inte resultat från ett oberoende test. Beskrivningen innehåller inga uppgifter om specifika AI-modeller, produktionslängd, kvalitet, kostnader, automatiseringsgrad eller lanseringsdatum. Den anger inte heller att AI helt kan ersätta traditionella filmteam. Tvärtom anges att mänsklig kreativitet förblir viktig och att kapaciteten varierar mellan olika tekniker.",
+    "en": {
+      "ttl": "Can AI create an entire movie? How the technology could change filmmaking",
+      "sum": "The channel 👑Mr.ChotuWorld🌎 describes how AI could be used across the filmmaking process, from scripting and previsualization to video generation, dubbing and post-production. The description also stresses that AI capabilities vary and that human creativity remains important.",
+      "full": "The channel 👑Mr.ChotuWorld🌎 raises the question of whether AI could create an entire movie in the future. According to the channel’s description, artificial intelligence can be used to create cinematic worlds, digital characters, visual effects and complete movie sequences.\n\nThe focus is not on one specific tool, but on an AI-based workflow covering several stages of production. The channel mentions applications ranging from scriptwriting and previsualization to video generation, dubbing and post-production. AI is therefore presented as a technology that could affect both creative planning and the practical execution of filmmaking.\n\nThe description also asks whether AI can replace traditional filmmaking or instead become a powerful tool for filmmakers. It provides no definitive answer. Instead, it says that the technology opens new creative possibilities while human creativity remains important.\n\nThe channel further states that the AI-generated cinematic visuals are used for educational and illustrative purposes. AI capabilities may vary by technology, so the description does not support the claim that a complete feature film can already be produced automatically or without human involvement.",
+      "deep": "The AI workflow described covers multiple production stages: scriptwriting, previsualization, video generation, dubbing and post-production. The subject is therefore a possible chain from concept and planning to finished audiovisual sequences, rather than a single visual effect.\n\nThe channel’s wording describes possibilities and future scenarios, not the results of an independent test. The description gives no information about specific AI models, production length, quality, costs, level of automation or release dates. It also does not state that AI can fully replace traditional film crews. On the contrary, it says that human creativity remains important and that capabilities vary between technologies."
+    },
+    "cat": "film",
+    "date": "2026-12-02T05:51:55Z",
+    "meta": "👑Mr.ChotuWorld🌎 · 2026-12-02",
+    "url": "https://www.youtube.com/watch?v=Aacb8ZOKZrE",
+    "img": "https://i.ytimg.com/vi/Aacb8ZOKZrE/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "👑Mr.ChotuWorld🌎"
+    ],
+    "parts": [],
+    "views": 921,
+    "buzz": 56,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "ccb7d3b05f28aa7daea29bda20db8189ffbfde71e295a82bf75d39488e360428",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
   },
   {
     "editorialStatus": "approved",
@@ -1197,6 +1918,50 @@
     "sourceId": null,
     "newPlatforms": [
       "TechDraw AI"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "\"A cinematic and stylish 3D poster design featuring a young Indian man in multiple poses. On the left side, there is a large, sharp close-up",
+    "evidenceIds": [
+      3,
+      6,
+      12
+    ],
+    "id": "HJc4Y5dqaFo",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Gemini AI förvandlar vanliga foton till filmiska modeporträtt med textprompter",
+    "sum": "Kanalen EDITING BY AKHIL visar hur Gemini AI används för att omarbeta ett vanligt foto till ett mer filmiskt och professionellt porträtt genom detaljerade textprompter, bland annat med bevarat ansikte, kläder, miljö och bildformat.",
+    "full": "Kanalen EDITING BY AKHIL presenterar ett arbetsflöde för AI-baserad fotoredigering med Gemini AI. Enligt beskrivningen omvandlas ett vanligt foto till ett filmiskt och professionellt modeporträtt med hjälp av textprompter, och videon visar före- och efterresultat samt steg för steg hur redigeringen kan göras i mobilen.\n\nDet centrala i arbetsflödet är detaljerade instruktioner för motivets utseende och bildens komposition. En prompt beskriver en 3D-affisch med samma unga indiska man i flera poser: en närbild med svarta solglasögon och rosa skjorta, en helfigur i rosa skjorta, grå jeans och vita sneakers samt en vy där han går bort från kameran. En annan prompt specificerar ett fotorealistiskt modeporträtt på en lyxig stadsgata, med kläder, accessoarer, frisyr, skägg, ljus, bakgrund och stående bildformat i 9:16.\n\nBeskrivningen framhåller också ansiktsbevarande som en del av instruktionen. I den andra prompten anges att referensansiktet ska bevaras exakt utan förändringar. Kanalen kopplar metoden till mobil redigering utan krav på redigeringskunskaper och beskriver resultatet som ett mer filmiskt uttryck med DSLR-liknande stil. Detta är kanalens presentation av arbetsflödet; någon oberoende testning eller verifiering av resultatet framgår inte av källan.",
+    "deep": "De angivna prompterna kombinerar identitetsreferens med konkreta visuella parametrar. För porträttet anges bland annat en vit T-shirt med grafik, löst sittande blå jeans, vita sneakers, svarta rektangulära solglasögon, silverkedja, svart smartklocka och en lila och turkos vindjacka över axeln. Prompten beskriver dessutom gyllene ljus, en suddig stadsmiljö, kaféljus, filmisk bokeh, naturlig hudstruktur, realistiska skuggor, skarp fokus och ett 85 mm DSLR-objektiv.\n\nEn separat prompt använder en våt urban catwalk som miljö och specificerar svart streetwear, cargobyxor med flera fickor, kedjedetaljer, vita kraftiga sneakers, svart inneskjorta och en vit T-shirt med svart graffititext och en liten kronlogotyp. Beskrivningen visar därmed hur kanalen använder text för att styra både styling och scenografi, snarare än att bara begära en generell förbättring av fotot.\n\nBeskrivningen kallar metoden en ny och viral redigeringsteknik och säger att en enda prompt kan förändra bildens uttryck. Den anger däremot inte vilken Gemini-version som används, när verktyget lanserades eller vilka tekniska begränsningar som gäller. Uploaddatumet ska därför inte tolkas som ett produktlanseringsdatum.",
+    "en": {
+      "ttl": "Gemini AI turns ordinary photos into cinematic fashion portraits with text prompts",
+      "sum": "EDITING BY AKHIL presents a Gemini AI workflow for transforming an ordinary photo into a more cinematic, professional portrait through detailed text prompts covering identity, clothing, setting and composition.",
+      "full": "EDITING BY AKHIL presents an AI photo-editing workflow using Gemini AI. According to the description, the method transforms an ordinary photo into a cinematic and professional fashion portrait with text prompts. The video is described as showing before-and-after results and explaining step by step how the edit can be performed on a mobile device.\n\nThe workflow relies on detailed instructions for the subject’s appearance and the image composition. One prompt describes a 3D poster featuring the same young Indian man in several poses: a close-up with black sunglasses and a pink shirt, a full-body pose in a pink shirt, grey jeans and white sneakers, and a view of him walking away from the camera. Another prompt specifies a photorealistic fashion portrait on a luxury city street, including clothing, accessories, hairstyle, facial hair, lighting, background and a vertical 9:16 format.\n\nThe description also highlights face preservation as part of the instruction. The second prompt asks for the reference face to be preserved exactly without changes. The channel presents the method as mobile editing that does not require editing skills and associates it with a cinematic, DSLR-like look. This is the channel’s presentation of the workflow; the source does not provide independent testing or verification of the results.",
+      "deep": "The prompts combine identity references with specific visual parameters. The portrait prompt includes a white graphic T-shirt, loose blue jeans, white sneakers, black rectangular sunglasses, a silver chain, a black smartwatch and a purple-and-teal windbreaker draped over the shoulder. It also specifies golden-hour lighting, a blurred city background, glowing café lights, cinematic bokeh, natural skin texture, realistic shadows, sharp focus and an 85 mm DSLR lens.\n\nA separate prompt uses a wet urban runway as the setting and specifies black streetwear, cargo trousers with multiple pockets, chain accessories, clean white chunky sneakers, a black long-sleeve inner shirt and a white T-shirt with bold black graffiti lettering and a small crown logo. The description therefore shows how the channel uses text to direct styling and scene design rather than merely requesting a general enhancement.\n\nThe description calls the method a new viral editing trick and says that a single prompt can change the look of a photo. It does not identify the Gemini version, provide a product release date or explain technical limitations. The upload date should therefore not be treated as a product launch date."
+    },
+    "cat": "foto",
+    "date": "2026-12-01T06:29:39Z",
+    "meta": "EDITING BY AKHIL  · 2026-12-01",
+    "url": "https://www.youtube.com/watch?v=HJc4Y5dqaFo",
+    "img": "https://i.ytimg.com/vi/HJc4Y5dqaFo/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "EDITING BY AKHIL "
+    ],
+    "parts": [],
+    "views": 3245,
+    "buzz": 62,
+    "sourceCheckedAt": "2026-12-04T21:59:21.769Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "871c095b53e12d575f4a1e3b03a3253071abd8f25ff1815c0ab75783e150f1ba",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Gemini AI"
     ]
   },
   {

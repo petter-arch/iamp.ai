@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-04T03:10:23.290Z",
+  "startedAt": "2026-12-04T21:59:21.769Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 2
     },
     "3d": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
+      "checkedAt": "2026-12-04T21:59:21.769Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-04T03:10:23.290Z",
-      "found": 5
+      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "found": 4
     }
   },
-  "apiCalls": 5,
-  "cacheHits": 155,
+  "apiCalls": 18,
+  "cacheHits": 145,
   "rssChannels": 35,
   "selection": {
-    "fetched": 154,
-    "relevant": 33,
-    "supported": 24
+    "fetched": 165,
+    "relevant": 41,
+    "supported": 34
   },
   "rejected": [
     {
@@ -95,33 +95,19 @@
       ]
     },
     {
-      "video": "sOhCj57y_P4",
-      "title": "FLUX 3 Klein FREE on Kaggle: Unlimited Free AI Image Generator + Editor (No GPU + No Subscription)",
+      "video": "WtBM3WgRs3c",
+      "title": "Image to 3D con Meshy 7.1: Risultati da PAURA!",
       "stage": "classification-evidence",
       "evidenceIds": [
         3,
-        6,
-        22
+        9,
+        12
       ]
     },
     {
-      "video": "jFIRYTqARbo",
-      "title": "Xiaomi Taught One AI to Drive Cars and Run Robots #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
-    },
-    {
-      "video": "jos8mWccVNE",
-      "title": "Einsia Launches RoboUniverse Robot Simulators #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
-      ]
+      "video": "oiypzlHk6hU",
+      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
+      "stage": "insufficient-article-source"
     },
     {
       "video": "OZNN85TWzeo",
@@ -129,28 +115,38 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "C7_8II_9lsI",
-      "title": "Tripo AI H3.5 Overview True 3D Fidelity – Next Level AI 3D Model Generation #tripo3d #3d #3dmodeling",
+      "video": "8DkhTRd0sKo",
+      "title": "Meshy AI! How To Use The #1 AI 3D Modeling Tool? Complete Step By Step Tutorial & Walkthrough",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "4EI16l0IT_U",
-      "title": "Secret AI Tool 😱 Unlimited AI Video Generation | No Limits?अन्य अच्छे विकल्प:",
+      "video": "QzXn5ronZC0",
+      "title": "Three Seconds. One Picture.",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "video": "4omPdu3mAEE",
+      "title": "Get Your Uber Eats Via Drone",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "Aacb8ZOKZrE",
-      "title": "Can AI Create an Entire Movie? 🤯 | The Future of Cinema Explained in Telugu #Shorts",
+      "video": "qEK6Gqjxtjc",
+      "title": "Black Forest Labs releases FLUX 3.1 Image with mask-based editing | Creative AI News",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "QBe_WYUKATM",
-      "title": "Happy New Year 2027 Photo Editing 🔥 #shorts #edit",
+      "video": "14KiTw0T_Vg",
+      "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "yVVwodIadeI",
-      "title": "AI Image Generation vs Editing Tools! Ee Difference Telusaa?",
+      "video": "lHsbU0Nl8j8",
+      "title": "Happy New Year 2027 AI Photo Editing 🔥 ChatGPT Trending Photo Prompt for Girls 🎉 #photoediting",
       "stage": "insufficient-article-source"
     },
     {
@@ -159,19 +155,19 @@
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 2,
-  "completedAt": "2026-12-04T03:10:55.092Z",
+  "accepted": 10,
+  "completedAt": "2026-12-04T22:01:17.714Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 5,
+    "runRequests": 18,
     "blockedBy": null,
     "day": {
-      "requests": 5,
-      "reservedMicrousd": 61918
+      "requests": 23,
+      "reservedMicrousd": 288439
     },
     "month": {
-      "requests": 63,
-      "reservedMicrousd": 780664
+      "requests": 81,
+      "reservedMicrousd": 1007185
     },
     "limits": {
       "dayMicrousd": 500000,
