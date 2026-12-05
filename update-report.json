@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-04T21:59:21.769Z",
+  "startedAt": "2026-12-05T10:40:43.599Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 2
     },
     "3d": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-04T21:59:21.769Z",
+      "checkedAt": "2026-12-05T10:40:43.599Z",
       "found": 4
     }
   },
-  "apiCalls": 18,
-  "cacheHits": 145,
+  "apiCalls": 11,
+  "cacheHits": 154,
   "rssChannels": 35,
   "selection": {
-    "fetched": 165,
-    "relevant": 41,
-    "supported": 34
+    "fetched": 157,
+    "relevant": 36,
+    "supported": 29
   },
   "rejected": [
     {
@@ -95,19 +95,14 @@
       ]
     },
     {
-      "video": "WtBM3WgRs3c",
-      "title": "Image to 3D con Meshy 7.1: Risultati da PAURA!",
+      "video": "9-ac1OqC6ZA",
+      "title": "VIBE Coding ComfyUI - Livestream",
       "stage": "classification-evidence",
       "evidenceIds": [
-        3,
-        9,
-        12
+        0,
+        11,
+        15
       ]
-    },
-    {
-      "video": "oiypzlHk6hU",
-      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
-      "stage": "insufficient-article-source"
     },
     {
       "video": "OZNN85TWzeo",
@@ -115,18 +110,23 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "8DkhTRd0sKo",
-      "title": "Meshy AI! How To Use The #1 AI 3D Modeling Tool? Complete Step By Step Tutorial & Walkthrough",
+      "video": "AFIv-1mNYnw",
+      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "QzXn5ronZC0",
-      "title": "Three Seconds. One Picture.",
+      "video": "NSH2nYUR6YE",
+      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "WuybRCn6fCU",
+      "title": "Image to 3D Model with AI: Magnific 3D Generator (Tripo vs Trellis, GLB for Blender & Unity)",
       "stage": "article-evidence",
       "evidenceIds": [
-        2,
         3,
-        4
+        6,
+        7
       ]
     },
     {
@@ -140,34 +140,34 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "14KiTw0T_Vg",
-      "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "lHsbU0Nl8j8",
       "title": "Happy New Year 2027 AI Photo Editing 🔥 ChatGPT Trending Photo Prompt for Girls 🎉 #photoediting",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "9-iH0Lb_vnc",
-      "title": "30 November 2026",
+      "video": "14KiTw0T_Vg",
+      "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "oiypzlHk6hU",
+      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 10,
-  "completedAt": "2026-12-04T22:01:17.714Z",
+  "accepted": 7,
+  "completedAt": "2026-12-05T10:41:52.498Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 18,
+    "runRequests": 11,
     "blockedBy": null,
     "day": {
-      "requests": 23,
-      "reservedMicrousd": 288439
+      "requests": 11,
+      "reservedMicrousd": 135473
     },
     "month": {
-      "requests": 81,
-      "reservedMicrousd": 1007185
+      "requests": 92,
+      "reservedMicrousd": 1142658
     },
     "limits": {
       "dayMicrousd": 500000,
