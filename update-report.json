@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-05T10:40:43.599Z",
+  "startedAt": "2026-12-05T21:53:08.378Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
+      "checkedAt": "2026-12-05T21:53:08.378Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
+      "checkedAt": "2026-12-05T21:53:08.378Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
-      "found": 2
+      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "found": 3
     },
     "3d": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
+      "checkedAt": "2026-12-05T21:53:08.378Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
+      "checkedAt": "2026-12-05T21:53:08.378Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
+      "checkedAt": "2026-12-05T21:53:08.378Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-05T10:40:43.599Z",
-      "found": 4
+      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "found": 3
     }
   },
-  "apiCalls": 11,
-  "cacheHits": 154,
+  "apiCalls": 7,
+  "cacheHits": 153,
   "rssChannels": 35,
   "selection": {
-    "fetched": 157,
-    "relevant": 36,
-    "supported": 29
+    "fetched": 155,
+    "relevant": 33,
+    "supported": 25
   },
   "rejected": [
     {
@@ -56,6 +56,16 @@
       "stage": "classification-evidence",
       "evidenceIds": [
         1
+      ]
+    },
+    {
+      "video": "9-ac1OqC6ZA",
+      "title": "VIBE Coding ComfyUI - Livestream",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0,
+        11,
+        15
       ]
     },
     {
@@ -95,28 +105,16 @@
       ]
     },
     {
-      "video": "9-ac1OqC6ZA",
-      "title": "VIBE Coding ComfyUI - Livestream",
+      "video": "qMGplnzEr8s",
+      "title": "FLUX 3.1 — New AI Image Model Makes a Picture in 3 Seconds #shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
-        0,
-        11,
-        15
+        1
       ]
     },
     {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "AFIv-1mNYnw",
-      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "NSH2nYUR6YE",
-      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
       "stage": "insufficient-article-source"
     },
     {
@@ -126,12 +124,32 @@
       "evidenceIds": [
         3,
         6,
-        7
+        8
       ]
+    },
+    {
+      "video": "oiypzlHk6hU",
+      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "AFIv-1mNYnw",
+      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
+      "stage": "insufficient-article-source"
     },
     {
       "video": "4omPdu3mAEE",
       "title": "Get Your Uber Eats Via Drone",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "NSH2nYUR6YE",
+      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "8DkhTRd0sKo",
+      "title": "Meshy AI! How To Use The #1 AI 3D Modeling Tool? Complete Step By Step Tutorial & Walkthrough",
       "stage": "insufficient-article-source"
     },
     {
@@ -140,34 +158,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "lHsbU0Nl8j8",
-      "title": "Happy New Year 2027 AI Photo Editing 🔥 ChatGPT Trending Photo Prompt for Girls 🎉 #photoediting",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "14KiTw0T_Vg",
       "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "oiypzlHk6hU",
-      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
-      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 7,
-  "completedAt": "2026-12-05T10:41:52.498Z",
+  "accepted": 5,
+  "completedAt": "2026-12-05T21:53:55.846Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 11,
+    "runRequests": 7,
     "blockedBy": null,
     "day": {
-      "requests": 11,
-      "reservedMicrousd": 135473
+      "requests": 18,
+      "reservedMicrousd": 222237
     },
     "month": {
-      "requests": 92,
-      "reservedMicrousd": 1142658
+      "requests": 99,
+      "reservedMicrousd": 1229422
     },
     "limits": {
       "dayMicrousd": 500000,
