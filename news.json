@@ -1,6 +1,50 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "A brand-new AI image model just made a full one-megapixel picture in three seconds. Not thirty seconds. Three. On the 3rd of December 2026, Black",
+    "evidenceIds": [
+      1,
+      2,
+      4
+    ],
+    "id": "TTfyeiaTqr0",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "FLUX 3.1 lovar megapixelbilder på tre sekunder",
+    "sum": "Nova Reach Tech beskriver FLUX 3.1 Image som en bildmodell från Black Forest Labs för snabb bildgenerering och redigering. Modellen uppges ha Fast- och Quality-lägen, stöd för maskbaserade och precisa ändringar, textredigering, upp till tio referensbilder och utdata på upp till 4K.",
+    "full": "Nova Reach Tech rapporterar om FLUX 3.1 Image, en bildmodell som enligt kanalens beskrivning genererar och redigerar bilder med fokus på snabbhet. Ett exempel på en bild i en megapixel uppges ta ungefär tre sekunder, vilket positionerar modellen för arbetsflöden där många bilder behöver skapas eller bearbetas på kort tid.\n\nModellen beskrivs ha två lägen med samma grundfunktioner. Fast är avsett för arbete med hög volym, medan Quality prioriterar typografi, fina detaljer och bibehållen karaktärskonsistens mellan flera referenser. Nova Reach Tech uppger också att modellen kan använda upp till tio referensbilder och skapa bilder på upp till 4K, motsvarande 16 megapixlar.\n\nKanalens exempel omfattar maskbaserad redigering, där endast ett markerat säte i en rad med stolar ändras, samt precisa ändringar som att byta en jacka eller färgsätta en byggnad med en exakt hexkod utan att resten av bilden påverkas. Text i bilder kan också ändras, exempelvis från ”We're Open” till ”We're Closed”, med samma bokstavsform, eller översättas till ett annat språk.\n\nEnligt de siffror som Nova Reach Tech tillskriver Black Forest Labs tar en bild på en megapixel cirka 2,7 sekunder i Fast-läget och 3,2 sekunder i Quality-läget. Redigeringar uppges ta omkring fyra sekunder, medan en fullständig 4K-bild tar ungefär 13–20 sekunder beroende på läge. Pris anges per bild utan abonnemang: 1,5 cent i Fast och 3 cent i Quality för en bild på en megapixel.\n\nFLUX 3.1 Image uppges vara tillgänglig via Image Studio eller API. Beskrivningen anger att ingen kostnadsfri nivå hade tillkännagetts och att lanseringsrabatten skulle minska under december 2026. Nova Reach Tech framhåller produktkataloger och annat arbete i hög volym som möjliga användningsområden, men materialet bygger på kanalens återgivning och modellutvecklarens publicerade exempel, inte på en självständig testning.",
+    "deep": "Nova Reach Tech hänvisar till Black Forest Labs egna exempel när kanalen beskriver redigeringarna. Det innebär att uppgifterna om att omgivande bilddelar lämnas orörda, liksom exemplen med klädbyte, hexkod och textbevarande, ska förstås som återgivna demonstrationsfall snarare än resultat från en oberoende granskning.\n\nKanalen hänvisar även till en extern resultattavla från Artificial Analysis. Där uppges FLUX 3.1 ligga på sjunde plats för text-till-bild och åttonde plats för bildredigering, före Nano Banana 2.1 i båda kategorierna och 14 placeringar före äldre FLUX 3. Beskrivningen varnar samtidigt för att resultaten är tidiga och baserade på omkring 6 000 röster per bidrag på lanseringsdagen, så placeringarna bör ses som en ögonblicksbild.\n\nPrissättningen är en central del av arbetsflödet som beskrivs. Det finns ingen uppgift om abonnemang i källmaterialet; i stället anges betalning per bild. Kanalen varnar för att kostnaden kan påverkas kraftigt när rabatten upphör, särskilt för den som bygger ett större arbetsflöde kring lanseringspriset. Nova Reach Tech beskriver därför modellen som särskilt intressant för stora bildvolymer, men konstaterar också att den inte ligger högst på varje resultattavla.",
+    "en": {
+      "ttl": "FLUX 3.1 promises megapixel images in three seconds",
+      "sum": "Nova Reach Tech describes FLUX 3.1 Image as a Black Forest Labs model for fast image generation and editing. The model is said to offer Fast and Quality modes, mask-based and precise edits, text editing, support for up to ten reference images, and output up to 4K.",
+      "full": "Nova Reach Tech reports on FLUX 3.1 Image, an image model that Black Forest Labs describes as focused on fast generation and editing. According to the channel, a one-megapixel image takes about three seconds, positioning the model for workflows that require many images to be created or processed quickly.\n\nThe model is described as having two modes with the same core features. Fast is intended for high-volume work, while Quality prioritizes typography, fine detail, and character consistency across multiple references. Nova Reach Tech also says the model can use up to ten reference images and produce images up to 4K, or 16 megapixels.\n\nThe channel’s examples include mask-based editing, where only one selected seat in a row of chairs is changed, as well as precise edits such as replacing a jacket or recolouring a building with an exact hex code while leaving the rest of the image untouched. Text in images can also be changed, such as changing “We're Open” to “We're Closed” while keeping the lettering, or translating it into another language.\n\nAccording to figures Nova Reach Tech attributes to Black Forest Labs, a one-megapixel image takes about 2.7 seconds in Fast mode and 3.2 seconds in Quality mode. Edits are said to take about four seconds, while a full 4K image takes roughly 13–20 seconds depending on the mode. Pricing is per image without a subscription: 1.5 cents in Fast and 3 cents in Quality for a one-megapixel image.\n\nFLUX 3.1 Image is said to be available through Image Studio or an API. The description states that no free tier had been announced and that the launch discount was scheduled to decrease during December 2026. Nova Reach Tech highlights product catalogues and other high-volume work as potential use cases, but the material is based on the channel’s account and the developer’s published examples, not an independent test.",
+      "deep": "Nova Reach Tech cites Black Forest Labs’ own examples when describing the edits. The claims that surrounding image areas remain unchanged, along with the clothing, hex-code, and text-preservation examples, should therefore be understood as demonstrations reported by the channel rather than results from an independent review.\n\nThe channel also refers to an external Artificial Analysis leaderboard. FLUX 3.1 is said to rank seventh for text-to-image and eighth for image editing, ahead of Nano Banana 2.1 on both boards and 14 places ahead of the older FLUX 3. The description cautions that the results are early and based on about 6,000 votes per entry on launch day, so the rankings should be treated as a snapshot.\n\nPricing is a central part of the workflow described. The source does not mention a subscription option; instead, it specifies payment per image. The channel warns that costs may change substantially when the discount ends, particularly for users building a larger workflow around the launch price. Nova Reach Tech therefore presents the model as especially relevant to high-volume image work, while acknowledging that it does not lead every leaderboard."
+    },
+    "cat": "foto",
+    "date": "2026-12-06T08:00:33Z",
+    "meta": "Nova Reach Tech · 2026-12-06",
+    "url": "https://www.youtube.com/watch?v=TTfyeiaTqr0",
+    "img": "https://i.ytimg.com/vi/TTfyeiaTqr0/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Nova Reach Tech"
+    ],
+    "parts": [],
+    "views": 3,
+    "buzz": 27,
+    "sourceCheckedAt": "2026-12-06T10:21:07.388Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "83e66dfec9b42075eb11d8ff391bbe502733851a43432afcb54c67866b4299ff",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "FLUX 3.1 Image"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "Google Flow is retiring three AI video models, and ByteDance is building tools that could handle everything from generating a shot to designing its soundtrack.",
     "evidenceIds": [
       1,

@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-05T21:53:08.378Z",
+  "startedAt": "2026-12-06T10:21:07.388Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 3
     },
     "3d": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-05T21:53:08.378Z",
+      "checkedAt": "2026-12-06T10:21:07.388Z",
       "found": 3
     }
   },
-  "apiCalls": 7,
-  "cacheHits": 153,
+  "apiCalls": 10,
+  "cacheHits": 150,
   "rssChannels": 35,
   "selection": {
-    "fetched": 155,
-    "relevant": 33,
-    "supported": 25
+    "fetched": 152,
+    "relevant": 30,
+    "supported": 22
   },
   "rejected": [
     {
@@ -118,28 +118,28 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "WuybRCn6fCU",
-      "title": "Image to 3D Model with AI: Magnific 3D Generator (Tripo vs Trellis, GLB for Blender & Unity)",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        3,
-        6,
-        8
-      ]
-    },
-    {
-      "video": "oiypzlHk6hU",
-      "title": "Meshy 6 vs 7.1 - Comparing Human Character",
+      "video": "pmwR2yDQg2k",
+      "title": "Create 3D Models Using AI! | Blender Automation with AI Agents",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "AFIv-1mNYnw",
-      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
+      "video": "oWdJWW0Coi0",
+      "title": "New Chatgpt 🏵 Photo📷 | Viral Photo📷Prompt💬 #aiphotoediting #chatgpt #aiphotoediting",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "4omPdu3mAEE",
-      "title": "Get Your Uber Eats Via Drone",
+      "video": "5YIK3lfIG8w",
+      "title": "New Best Open-Source 3D AI Generator is Here!",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "e_HyZ5umRk8",
+      "title": "Instagram Trending 2027 AI Photo Editing | 2027 New Year AI Photo Prompt | Viral 2027 Photo Trend",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "fCKWqeaWMqM",
+      "title": "Get More Control Over AI Video With a 3D Camera",
       "stage": "insufficient-article-source"
     },
     {
@@ -148,34 +148,34 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "8DkhTRd0sKo",
-      "title": "Meshy AI! How To Use The #1 AI 3D Modeling Tool? Complete Step By Step Tutorial & Walkthrough",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "qEK6Gqjxtjc",
-      "title": "Black Forest Labs releases FLUX 3.1 Image with mask-based editing | Creative AI News",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "14KiTw0T_Vg",
       "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "WuybRCn6fCU",
+      "title": "Image to 3D Model with AI: Magnific 3D Generator (Tripo vs Trellis, GLB for Blender & Unity)",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        3,
+        6,
+        7
+      ]
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-05T21:53:55.846Z",
+  "accepted": 1,
+  "completedAt": "2026-12-06T10:21:51.236Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 7,
+    "runRequests": 10,
     "blockedBy": null,
     "day": {
-      "requests": 18,
-      "reservedMicrousd": 222237
+      "requests": 10,
+      "reservedMicrousd": 117893
     },
     "month": {
-      "requests": 99,
-      "reservedMicrousd": 1229422
+      "requests": 109,
+      "reservedMicrousd": 1347315
     },
     "limits": {
       "dayMicrousd": 500000,
