@@ -25,7 +25,30 @@ context.adoptData({...state,updatedAt:'2026-09-09T08:00:00Z'});
 context.fetchNews().then(ok=>{assert.equal(ok,false);assert.equal(context.lastUpdated.toISOString(),'2026-09-09T08:00:00.000Z');});
 assert.equal(context.CHANNELS.reduce((a,g)=>a+g.items.length,0),state.sources.length);
 for(const name of ['PiXimperfect','The Dor Brothers','William Faucher','Venus Theory','Two Minute Papers'])assert(els.tgrid.innerHTML.includes(name));
-const unrated={...state.platforms[0],rating:null,tech:null,speed:null,pricev:null};
-assert(context.platCard(unrated,0).includes('—'));assert(!context.platCard(unrated,0).includes('>null<'));
+const unrated={...state.platforms[0],rating:null,tech:null,speed:null,pricev:null,benchmark:null};
+assert(context.platCard(unrated,0).includes('Inget aktuellt oberoende betyg'));assert(!context.platCard(unrated,0).includes('>null<'));
 context.PLATS[0]=unrated;context.renderCmpCols();assert(!els['cmp-chart'].innerHTML.includes('>null<'));
 console.log('PASS: full details, all chapters, new channels, comparisons and last-good fallback.');
+
+const anchorDate=new Date().toISOString();
+function fixture(index,elo,board='image',task='Text-to-image',label='AA-Image-T2I v2.1'){
+ const p={...state.platforms[index]};
+ return {...p,benchmark:{model:p.n,variant:p.n,board,task,label,elo,ci:14,provider:'Artificial Analysis',url:'https://artificialanalysis.ai/example-test',checkedAt:anchorDate}};
+}
+const first=fixture(0,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
+const shown=context.platCard(first,0);
+for(const value of ['1220 Elo ± 14','AA-Image-T2I v2.1','Artificial Analysis',anchorDate.slice(0,10)])assert(shown.includes(value));
+assert(!shown.includes('class="prating'));
+for(const bad of [{...first.benchmark,model:'other'},{...first.benchmark,checkedAt:'2000-01-01'},{...first.benchmark,url:'https://example.com/not-aa'}]){
+ assert(context.platCard({...first,benchmark:bad},0).includes('Inget aktuellt oberoende betyg'));
+}
+context.PLATS[0]=first;context.PLATS[1]=second;context.cmpSet=[0,1];context.renderCmpCols();
+assert(els['cmp-cols'].innerHTML.includes('1115 Elo ± 14'));
+assert(!els['cmp-cols'].innerHTML.includes('/100'));
+assert.equal(els['cmp-chart'].textContent,'Elo är jämförbart inom samma test.');
+context.PLATS[1]=video;context.renderCmpCols();
+assert.equal(els['cmp-chart'].textContent,'Olika tester: Elo-betygen kan inte jämföras direkt.');
+context.PLATS[1]={...second,benchmark:{...second.benchmark,label:'Different version'}};
+context.renderCmpCols();assert(els['cmp-chart'].textContent.includes('kan inte jämföras'));
+context.LANG='en';assert(context.platCard(unrated,0).includes('No current independent rating'));
+console.log('PASS: independent Elo, no scores for stale/wrong variants, and same-test comparison.');
