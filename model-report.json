@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-05T14:25:27.746Z",
+  "startedAt": "2026-12-06T14:27:44.150Z",
   "mode": "profiles",
   "total": 49,
   "attempted": 49,
@@ -17,11 +17,11 @@
       "message": "Official source HTTP 403"
     },
     {
-      "platform": "luma-ray3",
+      "platform": "suno-v5-5",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "suno-v5-5",
+      "platform": "luma-ray3",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -98,9 +98,9 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 23,
+    "unchanged-unverified": 24,
     "fetch-failed": 5,
-    "baseline": 4,
+    "baseline": 3,
     "changed": 17
   },
   "health": {
@@ -109,17 +109,17 @@
   },
   "scheduled": 49,
   "skipped": 0,
-  "completedAt": "2026-12-05T14:25:49.663Z",
+  "completedAt": "2026-12-06T14:28:05.249Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-05T14:25:49.666Z"
+      "checkedAt": "2026-12-06T14:28:05.253Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-12-05T14:25:49.666Z"
+      "checkedAt": "2026-12-06T14:28:05.253Z"
     }
   }
 }
