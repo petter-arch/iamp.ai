@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-06T10:21:07.388Z",
+  "startedAt": "2026-12-06T21:51:23.729Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 3
     },
     "3d": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
+      "checkedAt": "2026-12-06T21:51:23.729Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-06T10:21:07.388Z",
-      "found": 3
+      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "found": 4
     }
   },
-  "apiCalls": 10,
-  "cacheHits": 150,
+  "apiCalls": 5,
+  "cacheHits": 149,
   "rssChannels": 35,
   "selection": {
-    "fetched": 152,
-    "relevant": 30,
-    "supported": 22
+    "fetched": 151,
+    "relevant": 31,
+    "supported": 23
   },
   "rejected": [
     {
@@ -118,8 +118,13 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "pmwR2yDQg2k",
-      "title": "Create 3D Models Using AI! | Blender Automation with AI Agents",
+      "video": "5YIK3lfIG8w",
+      "title": "New Best Open-Source 3D AI Generator is Here!",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "g9xCCo9S49s",
+      "title": "BLACK FALCON 🦅🔥 | AI Video Generation Is Getting INSANE! #Shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -128,23 +133,18 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "5YIK3lfIG8w",
-      "title": "New Best Open-Source 3D AI Generator is Here!",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "e_HyZ5umRk8",
-      "title": "Instagram Trending 2027 AI Photo Editing | 2027 New Year AI Photo Prompt | Viral 2027 Photo Trend",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "fCKWqeaWMqM",
       "title": "Get More Control Over AI Video With a 3D Camera",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "NSH2nYUR6YE",
-      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
+      "video": "5LbVT_h5Ia4",
+      "title": "😱ChatGPT AI Photo Editing 😱🔥 Create Viral 4K AI Photos | Best ChatGPT Photo Editing Prompts 🤯",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "e_HyZ5umRk8",
+      "title": "Instagram Trending 2027 AI Photo Editing | 2027 New Year AI Photo Prompt | Viral 2027 Photo Trend",
       "stage": "insufficient-article-source"
     },
     {
@@ -164,18 +164,18 @@
     }
   ],
   "accepted": 1,
-  "completedAt": "2026-12-06T10:21:51.236Z",
+  "completedAt": "2026-12-06T21:51:56.049Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 10,
+    "runRequests": 5,
     "blockedBy": null,
     "day": {
-      "requests": 10,
-      "reservedMicrousd": 117893
+      "requests": 15,
+      "reservedMicrousd": 181534
     },
     "month": {
-      "requests": 109,
-      "reservedMicrousd": 1347315
+      "requests": 114,
+      "reservedMicrousd": 1410956
     },
     "limits": {
       "dayMicrousd": 500000,

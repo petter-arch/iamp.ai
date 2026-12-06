@@ -1,6 +1,98 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "New Open-Source MiniMax M4 is getting surprisingly close to Claude Opus 5.5 in 3D and game development - while costing up to 5x less in",
+    "evidenceIds": [
+      1,
+      4,
+      5
+    ],
+    "id": "34BTqsu1ph8",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Öppen AI-modell MiniMax M4 jämförs i 3D- och spelutveckling",
+    "sum": "Kanalen Stefan 3D AI beskriver en jämförelse där den nya öppna AI-modellen MiniMax M4 testas mot Claude Opus 5.5, Kimi K3.1 Pro och Amazons Ergo 1.0 i 3D-animation, procedurell generering, fysiksimuleringar och spelutveckling.",
+    "full": "Stefan 3D AI beskriver MiniMax M4 som en ny öppen AI-modell med inriktning på 3D- och spelutveckling. Enligt kanalens beskrivning jämförs modellen med Claude Opus 5.5, Kimi K3.1 Pro och Amazons Ergo 1.0 i flera praktiska arbetsflöden, däribland 3D-animation, procedurell generering, fysiksimuleringar och spelutveckling.\n\nJämförelsen omfattar bland annat animering av en kinesisk drake, tester av en fyrbent drake, skapande av en procedurell 3D-lastbil utan API:er samt en scen med meteornedslag och förstörelse. Beskrivningen nämner också en Three.js-simulering av ett vulkanutbrott, scenmontering, fysik i ett 2D-plattformsspel, en 3D-nivå med en rullande kula och en jämförelse av 3D-banor i ett endless runner-spel.\n\nKanalen uppger att resultaten jämförs utifrån visuellt resultat, prestanda, tidsåtgång och kostnad. Den anger dessutom att MiniMax M4 i vissa tester kostar upp till fem gånger mindre än Claude Opus 5.5. Uppgiften presenteras som kanalens jämförelse, inte som ett oberoende test.\n\nBeskrivningen avslutas med ett upplägg för en Claude Code-harness och placerar därför MiniMax M4 i ett AI-assisterat arbetsflöde för att skapa spelrelaterat 3D-innehåll. Några detaljer om modellens tekniska arkitektur, tillgänglighet, licensvillkor eller ett separat releasedatum anges inte.",
+    "deep": "De konkreta användningsfallen sträcker sig från riggning och animation till procedurell modellering, simulering och interaktiv spelmekanik. Kapitellistan anger att den procedurella 3D-lastbilen byggs utan API:er, medan vulkanprovet använder Three.js. Förstörelsetestet beskrivs som en scen med ett meteornedslag och förstörelse, men källan specificerar inte vilka verktyg eller metoder som används.\n\nJämförelsen innehåller både 2D- och 3D-spelprototyper: ett 2D-plattformsspel med fokus på fysik och spelkänsla, en 3D-nivå med en rullande kula samt ett test av 3D-endless-runner-banor. Kanalens beskrivning ger däremot inga kvantitativa resultat för enskilda tester och specificerar inte hur kostnaderna har beräknats. Den enda angivna kostnadsuppgiften är att MiniMax M4 i vissa tester uppges vara upp till fem gånger billigare än Claude Opus 5.5.",
+    "en": {
+      "ttl": "Open AI model MiniMax M4 compared in 3D and game development",
+      "sum": "The channel Stefan 3D AI describes a comparison in which the new open AI model MiniMax M4 is tested against Claude Opus 5.5, Kimi K3.1 Pro and Amazon's Ergo 1.0 in 3D animation, procedural generation, physics simulations and game development.",
+      "full": "Stefan 3D AI describes MiniMax M4 as a new open AI model aimed at 3D and game development. According to the channel's description, the model is compared with Claude Opus 5.5, Kimi K3.1 Pro and Amazon's Ergo 1.0 across practical workflows including 3D animation, procedural generation, physics simulations and game development.\n\nThe comparison includes animating a Chinese dragon, testing a quadruped dragon, creating a procedural 3D truck without APIs, and building a meteor-strike and destruction scene. The description also mentions a Three.js volcano-eruption simulation, scene assembly, physics in a 2D platformer, a 3D rolling-marble level and a comparison of 3D endless-runner levels.\n\nThe channel says that it compares visual results, performance, time and cost. It also states that MiniMax M4 costs up to five times less than Claude Opus 5.5 in some tests. This is presented as the channel's comparison, not as an independent test.\n\nThe description ends with a Claude Code harness setup and thus places MiniMax M4 in an AI-assisted workflow for creating game-related 3D content. It provides no details about the model's technical architecture, availability, licensing terms or a separate release date.",
+      "deep": "The concrete use cases range from rigging and animation to procedural modelling, simulation and interactive game mechanics. The chapter list says that the procedural 3D truck is created without APIs, while the volcano test uses Three.js. The destruction test is described as a meteor-strike and destruction scene, but the source does not specify which tools or methods are used.\n\nThe comparison includes both 2D and 3D game prototypes: a 2D platformer focused on physics and game feel, a 3D rolling-marble level and a test of 3D endless-runner levels. However, the channel's description provides no quantitative results for individual tests and does not explain how costs were calculated. The only stated cost figure is that MiniMax M4 is reportedly up to five times cheaper than Claude Opus 5.5 in some tests."
+    },
+    "cat": "3d",
+    "date": "2026-12-06T14:09:43Z",
+    "meta": "Stefan 3D AI · 2026-12-06",
+    "url": "https://www.youtube.com/watch?v=34BTqsu1ph8",
+    "img": "https://i.ytimg.com/vi/34BTqsu1ph8/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Stefan 3D AI"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "MiniMax M4"
+      },
+      {
+        "t": 112,
+        "l": "Test 1: 3D Chinese Dragon Rig & Animation"
+      },
+      {
+        "t": 248,
+        "l": "Test 2: Quadruped Dragon Stress Test"
+      },
+      {
+        "t": 291,
+        "l": "Test 3: Procedural 3D Truck (Zero APIs)"
+      },
+      {
+        "t": 372,
+        "l": "Test 4: City Meteor Strike & Destruction VFX"
+      },
+      {
+        "t": 457,
+        "l": "Test 5: Three.js Volcano Eruption Simulation"
+      },
+      {
+        "t": 545,
+        "l": "Test 6: $2 Scene Assembly vs. Opus 5.5"
+      },
+      {
+        "t": 591,
+        "l": "Test 7: 2D Platformer Physics & Game Feel"
+      },
+      {
+        "t": 679,
+        "l": "Test 8: Viral 3D Marble Roll Level"
+      },
+      {
+        "t": 779,
+        "l": "Test 9: 3D Endless Runner Showdown"
+      },
+      {
+        "t": 836,
+        "l": "Final Verdict & Claude Code Harness Setup"
+      }
+    ],
+    "views": 47195,
+    "buzz": 76,
+    "sourceCheckedAt": "2026-12-06T21:51:23.729Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "5733c8b3d8bca523a600d88dc96e3a3dfb55b7e307df75c8de777b6fa9d47048",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "MiniMax M4",
+      "Claude Opus 5.5",
+      "Kimi K3.1 Pro",
+      "Amazon's Ergo 1.0"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "A brand-new AI image model just made a full one-megapixel picture in three seconds. Not thirty seconds. Three. On the 3rd of December 2026, Black",
     "evidenceIds": [
       1,
