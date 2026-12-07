@@ -1303,7 +1303,7 @@ var originalPlatDetail=platDetail;
 platDetail=function(p,pi){
  var checks=p.fieldChecks||{},sources={},dates=[];
  Object.keys(checks).forEach(function(k){dates.push(checks[k].checkedAt);(checks[k].sources||[]).forEach(function(s){sources[s.url]=1;});});
- var status=dates.length?'Uppdaterade faktauppgifter · '+dates.sort().pop().slice(0,10)+(isImages26(p)?' · separata testpoäng ovan':Number.isFinite(p.rating)?' · redaktionellt betyg':' · kvalitetsbetyg saknas'):'Fakta och betyg från originalet · ännu inte källkontrollerade i det nya flödet';
+ var status=dates.length?'Uppdaterade faktauppgifter · '+dates.sort().pop().slice(0,10)+((isImages26(p)||isSeedance25(p))?' · separata testpoäng ovan':Number.isFinite(p.rating)?' · redaktionellt betyg':' · kvalitetsbetyg saknas'):'Fakta och betyg från originalet · ännu inte källkontrollerade i det nya flödet';
  var links=Object.keys(sources).map(function(u){return '<a href="'+escapeHtml(u)+'" target="_blank" rel="noopener">'+escapeHtml(new URL(u).hostname)+' ↗</a>';}).join(' · ');
  return originalPlatDetail(p,pi)+'<div class="nmeta">'+status+(links?' · '+links:'')+'</div>';
 };
@@ -1356,9 +1356,48 @@ function images26Content(p,now){
    '<details class="rating-details variant-notes"><summary>'+(en?'Compare variants':'Jämför varianter')+'</summary><div class="variant-results">'+rows+'</div>'+
    '<p><a href="https://aimultiple.com/text-to-image-models" target="_blank" rel="noopener">AIMultiple · AIM-T2I</a> · '+(en?'Dec 3, 2026 · text to image, approx. 1 MP.':'3 dec 2026 · text till bild, cirka 1 MP.')+' '+priceNote+'</p><p>'+method+'</p>'+max+'</details>';
 }
+function isSeedance25(p){return p.id==='seedance-2-5'&&p.n==='Seedance 2.5';}
+// OpenRouter's 11 shared prompts as viewed 2026-12-07; test results, not production SLAs.
+// Each row holds: slug, total checks, [checks passed, seconds, USD] for 2.5 and 2.0.
+const seedanceChecks=[
+ ['traffic-light',5,[5,136.5,1.86],[5,165.7,1.22]],
+ ['five-candles',5,[5,255.5,1.86],[5,165.0,1.22]],
+ ['wrong-way-escalator',5,[3,166.2,1.86],[3,736.6,1.22]],
+ ['frozen-crowd',4,[3,201.5,1.86],[3,315.2,1.22]],
+ ['sign-stays-readable',5,[5,285.4,1.86],[4,496.7,1.22]],
+ ['glass-of-water',5,[4,261.6,1.86],[4,165.4,1.22]],
+ ['domino-run',5,[5,316.0,1.86],[4,165.1,1.22]],
+ ['mirror-walk',4,[2,285.7,1.86],[2,194.8,1.22]],
+ ['behind-the-pillar',5,[5,164.7,1.86],[4,346.1,1.22]],
+ ['steaming-mug',4,[4,289.8,1.86],[4,138.7,1.22]],
+ ['continuous-shot',6,[4,226.0,1.86],[5,166.8,1.22]]
+];
+function seedanceScores(){
+ var total=seedanceChecks.reduce((n,r)=>n+r[1],0);
+ var med=xs=>xs.sort((a,b)=>a-b)[Math.floor(xs.length/2)];
+ var rows=[2,3].map(i=>({pass:seedanceChecks.reduce((n,r)=>n+r[i][0],0),total,seconds:med(seedanceChecks.map(r=>r[i][1])),usd:med(seedanceChecks.map(r=>r[i][2]))}));
+ var fastest=Math.min(...rows.map(r=>r.seconds)),value=Math.max(...rows.map(r=>r.pass/r.usd));
+ return rows.map(r=>({...r,tech:Math.round(100*r.pass/total),speed:Math.round(100*fastest/r.seconds),value:Math.round(100*(r.pass/r.usd)/value)}));
+}
+function seedanceScoreContent(p,now){
+ var en=LANG==='en',locale=en?'en-GB':'sv-SE',rows=seedanceScores(),main=rows[0],fmt=(n,d)=>n.toLocaleString(locale,{minimumFractionDigits:d,maximumFractionDigits:d});
+ var price=x=>fmt(x,2)+' USD'+(en?'/clip':'/klipp'),time=x=>fmt(x,1)+' s';
+ var metric=(key,label)=>'<div class="mstat">'+classicScoreRing(main[key],false)+'<span class="rating-label">'+label+'</span></div>';
+ var brief=en?'OpenRouter · test scores (0–100)':'OpenRouter · testpoäng (0–100)';
+ var data=rows.map((r,i)=>'<section class="variant-result"><h4>Seedance '+(i?'2.0':'2.5')+'</h4><dl><dt>'+(en?'Checks passed':'Uppfyllda krav')+'</dt><dd>'+r.pass+'/'+r.total+'</dd><dt>'+(en?'Median time':'Mediantid')+'</dt><dd>'+time(r.seconds)+'</dd><dt>'+(en?'Median cost':'Medianpris')+'</dt><dd>'+price(r.usd)+'</dd></dl></section>').join('');
+ var aa=currentBenchmark(p,now);
+ var sourceLinks=seedanceChecks.map(r=>'<a href="https://openrouter.ai/benchmarks/media/videos/'+r[0]+'" target="_blank" rel="noopener">'+escapeHtml(r[0].replace(/-/g,' '))+'</a>').join(' · ');
+ return '<div class="rating-price variant-rating-price"><b>'+(en?'Price in test':'Pris i test')+':</b> <strong>'+price(main.usd)+'</strong> · '+time(main.seconds)+' '+(en?'median':'i median')+'</div><p class="rating-note">'+brief+'<br>'+(en?'Speed and Value compared with Seedance 2.0.':'Snabbhet och Prisvärde jämförs med Seedance 2.0.')+'</p>'+
+ '<div class="pbars rating-rings" role="group" aria-label="'+brief+'">'+metric('tech',en?'Tech':'Teknik')+metric('speed',en?'Speed':'Snabbhet')+metric('value',en?'Value':'Prisvärde')+'</div>'+
+ '<details class="rating-details variant-notes"><summary>'+(en?'Compare results':'Jämför testresultat')+'</summary><div class="variant-results">'+data+'</div>'+
+ '<p><a href="https://openrouter.ai/bytedance/seedance-2.5#benchmarks" target="_blank" rel="noopener">OpenRouter</a> · '+(en?'11 shared prompts, checked 7 Dec 2026. Tech is the share of checks passed. The faster model and the model with more checks passed per dollar each score 100 in their respective ring. Results and cost apply to these tests only.':'11 gemensamma uppgifter, avlästa 7 dec 2026. Teknik är andelen uppfyllda krav. Snabbare modell och flest uppfyllda krav per dollar får 100 i respektive ring. Resultat och pris gäller de här testerna.')+'</p><p>'+sourceLinks+'</p>'+
+ '<p><a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" target="_blank" rel="noopener">Artificial Analysis</a> · '+(en?'Image-to-video with audio: first on points on 7 Dec 2026 (estimated rank 1–3). Separate test.':'Bild till video med ljud: listetta den 7 dec 2026 (uppskattad placering 1–3). Separat test.')+'</p>'+
+ (aa?'<p>'+escapeHtml(aa.task)+' · '+aa.elo+' Elo · <a href="'+escapeHtml(aa.url)+'" target="_blank" rel="noopener">Artificial Analysis</a></p>':'')+'</details>';
+}
 function scoreContent(p,mode,now){
  var b=currentBenchmark(p,now), en=LANG==='en', overall=editorialScore(p,'overall');
  if(isImages26(p))return mode==='full'?images26Content(p,now):'<span class="elo-missing">'+(en?'Test scores':'Testpoäng')+'</span>';
+ if(isSeedance25(p))return mode==='full'?seedanceScoreContent(p,now):'<span class="elo-missing">'+(en?'Test scores':'Testpoäng')+'</span>';
  if(mode!=='full')return overall!==null?String(overall):'<span class="elo-missing">'+(en?'Not rated':'Ej bedömt')+'</span>';
  var price=T(p.price), hasPrice=typeof price==='string'&&price.trim()&&!/^(?:not verified|ej verifierat|pris ej bekräftat|pricing not confirmed|(?:unknown|okänt))\.?$/i.test(price.trim());
  var metric=function(key,label){return '<div class="mstat">'+classicScoreRing(editorialScore(p,key),false)+'<span class="rating-label">'+label+'</span></div>';};

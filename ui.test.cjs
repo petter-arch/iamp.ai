@@ -88,3 +88,12 @@ console.log('PASS: Images 2.6 Auto scores, exact model guard, separate Max test 
 context.LANG='sv';
 assert(context.scoreContent(image26,'compact').includes('Testpoäng'));
 assert(!context.platDetail(image26,0).includes('kvalitetsbetyg saknas'));
+const seed25=state.platforms.find(p=>p.id==='seedance-2-5');
+assert(seed25);
+const seed=context.scoreContent(seed25,'full');
+assert.equal((seed.match(/rating-classic-disc/g)||[]).length,3);
+for(const label of ['--p:85','--p:65','--p:69','1,86 USD/klipp','255,5 s','Seedance 2.0','45/53','43/53','Jämför testresultat','Artificial Analysis'])assert(seed.includes(label),label);
+assert(!seed.includes('Ej bedömt'));
+assert(!context.scoreContent({...seed25,n:'Seedance 2.5 Flash'},'full').includes('Jämför testresultat'));
+assert.equal(context.editorialScore(seed25,'overall'),null);
+console.log('PASS: Seedance 2.5 technique, speed, value and exact version scope.');
