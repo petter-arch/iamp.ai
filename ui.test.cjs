@@ -85,3 +85,6 @@ context.LANG='en';
 assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('0.044 USD/image'));
 assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('Compare variants'));
 console.log('PASS: Images 2.6 Auto scores, exact model guard, separate Max test and bilingual comparison.');
+context.LANG='sv';
+assert(context.scoreContent(image26,'compact').includes('Testpoäng'));
+assert(!context.platDetail(image26,0).includes('kvalitetsbetyg saknas'));

@@ -1303,7 +1303,7 @@ var originalPlatDetail=platDetail;
 platDetail=function(p,pi){
  var checks=p.fieldChecks||{},sources={},dates=[];
  Object.keys(checks).forEach(function(k){dates.push(checks[k].checkedAt);(checks[k].sources||[]).forEach(function(s){sources[s.url]=1;});});
- var status=dates.length?'Uppdaterade faktauppgifter · '+dates.sort().pop().slice(0,10)+(Number.isFinite(p.rating)?' · redaktionellt betyg':' · kvalitetsbetyg saknas'):'Fakta och betyg från originalet · ännu inte källkontrollerade i det nya flödet';
+ var status=dates.length?'Uppdaterade faktauppgifter · '+dates.sort().pop().slice(0,10)+(isImages26(p)?' · separata testpoäng ovan':Number.isFinite(p.rating)?' · redaktionellt betyg':' · kvalitetsbetyg saknas'):'Fakta och betyg från originalet · ännu inte källkontrollerade i det nya flödet';
  var links=Object.keys(sources).map(function(u){return '<a href="'+escapeHtml(u)+'" target="_blank" rel="noopener">'+escapeHtml(new URL(u).hostname)+' ↗</a>';}).join(' · ');
  return originalPlatDetail(p,pi)+'<div class="nmeta">'+status+(links?' · '+links:'')+'</div>';
 };
@@ -1358,7 +1358,7 @@ function images26Content(p,now){
 }
 function scoreContent(p,mode,now){
  var b=currentBenchmark(p,now), en=LANG==='en', overall=editorialScore(p,'overall');
- if(mode==='full'&&isImages26(p))return images26Content(p,now);
+ if(isImages26(p))return mode==='full'?images26Content(p,now):'<span class="elo-missing">'+(en?'Test scores':'Testpoäng')+'</span>';
  if(mode!=='full')return overall!==null?String(overall):'<span class="elo-missing">'+(en?'Not rated':'Ej bedömt')+'</span>';
  var price=T(p.price), hasPrice=typeof price==='string'&&price.trim()&&!/^(?:not verified|ej verifierat|pris ej bekräftat|pricing not confirmed|(?:unknown|okänt))\.?$/i.test(price.trim());
  var metric=function(key,label){return '<div class="mstat">'+classicScoreRing(editorialScore(p,key),false)+'<span class="rating-label">'+label+'</span></div>';};
