@@ -587,6 +587,15 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .rating-details{margin:5px 0 0;font-size:12px;line-height:1.45;color:var(--mut)}
 .rating-details summary{cursor:pointer;color:var(--txt);width:fit-content;padding:3px 0}
 .rating-details .elo-source{display:block;color:var(--mut);overflow-wrap:anywhere}
+/* One family card; the optional test rows wrap on small screens. */
+.variant-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:7px;margin:9px 0}
+.variant-result{min-width:0;padding:8px 9px;border:1px solid var(--line2);border-radius:8px}
+.variant-result h4{margin:0 0 4px;color:var(--txt);font-size:12px}
+.variant-result dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 6px;margin:0;font-size:11px}
+.variant-result dt{overflow-wrap:anywhere}.variant-result dd{margin:0;color:var(--txt);text-align:right}
+.variant-notes{font-size:11px;color:var(--mut);overflow-wrap:anywhere}
+.variant-notes a{color:inherit;text-decoration:underline}
+.variant-rating-price strong{color:var(--txt)}
 .rating-details .elo-source a{color:inherit;text-decoration:underline}
 .elo-missing{font-size:.85em;color:var(--mut);font-weight:500;letter-spacing:normal;text-transform:none}
 #cmp-chart:not(:empty){font-size:13px;color:var(--mut);margin-bottom:12px}
@@ -1286,8 +1295,8 @@ I18N.sv.best_now='Trendar just nu';I18N.en.best_now='Trending now';
 I18N.sv.top_meta=PLATS.length+' verktyg';I18N.en.top_meta=PLATS.length+' tools';
 I18N.sv.top_eyebrow='Trendar just nu';I18N.en.top_eyebrow='Trending now';
 I18N.sv.see_top='Se alla modeller';I18N.en.see_top='See all models';
-I18N.sv.plat_sub='Färska omnämnanden styr ordningen. Öppna för alla detaljer eller välj ⊕ Jämför. Betygen är originalets redaktionella bedömningar.';
-I18N.en.plat_sub='Recent mentions determine the order. Open for full details or choose Compare. Scores are the original editorial assessments.';
+I18N.sv.plat_sub='Färska omnämnanden styr ordningen. Öppna för alla detaljer eller välj ⊕ Jämför. Varje kort visar vad betygen bygger på.';
+I18N.en.plat_sub='Recent mentions determine the order. Open for full details or choose Compare. Each card shows what its scores are based on.';
 I18N.sv.empty='Inga nyheter de senaste 30 dagarna i den här kategorin. Äldre artiklar finns under Visa äldre nyheter.';
 I18N.en.empty='No news in this category in the last 30 days. Choose older news to read the archive.';
 var originalPlatDetail=platDetail;
@@ -1314,8 +1323,42 @@ function classicScoreRing(value,summary){
  var number=known?(summary?'<span class="v">'+value+'</span>':'<b>'+value+'</b>')+'<span class="rating-sr"> '+(en?'out of':'av')+' 100</span>':'<small class="rating-unreviewed">'+(en?'Not rated':'Ej bedömt')+'</small>';
  return '<'+tag+' class="'+cls+(known?'':' is-missing')+'"'+(known?' style="--p:'+value+'"':'')+'>'+svg+number+(summary?'<span class="l">'+(en?'Overall':'Helhetsbetyg')+'</span>':'')+'</'+tag+'>';
 }
+// AIMultiple AIM-T2I, Dec 3 2026: same Auto settings, about 1 MP.
+const images26Auto=Object.freeze([
+ Object.freeze({name:'Sunburst Auto',tech:75,seconds:28.7,usd:0.044}),
+ Object.freeze({name:'Flare Auto',tech:67.3,seconds:14.8,usd:0.081})
+]);
+function isImages26(p){return p.id==='chatgpt-images-2-0'&&p.n==='ChatGPT Images 2.6';}
+function images26Scores(row){
+ const fastest=Math.min(...images26Auto.map(x=>x.seconds));
+ const bestValue=Math.max(...images26Auto.map(x=>x.tech/x.usd));
+ return {tech:Math.round(row.tech),speed:Math.round(100*fastest/row.seconds),value:Math.round(100*(row.tech/row.usd)/bestValue)};
+}
+function images26Content(p,now){
+ var en=LANG==='en', locale=en?'en-GB':'sv-SE', main=images26Auto[0], scores=images26Scores(main);
+ var fmt=(n,d)=>n.toLocaleString(locale,{minimumFractionDigits:d,maximumFractionDigits:d});
+ var price=x=>fmt(x,3)+' USD'+(en?'/image':'/bild');
+ var time=x=>fmt(x,1)+' s';
+ var metric=(key,label)=>'<div class="mstat">'+classicScoreRing(scores[key],false)+'<span class="rating-label">'+label+'</span></div>';
+ var brief=en?'Sunburst Auto · test scores (0–100)':'Sunburst Auto · testpoäng (0–100)';
+ var rows=images26Auto.map(x=>'<section class="variant-result"><h4>'+x.name+'</h4><dl>'+
+   '<dt>'+(en?'Follows instructions':'Instruktionsföljning')+'</dt><dd>'+fmt(x.tech,x.tech%1?1:0)+'/100</dd>'+
+   '<dt>'+(en?'Median time':'Mediantid')+'</dt><dd>'+time(x.seconds)+'</dd>'+
+   '<dt>'+(en?'Price per image':'Pris per bild')+'</dt><dd>'+price(x.usd)+'</dd></dl></section>').join('');
+ var aa=currentBenchmark(p,now);
+ var max=aa&&aa.variant==='GPT Image 2.6 Sunburst (max)'&&aa.board==='image'&&aa.task==='Text-to-image'
+   ?'<p><b>Sunburst Max · '+(en?'separate test':'separat test')+'</b><br>'+aa.elo+' Elo · '+fmt(0.21072,5)+' USD'+(en?'/image at 1024 × 1024 in this benchmark.':'/bild vid 1024 × 1024 i det här testet.')+' <a href="'+escapeHtml(aa.url)+'" target="_blank" rel="noopener">Artificial Analysis</a></p>'
+   :'<p><b>Sunburst Max · '+(en?'separate test':'separat test')+'</b><br><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">Artificial Analysis</a></p>';
+ var method=en?'Tech measures how well instructions were followed, not aesthetics. Speed is fastest median time divided by measured median time. Value is instruction score per dollar, relative to the better of these two Auto variants. Speed and Value are comparisons within this pair only.':'Teknik mäter hur väl modellen följde instruktionerna, inte hur snygg bilden blev. Snabbhet är snabbaste mediantiden delad med modellens mediantid. Prisvärde är teknikpoäng per dollar, där bäst av de två Auto-varianterna får 100. Snabbhet och Prisvärde jämför bara de här två.';
+ var priceNote=en?'Measured price, not a fixed tariff.':'Uppmätt pris, inte en fast taxa.';
+ return '<div class="rating-price variant-rating-price"><b>'+(en?'Price in test':'Pris i test')+':</b> <strong>'+price(main.usd)+'</strong> · '+time(main.seconds)+'</div><p class="rating-note">'+brief+'<br>'+(en?'Speed and Value compared with Flare Auto.':'Snabbhet och Prisvärde jämförs med Flare Auto.')+'</p>'+
+   '<div class="pbars rating-rings" role="group" aria-label="'+brief+'">'+metric('tech',en?'Tech':'Teknik')+metric('speed',en?'Speed':'Snabbhet')+metric('value',en?'Value':'Prisvärde')+'</div>'+
+   '<details class="rating-details variant-notes"><summary>'+(en?'Compare variants':'Jämför varianter')+'</summary><div class="variant-results">'+rows+'</div>'+
+   '<p><a href="https://aimultiple.com/text-to-image-models" target="_blank" rel="noopener">AIMultiple · AIM-T2I</a> · '+(en?'Dec 3, 2026 · text to image, approx. 1 MP.':'3 dec 2026 · text till bild, cirka 1 MP.')+' '+priceNote+'</p><p>'+method+'</p>'+max+'</details>';
+}
 function scoreContent(p,mode,now){
  var b=currentBenchmark(p,now), en=LANG==='en', overall=editorialScore(p,'overall');
+ if(mode==='full'&&isImages26(p))return images26Content(p,now);
  if(mode!=='full')return overall!==null?String(overall):'<span class="elo-missing">'+(en?'Not rated':'Ej bedömt')+'</span>';
  var price=T(p.price), hasPrice=typeof price==='string'&&price.trim()&&!/^(?:not verified|ej verifierat|pris ej bekräftat|pricing not confirmed|(?:unknown|okänt))\.?$/i.test(price.trim());
  var metric=function(key,label){return '<div class="mstat">'+classicScoreRing(editorialScore(p,key),false)+'<span class="rating-label">'+label+'</span></div>';};

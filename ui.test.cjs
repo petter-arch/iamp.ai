@@ -25,7 +25,7 @@ context.adoptData({...state,updatedAt:'2026-09-09T08:00:00Z'});
 context.fetchNews().then(ok=>{assert.equal(ok,false);assert.equal(context.lastUpdated.toISOString(),'2026-09-09T08:00:00.000Z');});
 assert.equal(context.CHANNELS.reduce((a,g)=>a+g.items.length,0),state.sources.length);
 for(const name of ['PiXimperfect','The Dor Brothers','William Faucher','Venus Theory','Two Minute Papers'])assert(els.tgrid.innerHTML.includes(name));
-const unrated={...state.platforms[0],rating:null,tech:null,speed:null,pricev:null,benchmark:null};
+const unrated={...state.platforms[2],rating:null,tech:null,speed:null,pricev:null,benchmark:null};
 assert(context.platCard(unrated,0).includes('Inget aktuellt oberoende betyg'));assert(!context.platCard(unrated,0).includes('>null<'));
 context.PLATS[0]=unrated;context.renderCmpCols();assert(!els['cmp-chart'].innerHTML.includes('>null<'));
 console.log('PASS: full details, all chapters, new channels, comparisons and last-good fallback.');
@@ -35,7 +35,7 @@ function fixture(index,elo,board='image',task='Text-to-image',label='AA-Image-T2
  const p={...state.platforms[index]};
  return {...p,benchmark:{model:p.n,variant:p.n,board,task,label,elo,ci:14,provider:'Artificial Analysis',url:'https://artificialanalysis.ai/example-test',checkedAt:anchorDate}};
 }
-const first=fixture(0,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
+const first=fixture(2,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
 const shown=context.platCard(first,0);
 for(const value of ['1220 Elo ± 14','AA-Image-T2I v2.1','Artificial Analysis',anchorDate.slice(0,10)])assert(shown.includes(value));
 assert(shown.includes('Helhetsbetyg'));
@@ -69,3 +69,19 @@ assert.equal(context.editorialScore({...editorial,n:'Wrong variant'},'value'),nu
 assert(quiet.includes('Ej bedömt')&&!quiet.includes('--p:'));
 assert(context.compareEditorial({p:editorial},{p:unrated})<0);
 console.log('PASS: original tech, speed, value and overall rings, exact editorial origin and no placeholder dash.');
+
+const image26=state.platforms.find(p=>p.n==='ChatGPT Images 2.6');
+assert(image26);
+const freshMax={...image26,benchmark:{...image26.benchmark,checkedAt:anchorDate}};
+const variants=context.scoreContent(freshMax,'full',Date.parse(anchorDate));
+assert.equal((variants.match(/rating-classic-disc/g)||[]).length,3);
+for(const value of ['--p:75','--p:52','--p:100','0,044 USD/bild','28,7 s','Flare Auto','67,3/100','14,8 s','0,081 USD/bild','Jämför varianter','Sunburst Max · separat test','AIMultiple','Artificial Analysis'])assert(variants.includes(value),value);
+assert(!variants.includes('Helhetsbetyg')&&!variants.includes('Ej bedömt'));
+assert.equal(context.editorialScore(image26,'overall'),null);
+assert(!context.scoreContent({...image26,n:'ChatGPT Images 2.0'},'full').includes('Jämför varianter'));
+assert(!context.scoreContent({...image26,id:'other'},'full').includes('Jämför varianter'));
+assert(!context.scoreContent(freshMax,'full',Date.parse(anchorDate)+8*86400000).includes('0,21072'));
+context.LANG='en';
+assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('0.044 USD/image'));
+assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('Compare variants'));
+console.log('PASS: Images 2.6 Auto scores, exact model guard, separate Max test and bilingual comparison.');
