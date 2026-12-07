@@ -38,7 +38,7 @@ function fixture(index,elo,board='image',task='Text-to-image',label='AA-Image-T2
 const first=fixture(0,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
 const shown=context.platCard(first,0);
 for(const value of ['1220 Elo ± 14','AA-Image-T2I v2.1','Artificial Analysis',anchorDate.slice(0,10)])assert(shown.includes(value));
-assert(!shown.includes('class="prating'));
+assert(shown.includes('Helhetsbetyg'));
 for(const bad of [{...first.benchmark,model:'other'},{...first.benchmark,checkedAt:'2000-01-01'},{...first.benchmark,url:'https://example.com/not-aa'}]){
  assert(context.platCard({...first,benchmark:bad},0).includes('Inget aktuellt oberoende betyg'));
 }
@@ -54,19 +54,18 @@ context.LANG='en';assert(context.platCard(unrated,0).includes('No current indepe
 console.log('PASS: independent Elo, no scores for stale/wrong variants, and same-test comparison.');
 
 
+
 context.LANG='sv';
-const editorial={...first,editorialScores:{model:first.n,value:71,performance:89}};
-context.PLATS=[editorial,second,{...video,id:'video-test'},unrated];
-context.siteState={trends:{calculatedAt:anchorDate,scores:{[first.id]:2,[second.id]:4,'video-test':0}}};
-const simple=context.platCard(editorial,0), quiet=context.platCard(unrated,3);
-assert.equal((simple.match(/class="rating-disc/g)||[]).length,3);
-assert(simple.includes('Prisvärde')&&simple.includes('Prestanda')&&simple.includes('Popularitet'));
-assert(simple.includes('stroke-dasharray="71 100"')&&simple.includes('stroke-dasharray="89 100"')&&simple.includes('stroke-dasharray="50 100"'));
-assert(simple.indexOf('class="rating-price"')<simple.indexOf('class="rating-rings"'));
+const editorial={...first,editorialScores:{model:first.n,overall:92,tech:89,speed:83,value:71}};
+context.PLATS=[editorial,second,unrated];
+const simple=context.platCard(editorial,0), quiet=context.platCard(unrated,2);
+assert.equal((simple.match(/rating-classic-disc/g)||[]).length,3);
+for(const label of ['Teknik','Snabbhet','Prisvärde','Helhetsbetyg','Pris:','Redaktionella betyg, 0–100'])assert(simple.includes(label));
+for(const score of [92,89,83,71])assert(simple.includes('--p:'+score));
+assert(!simple.includes('Popularitet'));
+assert(simple.indexOf('class="rating-price"')<simple.indexOf('class="pbars rating-rings"'));
 assert(simple.indexOf('1220 Elo')>simple.indexOf('<details'));
-assert.equal(context.popularityScore(second),100);
-assert.equal(context.popularityScore(context.PLATS[2]),0);
-assert.equal(context.popularityScore(editorial,Date.parse(anchorDate)+27*3600000),null);
 assert.equal(context.editorialScore({...editorial,n:'Wrong variant'},'value'),null);
-assert(quiet.includes('Saknas'));
-console.log('PASS: three % arcs, exact editorial origin, scoped popularity, price first and optional Elo.');
+assert(quiet.includes('Ej bedömt')&&!quiet.includes('--p:'));
+assert(context.compareEditorial({p:editorial},{p:unrated})<0);
+console.log('PASS: original tech, speed, value and overall rings, exact editorial origin and no placeholder dash.');

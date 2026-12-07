@@ -573,13 +573,13 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .trendar-ratings,.cmp-elo{margin:12px 0}
 .rating-rings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center;padding:3px 0 8px}
 .rating-metric{min-width:0;display:grid;justify-items:center;align-content:start;gap:6px;line-height:1.2}
-.rating-disc{position:relative;display:grid;place-items:center;inline-size:64px;max-inline-size:100%;aspect-ratio:1;border-radius:50%;box-sizing:border-box;color:var(--txt);line-height:1.05}
-.rating-disc strong{font-family:'Fraunces',serif;font-size:23px;color:var(--txt)}
-.rating-disc small{font-size:10px;color:var(--mut);font-weight:500}
-.rating-disc svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-width:3}
-.metric-track{stroke:var(--line2)}.metric-fill{stroke:var(--metric-color);stroke-linecap:round}
-.metric-value{--metric-color:#54d6b0}.metric-performance{--metric-color:#79b8e6}.metric-popularity{--metric-color:#f0b75e}
-.rating-disc.is-missing .metric-track{stroke-dasharray:3 3}
+.classic-rating-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.rating-overall{width:64px!important;height:64px!important;margin:0!important;color:var(--txt);text-align:center;line-height:1.04}
+.rating-overall .l{font-size:7px;letter-spacing:0;text-transform:none}
+.rating-classic-disc{margin-inline:auto}
+.rating-rings .mstat{display:grid;justify-items:center;gap:6px;min-width:0}
+.rating-unreviewed{position:relative;z-index:1;display:block;font-size:9px;color:var(--mut);font-weight:550;line-height:1.1;text-align:center;max-width:45px}
+.rating-overall.is-missing .rtrack,.rating-classic-disc.is-missing .rtrack{stroke-dasharray:3 3}
 .rating-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .rating-note{font-size:11px;color:var(--mut);margin:0 0 5px}
 .rating-label{font-size:11px;font-weight:650;overflow-wrap:anywhere;color:var(--txt)}
@@ -590,7 +590,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .rating-details .elo-source a{color:inherit;text-decoration:underline}
 .elo-missing{font-size:.85em;color:var(--mut);font-weight:500;letter-spacing:normal;text-transform:none}
 #cmp-chart:not(:empty){font-size:13px;color:var(--mut);margin-bottom:12px}
-@media(max-width:440px){.rating-disc{inline-size:54px}.rating-disc strong{font-size:19px}}
+@media(max-width:440px){.classic-rating-head{gap:8px}.rating-overall{width:56px!important;height:56px!important}}
 </style>
 </head>
 <body>
@@ -956,7 +956,7 @@ function feedData(){var arr=NEWS.filter(function(n){var age=(Date.now()-Date.par
 function toggleArchive(){showArchive=!showArchive;var b=document.getElementById('archive-toggle');b.textContent=showArchive?'Visa aktuella nyheter':'Visa äldre nyheter';b.setAttribute('aria-pressed',String(showArchive));buildNews();}
 
 var platFilter='all',pinPlat=null,platSort='pop',freeOnly=false;var bnPaused=false,bnRAF=null,bnRsm=null;
-function buildPlatforms(){var el=document.getElementById('plist');if(!el)return;var order=PLATS.map(function(p,i){return {p:p,i:i};});if(platSort==='pop'){order=trendOrder();}else{order.sort(compareBenchmark);}if(platFilter!=='all')order=order.filter(function(o){return o.p.cats.split(',').indexOf(platFilter)>-1;});if(freeOnly)order=order.filter(function(o){return !!o.p.free;});if(pinPlat!=null){order=order.filter(function(o){return o.i!==pinPlat;});order.unshift({p:PLATS[pinPlat],i:pinPlat});}el.innerHTML=order.length?order.map(function(o){return platCard(o.p,o.i);}).join(''):'<div class="empty">'+t('empty')+'</div>';bindNews(el);}
+function buildPlatforms(){var el=document.getElementById('plist');if(!el)return;var order=PLATS.map(function(p,i){return {p:p,i:i};});if(platSort==='pop'){order=trendOrder();}else{order.sort(compareEditorial);}if(platFilter!=='all')order=order.filter(function(o){return o.p.cats.split(',').indexOf(platFilter)>-1;});if(freeOnly)order=order.filter(function(o){return !!o.p.free;});if(pinPlat!=null){order=order.filter(function(o){return o.i!==pinPlat;});order.unshift({p:PLATS[pinPlat],i:pinPlat});}el.innerHTML=order.length?order.map(function(o){return platCard(o.p,o.i);}).join(''):'<div class="empty">'+t('empty')+'</div>';bindNews(el);}
 function wireFilters(){document.querySelectorAll('.filt').forEach(function(b){b.addEventListener('click',function(){platFilter=b.getAttribute('data-f');pinPlat=null;document.querySelectorAll('.filt').forEach(function(x){x.classList.remove('on');});b.classList.add('on');buildPlatforms();});});document.querySelectorAll('.ps').forEach(function(b){b.addEventListener('click',function(){platSort=b.getAttribute('data-ps');pinPlat=null;document.querySelectorAll('.ps').forEach(function(x){x.classList.remove('on');});b.classList.add('on');buildPlatforms();});});document.querySelectorAll('.fs').forEach(function(b){b.addEventListener('click',function(){feedSort=b.getAttribute('data-fs');document.querySelectorAll('.fs').forEach(function(x){x.classList.remove('on');});b.classList.add('on');renderFeed();});});var _ff=document.querySelector('.ffilt');if(_ff){_ff.addEventListener('click',function(){freeOnly=!freeOnly;_ff.classList.toggle('on',freeOnly);pinPlat=null;buildPlatforms();});}}
 var cmpSet=[];
 function cmpHas(i){return cmpSet.indexOf(i)>-1;}
@@ -1307,27 +1307,24 @@ function benchmarkKey(b){return [b.board,b.label,b.task,b.url].join('|');}
 function compareBenchmark(a,b){var x=currentBenchmark(a.p),y=currentBenchmark(b.p);if(x&&y){var k=benchmarkKey(x).localeCompare(benchmarkKey(y));return k||y.elo-x.elo||a.p.n.localeCompare(b.p.n);}return (y?1:0)-(x?1:0)||a.p.n.localeCompare(b.p.n);}
 function scoreNumber(x){return Number.isInteger(x)&&x>=0&&x<=100?x:null;}
 function editorialScore(p,key){var e=p.editorialScores;return e&&e.model===p.n?scoreNumber(e[key]):null;}
-function popularityScore(p,now){
- var trend=siteState.trends, stamp=Date.parse(trend&&trend.calculatedAt), age=(now??Date.now())-stamp;
- if(!Number.isFinite(age)||age<0||age>26*3600000||!trend.scores)return null;
- var peak=Math.max(0,...PLATS.map(function(q){var x=trend.scores[q.id];return Number.isFinite(x)?x:0;})), v=trend.scores[p.id];
- return Number.isFinite(v)&&v>=0?(peak>0?Math.round(v*100/peak):0):null;
+function compareEditorial(a,b){return (editorialScore(b.p,'overall')??-1)-(editorialScore(a.p,'overall')??-1)||a.p.n.localeCompare(b.p.n);}
+function classicScoreRing(value,summary){
+ var en=LANG==='en', known=value!==null, tag=summary?'div':'span', cls=summary?'prating sm ring rating-overall':'mring rating-classic-disc';
+ var svg='<svg class="rsvg" viewBox="0 0 36 36" aria-hidden="true"><circle class="rtrack" cx="18" cy="18" r="16"/>'+(known&&value>0?'<circle class="rprog" cx="18" cy="18" r="16" pathLength="100"/>':'')+'</svg>';
+ var number=known?(summary?'<span class="v">'+value+'</span>':'<b>'+value+'</b>')+'<span class="rating-sr"> '+(en?'out of':'av')+' 100</span>':'<small class="rating-unreviewed">'+(en?'Not rated':'Ej bedömt')+'</small>';
+ return '<'+tag+' class="'+cls+(known?'':' is-missing')+'"'+(known?' style="--p:'+value+'"':'')+'>'+svg+number+(summary?'<span class="l">'+(en?'Overall':'Helhetsbetyg')+'</span>':'')+'</'+tag+'>';
 }
 function scoreContent(p,mode,now){
- var b=currentBenchmark(p,now), en=LANG==='en', pop=popularityScore(p,now);
- if(mode!=='full')return pop!==null?(en?'Popularity ':'Popularitet ')+pop:'<span class="elo-missing">'+(en?'No data':'Saknas')+'</span>';
+ var b=currentBenchmark(p,now), en=LANG==='en', overall=editorialScore(p,'overall');
+ if(mode!=='full')return overall!==null?String(overall):'<span class="elo-missing">'+(en?'Not rated':'Ej bedömt')+'</span>';
  var price=T(p.price), hasPrice=typeof price==='string'&&price.trim()&&!/^(?:not verified|ej verifierat|pris ej bekräftat|pricing not confirmed|(?:unknown|okänt))\.?$/i.test(price.trim());
- var ring=function(value,label,color){
-  var known=value!==null;
-  var svg='<svg viewBox="0 0 42 42" aria-hidden="true"><circle class="metric-track" cx="21" cy="21" r="18"/>'+(known?'<circle class="metric-fill" cx="21" cy="21" r="18" pathLength="100" stroke-dasharray="'+value+' 100" transform="rotate(-90 21 21)"/>':'')+'</svg>';
-  return '<div class="rating-metric"><span class="rating-disc metric-'+color+(known?'':' is-missing')+'">'+svg+(known?'<strong>'+value+'</strong><span class="rating-sr"> '+(en?'out of':'av')+' 100</span>':'<small>'+(en?'No data':'Saknas')+'</small>')+'</span><span class="rating-label">'+label+'</span></div>';
- };
- var readout=ring(editorialScore(p,'value'),en?'Value':'Prisvärde','value')+ring(editorialScore(p,'performance'),en?'Performance':'Prestanda','performance')+ring(pop,en?'Popularity':'Popularitet','popularity');
+ var metric=function(key,label){return '<div class="mstat">'+classicScoreRing(editorialScore(p,key),false)+'<span class="rating-label">'+label+'</span></div>';};
+ var readout=metric('tech',en?'Tech':'Teknik')+metric('speed',en?'Speed':'Snabbhet')+metric('value',en?'Value':'Prisvärde');
  var missing=en?'No current independent rating':'Inget aktuellt oberoende betyg';
  var info=b?'<span class="elo-source">'+escapeHtml(b.label)+' · '+escapeHtml(b.task)+' · '+escapeHtml(b.variant)+' · <strong>'+b.elo+' Elo'+(Number.isFinite(b.ci)?' ± '+b.ci:'')+'</strong> · '+escapeHtml(b.checkedAt.slice(0,10))+' · <a href="'+escapeHtml(b.url)+'" target="_blank" rel="noopener">Artificial Analysis</a></span>':missing;
- var brief=en?'Value and performance: editorial ratings. Popularity: news mentions.':'Prisvärde och prestanda: redaktionella betyg. Popularitet: omnämnanden.';
- var method=en?'The editorial ratings are the site’s earlier assessments of the listed model, not benchmark measurements. For popularity, the most-mentioned model over the last 30 days scores 100. Recent mentions count more.':'De redaktionella betygen är sajtens tidigare bedömningar av den listade modellen, inte mätvärden. För popularitet får modellen med flest viktade omnämnanden de senaste 30 dagarna 100. Nyare omnämnanden väger tyngre.';
- return '<div class="rating-price"><b>'+(en?'Price':'Pris')+':</b> '+(hasPrice?escapeHtml(price):(en?'Not confirmed':'Ej bekräftat'))+'</div><div class="rating-rings" role="group" aria-label="'+(en?'Score out of 100':'Poäng av 100')+'">'+readout+'</div><p class="rating-note">'+brief+'</p><details class="rating-details"><summary>'+(en?'How it was tested':'Så testades modellen')+'</summary><p>'+method+'</p>'+info+'</details>';
+ var brief=en?'Editorial scores, 0–100':'Redaktionella betyg, 0–100';
+ var method=en?'These are the site’s earlier editorial scores for this specific version. The Trending order uses recent news mentions, not these scores.':'Poängen är sajtens tidigare redaktionella betyg för just den här versionen. Trendar sorterar efter aktuella omnämnanden, inte efter de här betygen.';
+ return '<div class="classic-rating-head"><div class="rating-price"><b>'+(en?'Price':'Pris')+':</b> '+(hasPrice?escapeHtml(price):(en?'Not confirmed':'Ej bekräftat'))+'</div>'+classicScoreRing(overall,true)+'</div><div class="pbars rating-rings" role="group" aria-label="'+brief+'">'+readout+'</div><p class="rating-note">'+brief+'</p><details class="rating-details"><summary>'+(en?'How it was tested':'Så testades modellen')+'</summary><p>'+method+'</p>'+info+'</details>';
 }
 function scoreHTML(p,mode,cls){var tag=mode==='full'?'div':'span';return '<'+tag+' class="elo-score '+(cls||'')+'" data-elo-id="'+escapeHtml(String(p.id||p.n))+'" data-elo-mode="'+mode+'">'+scoreContent(p,mode)+'</'+tag+'>';}
 function refreshBenchmarkUI(){
