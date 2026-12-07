@@ -52,3 +52,17 @@ context.PLATS[1]={...second,benchmark:{...second.benchmark,label:'Different vers
 context.renderCmpCols();assert(els['cmp-chart'].textContent.includes('kan inte jämföras'));
 context.LANG='en';assert(context.platCard(unrated,0).includes('No current independent rating'));
 console.log('PASS: independent Elo, no scores for stale/wrong variants, and same-test comparison.');
+
+context.LANG='sv';context.PLATS=[first,second,video,unrated];
+const simple=context.platCard(first,0), quiet=context.platCard(unrated,3);
+assert.equal((simple.match(/class="rating-disc/g)||[]).length,3);
+assert(simple.includes('Testplacering')&&simple.includes('Hastighet')&&simple.includes('Pris'));
+assert(simple.includes('<strong>1</strong><small>av 2</small>'));
+assert(simple.includes('<details class="rating-details"><summary>Så testades modellen</summary>'));
+assert(simple.indexOf('1220 Elo')>simple.indexOf('<details'));
+assert(context.platCard(video,2).includes('Testad')&&!context.platCard(video,2).includes('<small>av 2</small>'));
+assert(quiet.includes('Obetygsatt')&&quiet.includes('Saknas'));
+assert(!quiet.includes('fyll')&&!simple.includes('class="prating'));
+context.PLATS[1]={...second,benchmark:{...second.benchmark,elo:first.benchmark.elo}};
+assert(context.platCard(context.PLATS[1],1).includes('<strong>1</strong><small>av 2</small>'));
+console.log('PASS: rating rings, scoped rankings, ties, plain labels, missing metrics and disclosure.');
