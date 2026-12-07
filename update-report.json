@@ -1,43 +1,43 @@
 {
-  "startedAt": "2026-12-06T21:51:23.729Z",
+  "startedAt": "2026-12-07T11:31:07.705Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "checkedAt": "2026-12-07T11:31:07.705Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "checkedAt": "2026-12-07T11:31:07.705Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
-      "found": 3
+      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "found": 4
     },
     "3d": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "checkedAt": "2026-12-07T11:31:07.705Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "checkedAt": "2026-12-07T11:31:07.705Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
+      "checkedAt": "2026-12-07T11:31:07.705Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-06T21:51:23.729Z",
-      "found": 4
+      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "found": 3
     }
   },
   "apiCalls": 5,
-  "cacheHits": 149,
+  "cacheHits": 157,
   "rssChannels": 35,
   "selection": {
-    "fetched": 151,
-    "relevant": 31,
+    "fetched": 153,
+    "relevant": 32,
     "supported": 23
   },
   "rejected": [
@@ -113,6 +113,20 @@
       ]
     },
     {
+      "video": "WkAfQdOk-aQ",
+      "title": "Seed Audio 1.5: AI makes the sound for your video 🔊 #shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "video": "1jMZ9cXsn5E",
+      "title": "Tripo AI 3D Model Generator Explained: Image to 3D, Printing and Games (2026)",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
       "stage": "insufficient-article-source"
@@ -128,6 +142,11 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "5LbVT_h5Ia4",
+      "title": "😱ChatGPT AI Photo Editing 😱🔥 Create Viral 4K AI Photos | Best ChatGPT Photo Editing Prompts 🤯",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "oWdJWW0Coi0",
       "title": "New Chatgpt 🏵 Photo📷 | Viral Photo📷Prompt💬 #aiphotoediting #chatgpt #aiphotoediting",
       "stage": "insufficient-article-source"
@@ -138,18 +157,8 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "5LbVT_h5Ia4",
-      "title": "😱ChatGPT AI Photo Editing 😱🔥 Create Viral 4K AI Photos | Best ChatGPT Photo Editing Prompts 🤯",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "e_HyZ5umRk8",
-      "title": "Instagram Trending 2027 AI Photo Editing | 2027 New Year AI Photo Prompt | Viral 2027 Photo Trend",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "14KiTw0T_Vg",
-      "title": "Your AI Videos Look Boring? Try These Cinematic Camera Angles! | Film Making hacks #1",
+      "video": "AFIv-1mNYnw",
+      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -159,23 +168,23 @@
       "evidenceIds": [
         3,
         6,
-        7
+        8
       ]
     }
   ],
-  "accepted": 1,
-  "completedAt": "2026-12-06T21:51:56.049Z",
+  "accepted": 2,
+  "completedAt": "2026-12-07T11:31:46.845Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 5,
     "blockedBy": null,
     "day": {
-      "requests": 15,
-      "reservedMicrousd": 181534
+      "requests": 5,
+      "reservedMicrousd": 59614
     },
     "month": {
-      "requests": 114,
-      "reservedMicrousd": 1410956
+      "requests": 119,
+      "reservedMicrousd": 1470570
     },
     "limits": {
       "dayMicrousd": 500000,
