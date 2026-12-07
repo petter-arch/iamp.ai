@@ -25,7 +25,7 @@ context.adoptData({...state,updatedAt:'2026-09-09T08:00:00Z'});
 context.fetchNews().then(ok=>{assert.equal(ok,false);assert.equal(context.lastUpdated.toISOString(),'2026-09-09T08:00:00.000Z');});
 assert.equal(context.CHANNELS.reduce((a,g)=>a+g.items.length,0),state.sources.length);
 for(const name of ['PiXimperfect','The Dor Brothers','William Faucher','Venus Theory','Two Minute Papers'])assert(els.tgrid.innerHTML.includes(name));
-const unrated={...state.platforms[0],rating:null,tech:null,speed:null,pricev:null,benchmark:null};
+const unrated={...state.platforms[2],rating:null,tech:null,speed:null,pricev:null,benchmark:null};
 assert(context.platCard(unrated,0).includes('Inget aktuellt oberoende betyg'));assert(!context.platCard(unrated,0).includes('>null<'));
 context.PLATS[0]=unrated;context.renderCmpCols();assert(!els['cmp-chart'].innerHTML.includes('>null<'));
 console.log('PASS: full details, all chapters, new channels, comparisons and last-good fallback.');
@@ -35,10 +35,10 @@ function fixture(index,elo,board='image',task='Text-to-image',label='AA-Image-T2
  const p={...state.platforms[index]};
  return {...p,benchmark:{model:p.n,variant:p.n,board,task,label,elo,ci:14,provider:'Artificial Analysis',url:'https://artificialanalysis.ai/example-test',checkedAt:anchorDate}};
 }
-const first=fixture(0,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
+const first=fixture(2,1220), second=fixture(1,1115), video=fixture(1,1000,'video','Image-to-video with audio','AA-Video-I2V v2.1');
 const shown=context.platCard(first,0);
 for(const value of ['1220 Elo ± 14','AA-Image-T2I v2.1','Artificial Analysis',anchorDate.slice(0,10)])assert(shown.includes(value));
-assert(!shown.includes('class="prating'));
+assert(shown.includes('Helhetsbetyg'));
 for(const bad of [{...first.benchmark,model:'other'},{...first.benchmark,checkedAt:'2000-01-01'},{...first.benchmark,url:'https://example.com/not-aa'}]){
  assert(context.platCard({...first,benchmark:bad},0).includes('Inget aktuellt oberoende betyg'));
 }
@@ -54,19 +54,37 @@ context.LANG='en';assert(context.platCard(unrated,0).includes('No current indepe
 console.log('PASS: independent Elo, no scores for stale/wrong variants, and same-test comparison.');
 
 
+
 context.LANG='sv';
-const editorial={...first,editorialScores:{model:first.n,value:71,performance:89}};
-context.PLATS=[editorial,second,{...video,id:'video-test'},unrated];
-context.siteState={trends:{calculatedAt:anchorDate,scores:{[first.id]:2,[second.id]:4,'video-test':0}}};
-const simple=context.platCard(editorial,0), quiet=context.platCard(unrated,3);
-assert.equal((simple.match(/class="rating-disc/g)||[]).length,3);
-assert(simple.includes('Prisvärde')&&simple.includes('Prestanda')&&simple.includes('Popularitet'));
-assert(simple.includes('stroke-dasharray="71 100"')&&simple.includes('stroke-dasharray="89 100"')&&simple.includes('stroke-dasharray="50 100"'));
-assert(simple.indexOf('class="rating-price"')<simple.indexOf('class="rating-rings"'));
+const editorial={...first,editorialScores:{model:first.n,overall:92,tech:89,speed:83,value:71}};
+context.PLATS=[editorial,second,unrated];
+const simple=context.platCard(editorial,0), quiet=context.platCard(unrated,2);
+assert.equal((simple.match(/rating-classic-disc/g)||[]).length,3);
+for(const label of ['Teknik','Snabbhet','Prisvärde','Helhetsbetyg','Pris:','Redaktionella betyg, 0–100'])assert(simple.includes(label));
+for(const score of [92,89,83,71])assert(simple.includes('--p:'+score));
+assert(!simple.includes('Popularitet'));
+assert(simple.indexOf('class="rating-price"')<simple.indexOf('class="pbars rating-rings"'));
 assert(simple.indexOf('1220 Elo')>simple.indexOf('<details'));
-assert.equal(context.popularityScore(second),100);
-assert.equal(context.popularityScore(context.PLATS[2]),0);
-assert.equal(context.popularityScore(editorial,Date.parse(anchorDate)+27*3600000),null);
 assert.equal(context.editorialScore({...editorial,n:'Wrong variant'},'value'),null);
-assert(quiet.includes('Saknas'));
-console.log('PASS: three % arcs, exact editorial origin, scoped popularity, price first and optional Elo.');
+assert(quiet.includes('Ej bedömt')&&!quiet.includes('--p:'));
+assert(context.compareEditorial({p:editorial},{p:unrated})<0);
+console.log('PASS: original tech, speed, value and overall rings, exact editorial origin and no placeholder dash.');
+
+const image26=state.platforms.find(p=>p.n==='ChatGPT Images 2.6');
+assert(image26);
+const freshMax={...image26,benchmark:{...image26.benchmark,checkedAt:anchorDate}};
+const variants=context.scoreContent(freshMax,'full',Date.parse(anchorDate));
+assert.equal((variants.match(/rating-classic-disc/g)||[]).length,3);
+for(const value of ['--p:75','--p:52','--p:100','0,044 USD/bild','28,7 s','Flare Auto','67,3/100','14,8 s','0,081 USD/bild','Jämför varianter','Sunburst Max · separat test','AIMultiple','Artificial Analysis'])assert(variants.includes(value),value);
+assert(!variants.includes('Helhetsbetyg')&&!variants.includes('Ej bedömt'));
+assert.equal(context.editorialScore(image26,'overall'),null);
+assert(!context.scoreContent({...image26,n:'ChatGPT Images 2.0'},'full').includes('Jämför varianter'));
+assert(!context.scoreContent({...image26,id:'other'},'full').includes('Jämför varianter'));
+assert(!context.scoreContent(freshMax,'full',Date.parse(anchorDate)+8*86400000).includes('0,21072'));
+context.LANG='en';
+assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('0.044 USD/image'));
+assert(context.scoreContent(image26,'full',Date.parse(anchorDate)).includes('Compare variants'));
+console.log('PASS: Images 2.6 Auto scores, exact model guard, separate Max test and bilingual comparison.');
+context.LANG='sv';
+assert(context.scoreContent(image26,'compact').includes('Testpoäng'));
+assert(!context.platDetail(image26,0).includes('kvalitetsbetyg saknas'));

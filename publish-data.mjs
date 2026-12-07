@@ -12,10 +12,10 @@ if(applyOfficialReleases(data))data.trends={calculatedAt:new Date().toISOString(
 for(const model of data.platforms){
  const valid=x=>Number.isInteger(x)&&x>=0&&x<=100;
  const editorial=model.ratingBasis?.type==='original-editorial';
- const performance=editorial&&valid(model.tech)?model.tech:null;
- const value=editorial&&valid(model.pricev)?model.pricev:null;
+ const score=x=>editorial&&valid(x)?x:null;
+ const fields={overall:score(model.rating),tech:score(model.tech),speed:score(model.speed),value:score(model.pricev)};
  delete model.editorialScores;
- if(performance!==null||value!==null)model.editorialScores={model:model.n,performance,value};
+ if(Object.values(fields).some(x=>x!==null))model.editorialScores={model:model.n,...fields};
 }
 publicCatalogue(data);
 await writeFile('_site/site-data.json',JSON.stringify(data,null,2)+'\n');
