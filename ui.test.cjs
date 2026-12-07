@@ -53,16 +53,20 @@ context.renderCmpCols();assert(els['cmp-chart'].textContent.includes('kan inte j
 context.LANG='en';assert(context.platCard(unrated,0).includes('No current independent rating'));
 console.log('PASS: independent Elo, no scores for stale/wrong variants, and same-test comparison.');
 
-context.LANG='sv';context.PLATS=[first,second,video,unrated];
-const simple=context.platCard(first,0), quiet=context.platCard(unrated,3);
+
+context.LANG='sv';
+const editorial={...first,editorialScores:{model:first.n,value:71,performance:89}};
+context.PLATS=[editorial,second,{...video,id:'video-test'},unrated];
+context.siteState={trends:{calculatedAt:anchorDate,scores:{[first.id]:2,[second.id]:4,'video-test':0}}};
+const simple=context.platCard(editorial,0), quiet=context.platCard(unrated,3);
 assert.equal((simple.match(/class="rating-disc/g)||[]).length,3);
-assert(simple.includes('Testplacering')&&simple.includes('Hastighet')&&simple.includes('Pris'));
-assert(simple.includes('<strong>1</strong><small>av 2</small>'));
-assert(simple.includes('<details class="rating-details"><summary>Så testades modellen</summary>'));
+assert(simple.includes('Prisvärde')&&simple.includes('Prestanda')&&simple.includes('Popularitet'));
+assert(simple.includes('stroke-dasharray="71 100"')&&simple.includes('stroke-dasharray="89 100"')&&simple.includes('stroke-dasharray="50 100"'));
+assert(simple.indexOf('class="rating-price"')<simple.indexOf('class="rating-rings"'));
 assert(simple.indexOf('1220 Elo')>simple.indexOf('<details'));
-assert(context.platCard(video,2).includes('Testad')&&!context.platCard(video,2).includes('<small>av 2</small>'));
-assert(quiet.includes('Obetygsatt')&&quiet.includes('Saknas'));
-assert(!quiet.includes('fyll')&&!simple.includes('class="prating'));
-context.PLATS[1]={...second,benchmark:{...second.benchmark,elo:first.benchmark.elo}};
-assert(context.platCard(context.PLATS[1],1).includes('<strong>1</strong><small>av 2</small>'));
-console.log('PASS: rating rings, scoped rankings, ties, plain labels, missing metrics and disclosure.');
+assert.equal(context.popularityScore(second),100);
+assert.equal(context.popularityScore(context.PLATS[2]),0);
+assert.equal(context.popularityScore(editorial,Date.parse(anchorDate)+27*3600000),null);
+assert.equal(context.editorialScore({...editorial,n:'Wrong variant'},'value'),null);
+assert(quiet.includes('Saknas'));
+console.log('PASS: three % arcs, exact editorial origin, scoped popularity, price first and optional Elo.');
