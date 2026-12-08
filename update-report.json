@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-07T11:31:07.705Z",
+  "startedAt": "2026-12-08T03:30:58.418Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 4
     },
     "3d": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
+      "checkedAt": "2026-12-08T03:30:58.418Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-07T11:31:07.705Z",
-      "found": 3
+      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "found": 5
     }
   },
-  "apiCalls": 5,
-  "cacheHits": 157,
+  "apiCalls": 9,
+  "cacheHits": 139,
   "rssChannels": 35,
   "selection": {
     "fetched": 153,
-    "relevant": 32,
-    "supported": 23
+    "relevant": 33,
+    "supported": 24
   },
   "rejected": [
     {
@@ -79,16 +79,6 @@
       ]
     },
     {
-      "video": "HSxBiGi1c6s",
-      "title": "Gemini 4 Neon Just Built GTA 6 (and I’m Obsessed)",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        8,
-        13,
-        15
-      ]
-    },
-    {
       "video": "sOMpe69Zq1Y",
       "title": "One Prompt Built This AAA Shooter",
       "stage": "classification-evidence",
@@ -122,18 +112,18 @@
       ]
     },
     {
-      "video": "1jMZ9cXsn5E",
-      "title": "Tripo AI 3D Model Generator Explained: Image to 3D, Printing and Games (2026)",
-      "stage": "insufficient-article-source"
+      "video": "p95rViT756c",
+      "title": "New Free AI 3D Generator! Tencent Hy3D 3.6 Creates Game-Ready Models #TencentAI #TextTo3D #GameDev",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "5YIK3lfIG8w",
-      "title": "New Best Open-Source 3D AI Generator is Here!",
       "stage": "insufficient-article-source"
     },
     {
@@ -147,44 +137,39 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "1jMZ9cXsn5E",
+      "title": "Tripo AI 3D Model Generator Explained: Image to 3D, Printing and Games (2026)",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "oWdJWW0Coi0",
       "title": "New Chatgpt 🏵 Photo📷 | Viral Photo📷Prompt💬 #aiphotoediting #chatgpt #aiphotoediting",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "fCKWqeaWMqM",
-      "title": "Get More Control Over AI Video With a 3D Camera",
+      "video": "NSH2nYUR6YE",
+      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "AFIv-1mNYnw",
-      "title": "【AI画像編集が凄い】写真の画質改善・カラー化・AI画像生成まで！HitPaw FotorPeaを徹底レビュー #shorts",
+      "video": "5YIK3lfIG8w",
+      "title": "New Best Open-Source 3D AI Generator is Here!",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "WuybRCn6fCU",
-      "title": "Image to 3D Model with AI: Magnific 3D Generator (Tripo vs Trellis, GLB for Blender & Unity)",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        3,
-        6,
-        8
-      ]
     }
   ],
-  "accepted": 2,
-  "completedAt": "2026-12-07T11:31:46.845Z",
+  "accepted": 6,
+  "completedAt": "2026-12-08T03:31:52.733Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 5,
+    "runRequests": 9,
     "blockedBy": null,
     "day": {
-      "requests": 5,
-      "reservedMicrousd": 59614
+      "requests": 9,
+      "reservedMicrousd": 112937
     },
     "month": {
-      "requests": 119,
-      "reservedMicrousd": 1470570
+      "requests": 128,
+      "reservedMicrousd": 1583507
     },
     "limits": {
       "dayMicrousd": 500000,
