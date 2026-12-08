@@ -1,102 +1,16 @@
 {
-  "startedAt": "2026-12-07T17:05:53.549Z",
+  "startedAt": "2026-12-08T16:47:44.256Z",
   "mode": "profiles",
   "total": 49,
-  "attempted": 49,
+  "attempted": 0,
   "cached": 0,
   "updated": 0,
   "newModels": 0,
   "candidatesAttempted": 0,
-  "errors": [
-    {
-      "platform": "midjourney-v8-2",
-      "message": "Official source HTTP 403"
-    },
-    {
-      "platform": "freepik-ai",
-      "message": "Official source HTTP 403"
-    },
-    {
-      "platform": "luma-ray3",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "suno-v5-5",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "krea-ai",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "stable-diffusion-3-5",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "spline-ai",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "pika-2-5",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "magnific-ai",
-      "message": "Official source HTTP 403"
-    },
-    {
-      "platform": "grok-imagine",
-      "message": "Source outside official domain"
-    },
-    {
-      "platform": "happy-horse-1-0",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "hunyuan3d",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "rodin-hyper3d",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "trellis-2",
-      "message": "Official source HTTP 403"
-    },
-    {
-      "platform": "udio",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "pixverse-v4-5",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "vidu-q3",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "luma-genie",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "hitem3d",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "synthesia",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "topaz-labs",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "luma-agents",
-      "message": "Official source changed; manual verification needed"
-    }
-  ],
+  "errors": [],
+  "scheduled": 0,
+  "skipped": 0,
+  "completedAt": "2026-12-08T16:47:44.944Z",
   "monitor": {
     "unchanged-unverified": 24,
     "fetch-failed": 5,
@@ -107,19 +21,16 @@
     "stale": 44,
     "failed": 5
   },
-  "scheduled": 49,
-  "skipped": 0,
-  "completedAt": "2026-12-07T17:06:19.054Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-07T17:06:19.056Z"
+      "checkedAt": "2026-12-08T16:47:44.951Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-12-07T17:06:19.056Z"
+      "checkedAt": "2026-12-08T16:47:44.951Z"
     }
   }
 }
