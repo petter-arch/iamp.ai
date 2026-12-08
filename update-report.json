@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-08T03:30:58.418Z",
+  "startedAt": "2026-12-08T13:12:06.057Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 4
     },
     "3d": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
+      "checkedAt": "2026-12-08T13:12:06.057Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-08T03:30:58.418Z",
-      "found": 5
+      "checkedAt": "2026-12-08T13:12:06.057Z",
+      "found": 7
     }
   },
-  "apiCalls": 9,
-  "cacheHits": 139,
+  "apiCalls": 4,
+  "cacheHits": 154,
   "rssChannels": 35,
   "selection": {
-    "fetched": 153,
-    "relevant": 33,
-    "supported": 24
+    "fetched": 152,
+    "relevant": 32,
+    "supported": 22
   },
   "rejected": [
     {
@@ -95,14 +95,6 @@
       ]
     },
     {
-      "video": "qMGplnzEr8s",
-      "title": "FLUX 3.1 — New AI Image Model Makes a Picture in 3 Seconds #shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1
-      ]
-    },
-    {
       "video": "WkAfQdOk-aQ",
       "title": "Seed Audio 1.5: AI makes the sound for your video 🔊 #shorts",
       "stage": "classification-evidence",
@@ -122,8 +114,38 @@
       ]
     },
     {
+      "video": "4o7LQBuqd7s",
+      "title": "I Tried Tencent's New AI 3D Generator... The Results Are Actually Interesting!",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        12,
+        19
+      ]
+    },
+    {
+      "video": "4Eb4rLdwyXY",
+      "title": "FLUX 3.1 Image mask editing: brush over one part of a photo, change only that part",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "sBlpRHaRKnE",
+      "title": "I Tested 30-Second AI 3D Modeling! (HI3D Flash)",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "1jMZ9cXsn5E",
+      "title": "Tripo AI 3D Model Generator Explained: Image to 3D, Printing and Games (2026)",
       "stage": "insufficient-article-source"
     },
     {
@@ -137,39 +159,34 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "1jMZ9cXsn5E",
-      "title": "Tripo AI 3D Model Generator Explained: Image to 3D, Printing and Games (2026)",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "oWdJWW0Coi0",
       "title": "New Chatgpt 🏵 Photo📷 | Viral Photo📷Prompt💬 #aiphotoediting #chatgpt #aiphotoediting",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "NSH2nYUR6YE",
-      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
       "stage": "insufficient-article-source"
     },
     {
       "video": "5YIK3lfIG8w",
       "title": "New Best Open-Source 3D AI Generator is Here!",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "NSH2nYUR6YE",
+      "title": "😱 ChatGPT AI Photo Editing Trick 🤯 | Create Stunning AI Photos #shorts #trending #viral #ai",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 6,
-  "completedAt": "2026-12-08T03:31:52.733Z",
+  "accepted": 2,
+  "completedAt": "2026-12-08T13:12:27.291Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 9,
+    "runRequests": 4,
     "blockedBy": null,
     "day": {
-      "requests": 9,
-      "reservedMicrousd": 112937
+      "requests": 13,
+      "reservedMicrousd": 163736
     },
     "month": {
-      "requests": 128,
-      "reservedMicrousd": 1583507
+      "requests": 132,
+      "reservedMicrousd": 1634306
     },
     "limits": {
       "dayMicrousd": 500000,
