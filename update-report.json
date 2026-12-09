@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-09T00:41:36.208Z",
+  "startedAt": "2026-12-09T14:50:23.352Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
+      "checkedAt": "2026-12-09T14:50:23.352Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
+      "checkedAt": "2026-12-09T14:50:23.352Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
-      "found": 4
+      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
+      "checkedAt": "2026-12-09T14:50:23.352Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
+      "checkedAt": "2026-12-09T14:50:23.352Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
+      "checkedAt": "2026-12-09T14:50:23.352Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-09T00:41:36.208Z",
-      "found": 6
+      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "found": 8
     }
   },
-  "apiCalls": 16,
-  "cacheHits": 142,
+  "apiCalls": 19,
+  "cacheHits": 139,
   "rssChannels": 35,
   "selection": {
     "fetched": 157,
-    "relevant": 40,
-    "supported": 29
+    "relevant": 41,
+    "supported": 31
   },
   "rejected": [
     {
@@ -104,35 +104,6 @@
       ]
     },
     {
-      "video": "4o7LQBuqd7s",
-      "title": "I Tried Tencent's New AI 3D Generator... The Results Are Actually Interesting!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        3,
-        12,
-        19
-      ]
-    },
-    {
-      "video": "UaXW4SyVVZc",
-      "title": "Google's Nano Banana 3 is Here (Fully Tested)",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        1
-      ]
-    },
-    {
-      "video": "BIjXA42oZu0",
-      "title": "Google Nano Banana 3 is HERE! 🍌🔥 New AI Image Editing Features Explained in Hindi",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        7,
-        11,
-        19
-      ]
-    },
-    {
       "video": "ZJREzslloDw",
       "title": "3D Model Generation Is Getting Crazy - Hi3D Is The Best Model Generator Out There?",
       "stage": "classification-evidence",
@@ -142,13 +113,46 @@
       ]
     },
     {
+      "video": "rp32mtux5gk",
+      "title": "En İyi Yapay Zeka 3D Model Dokulandırma Aracı Hangisi? Meshy 7'yi Test Ettim!",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        2,
+        10,
+        17
+      ]
+    },
+    {
+      "video": "NVYCAabqYTI",
+      "title": "Tripo H3.5 Game Ready 3D Character Workflow",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1
+      ]
+    },
+    {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
       "stage": "insufficient-article-source"
     },
     {
+      "video": "kbeal03hIDk",
+      "title": "HI 3Dは分割もスケール変更もOKなオールインワンな3D GENだった。",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "9cAkSBXcPUk",
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "15T6rgxjqlY",
+      "title": "🤯 सिर्फ 1 क्लिक में बनाएं शानदार AI फोटो! | AI Image Creation #ytshorts #short",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "1dH5CbxgVik",
+      "title": "🔥 AI Image Create कैसे करें? 😍 | New Trending AI Photo Editing 2026 | #Shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -158,43 +162,23 @@
       "evidenceIds": [
         2,
         6,
-        7
+        8
       ]
-    },
-    {
-      "video": "HTe9bGhG0XU",
-      "title": "Google Drops Nano Banana 3: Edit AI Images in Layers #Shorts",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        2,
-        3,
-        4
-      ]
-    },
-    {
-      "video": "g9xCCo9S49s",
-      "title": "BLACK FALCON 🦅🔥 | AI Video Generation Is Getting INSANE! #Shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "sBlpRHaRKnE",
-      "title": "I Tested 30-Second AI 3D Modeling! (HI3D Flash)",
-      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 12,
-  "completedAt": "2026-12-09T00:43:00.385Z",
+  "accepted": 11,
+  "completedAt": "2026-12-09T14:51:37.037Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 16,
+    "runRequests": 19,
     "blockedBy": null,
     "day": {
-      "requests": 16,
-      "reservedMicrousd": 189565
+      "requests": 35,
+      "reservedMicrousd": 422394
     },
     "month": {
-      "requests": 148,
-      "reservedMicrousd": 1823871
+      "requests": 167,
+      "reservedMicrousd": 2056700
     },
     "limits": {
       "dayMicrousd": 500000,
