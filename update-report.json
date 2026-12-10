@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-10T05:02:03.593Z",
+  "startedAt": "2026-12-10T16:50:14.590Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "checkedAt": "2026-12-10T16:50:14.590Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "checkedAt": "2026-12-10T16:50:14.590Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
-      "found": 5
+      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "found": 6
     },
     "3d": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "checkedAt": "2026-12-10T16:50:14.590Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "checkedAt": "2026-12-10T16:50:14.590Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "checkedAt": "2026-12-10T16:50:14.590Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-10T05:02:03.593Z",
-      "found": 6
+      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "found": 8
     }
   },
   "apiCalls": 19,
-  "cacheHits": 130,
+  "cacheHits": 141,
   "rssChannels": 35,
   "selection": {
-    "fetched": 157,
+    "fetched": 161,
     "relevant": 40,
-    "supported": 29
+    "supported": 31
   },
   "rejected": [
     {
@@ -87,6 +87,16 @@
       ]
     },
     {
+      "video": "2UNfFiecp_s",
+      "title": "45 secondi di CINEMA con un solo prompt! Nuovo modello ASSURDO",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
       "video": "WkAfQdOk-aQ",
       "title": "Seed Audio 1.5: AI makes the sound for your video 🔊 #shorts",
       "stage": "classification-evidence",
@@ -106,57 +116,18 @@
       ]
     },
     {
-      "video": "rqKz6v3yoqU",
-      "title": "Google Nano Banana 3: Edit AI Images in Layers (and How It Ranks vs OpenAI)",
+      "video": "nTiCw_dPPcg",
+      "title": "Gemini AI NanoBanana 3 | All new Editing Features and changes",
       "stage": "classification-evidence",
       "evidenceIds": [
         1,
-        2
-      ]
-    },
-    {
-      "video": "D-xmmpC0WkA",
-      "title": "Nano Banana 3 GRATIS: Cómo Crear y Editar Imágenes con IA en Gemini",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        8,
-        11
-      ]
-    },
-    {
-      "video": "2UNfFiecp_s",
-      "title": "45 secondi di CINEMA con un solo prompt! Nuovo modello ASSURDO",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        4,
-        5,
-        7
-      ]
-    },
-    {
-      "video": "xu70KSIA3ak",
-      "title": "Hi3D 맥스 요금제 리뷰 + 1크레딧으로 사용가능한 플래시 모드 도전기!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
         2,
-        4,
-        19
+        3
       ]
     },
     {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "M8XyFRofMaQ",
-      "title": "Google Releases Nano Banana 3 Image Model with Layer Editing",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "8RqiUoFA-dM",
-      "title": "Introducing Nano Banana 3 🍌 – Google's New AI Image Model #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -171,8 +142,9 @@
       "evidenceIds": [
         1,
         2,
-        21,
+        29,
         30,
+        31,
         32,
         33,
         34,
@@ -183,21 +155,29 @@
         39,
         40
       ]
+    },
+    {
+      "video": "AzMCwhZCSMc",
+      "title": "Google's Nano Banana 3 Lets You Spot Edit AI Images, Upscale to 8K, and Export SVGs",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        1
+      ]
     }
   ],
-  "accepted": 13,
-  "completedAt": "2026-12-10T05:03:47.171Z",
+  "accepted": 14,
+  "completedAt": "2026-12-10T16:52:09.243Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 19,
     "blockedBy": null,
     "day": {
-      "requests": 19,
-      "reservedMicrousd": 242281
+      "requests": 38,
+      "reservedMicrousd": 474104
     },
     "month": {
-      "requests": 186,
-      "reservedMicrousd": 2298981
+      "requests": 205,
+      "reservedMicrousd": 2530804
     },
     "limits": {
       "dayMicrousd": 500000,
