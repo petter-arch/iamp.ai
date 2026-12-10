@@ -1304,6 +1304,7 @@ platDetail=function(p,pi){
  var checks=p.fieldChecks||{},sources={},dates=[];
  Object.keys(checks).forEach(function(k){dates.push(checks[k].checkedAt);(checks[k].sources||[]).forEach(function(s){sources[s.url]=1;});});
  var status=dates.length?'Uppdaterade faktauppgifter · '+dates.sort().pop().slice(0,10)+(isImages26(p)?' · separata testpoäng ovan':Number.isFinite(p.rating)||isSeedance25(p)?' · redaktionellt betyg':' · kvalitetsbetyg saknas'):'Fakta och betyg från originalet · ännu inte källkontrollerade i det nya flödet';
+ if(isSeedance25(p)&&!dates.length)status=LANG==='en'?'Editorial scores · full factual review pending':'Redaktionella betyg · fullständig faktagranskning återstår';
  var links=Object.keys(sources).map(function(u){return '<a href="'+escapeHtml(u)+'" target="_blank" rel="noopener">'+escapeHtml(new URL(u).hostname)+' ↗</a>';}).join(' · ');
  return originalPlatDetail(p,pi)+'<div class="nmeta">'+status+(links?' · '+links:'')+'</div>';
 };
@@ -1389,14 +1390,15 @@ function seedanceScoreContent(p,now){
  var prices='≈ '+price(estimate(1280,720,12.84))+' (720p) · ≈ '+price(estimate(1920,1080,14.04))+' (1080p)';
  var data=rows.map((r,i)=>'<section class="variant-result"><h4>Seedance '+(i?'2.0':'2.5')+'</h4><dl><dt>'+(en?'Checks passed':'Uppfyllda krav')+'</dt><dd>'+r.pass+'/'+r.total+'</dd><dt>'+(en?'Median time':'Mediantid')+'</dt><dd>'+time(r.seconds)+'</dd><dt>'+(en?'Cost per clip':'Pris per klipp')+'</dt><dd>'+price(r.usd)+'</dd></dl></section>').join('');
  var aa=currentBenchmark(p,now);
+ var t2v=aa&&aa.board==='video'&&aa.task==='Text-to-video with audio'&&aa.label==='AA-Video-T2V v2.1'&&aa.variant==='Dreamina Seedance 2.5'?aa:null;
  var sourceLinks=seedanceChecks.map(r=>'<a href="https://openrouter.ai/benchmarks/media/videos/'+r[0]+'" target="_blank" rel="noopener">'+escapeHtml(r[0].replace(/-/g,' '))+'</a>').join(' · ');
  return '<div class="classic-rating-head"><div class="rating-price variant-rating-price"><b>'+(en?'API price for 5 seconds':'API-pris för 5 sekunder')+':</b> <strong>'+prices+'</strong></div>'+classicScoreRing(editorialScore(p,'overall'),true)+'</div>'+
  '<div class="pbars rating-rings" role="group" aria-label="'+brief+'">'+metric('tech',en?'Tech':'Teknik')+metric('speed',en?'Speed':'Snabbhet')+metric('value',en?'Value':'Prisvärde')+'</div><p class="rating-note">'+brief+'</p>'+
  '<details class="rating-details variant-notes"><summary>'+(en?'How it was rated':'Så bedömdes modellen')+'</summary>'+
  '<p>'+(en?'Tech reflects top-tier image-to-video quality, without counting price. Value reflects strong results but a high cost for repeated drafts. Speed and the overall rating are retained from the original editorial assessment; overall is not an average of the rings.':'Teknik speglar kvalitet i toppklass för bild till video, utan att räkna in priset. Prisvärde väger starka resultat mot en hög kostnad för många utkast. Snabbhet och helhetsbetyg är kvar från originalbedömningen. Helhetsbetyget är inte ett snitt av ringarna.')+'</p>'+
  '<p><a href="https://seed.bytedance.com/en/seedance-enterprise/api" target="_blank" rel="noopener">ByteDance Seed</a> · '+(en?'Direct API estimate, 16:9 at 24 fps, without input video. Partner prices may differ.':'Beräknat för direkt-API, 16:9 i 24 bilder/s, utan video som indata. Partnerpriser kan skilja sig.')+'</p>'+
- '<p><a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" target="_blank" rel="noopener">Artificial Analysis</a> · '+(en?'Image-to-video with audio: first on points on 7 Dec 2026 (estimated rank 1–3).':'Bild till video med ljud: listetta den 7 dec 2026 (uppskattad placering 1–3).')+'</p>'+
- (aa?'<p>'+escapeHtml(aa.task)+' · '+aa.elo+' Elo · <a href="'+escapeHtml(aa.url)+'" target="_blank" rel="noopener">Artificial Analysis</a></p>':'')+
+ '<p><a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" target="_blank" rel="noopener">Artificial Analysis</a> · '+(en?'Historical image-to-video with audio observation: first on points on 7 Dec 2026 (estimated rank 1–3); separate from text-to-video.':'Historisk bild-till-video-mätning med ljud: listetta den 7 dec 2026 (uppskattad placering 1–3); separat från text till video.')+'</p>'+
+ (t2v?'<p><b>'+(en?'Text-to-video with audio · separate independent benchmark':'Text till video med ljud · separat oberoende mätning')+'</b><br>'+escapeHtml(t2v.label)+' · '+t2v.elo+' Elo'+(Number.isFinite(t2v.ci)?' ± '+t2v.ci:'')+' · '+escapeHtml(t2v.checkedAt.slice(0,10))+' · <a href="'+escapeHtml(t2v.url)+'" target="_blank" rel="noopener">Artificial Analysis</a></p>':'')+
  '<p><a href="https://openrouter.ai/bytedance/seedance-2.5#benchmarks" target="_blank" rel="noopener">OpenRouter</a> · '+(en?'11 shared tests, checked 7 Dec 2026. These are measurements, not editorial scores or direct API prices.':'11 gemensamma tester, avlästa 7 dec 2026. Det här är mätvärden, inte redaktionella betyg eller priser från direkt-API:t.')+'</p><div class="variant-results">'+data+'</div><p>'+sourceLinks+'</p></details>';
 }
 function scoreContent(p,mode,now){
