@@ -1,6 +1,817 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "Meet **Google Nano Banana 3**, Google's latest AI image generation and editing model! 🍌 Change individual objects in an image. Instead of recreating the entire",
+    "evidenceIds": [
+      2,
+      4,
+      9
+    ],
+    "id": "6OojYsTT4PE",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Google Nano Banana 3 riktar in sig på precisa bildredigeringar",
+    "sum": "Enligt YouTube-kanalen CoreTools är Google Nano Banana 3 en AI-modell för bildskapande och bildredigering som kan ändra enskilda objekt, justera färger och förfina bilder stegvis utan att hela bilden behöver återskapas.",
+    "full": "Google Nano Banana 3 fokuserar på riktade ändringar i befintliga bilder. Enligt CoreTools kan modellen byta ut eller ändra individuella objekt i en bild, vilket gör det möjligt att korrigera en avgränsad del i stället för att börja om från början.\n\nKanalen beskriver också färgredigering där den omgivande scenen bevaras. Det innebär att användaren kan ändra färgen på ett utvalt element utan att resten av bildens sammanhang behöver påverkas, enligt videobeskrivningen.\n\nArbetsflödet bygger på flera redigeringsinstruktioner i följd. CoreTools framhåller att bilder kan förfinas steg för steg, så att användaren successivt justerar resultatet i stället för att försöka formulera hela slutbilden i en enda instruktion.\n\nI verktyg som stöder funktionen ska bilder dessutom kunna separeras i redigerbara lager. Beskrivningen nämner även skapande av bilder med transparent bakgrund. Källan anger inte vilka verktyg som stöder lagerfunktionen eller vilka begränsningar som gäller för redigeringarna.",
+    "deep": "Videobeskrivningen presenterar Google Nano Banana 3 som Googles senaste AI-modell för bildgenerering och bildredigering, men ger inga tekniska uppgifter om modellens arkitektur, upplösning, tillgänglighet eller lanseringsdatum. Den hänvisar till Gemini som plats där tjänsten kan provas, men beskriver inte när funktionen blev tillgänglig eller vilka abonnemang som krävs.\n\nDe konkreta användningsfallen som nämns är objektredigering, färgändringar med bevarad omgivande scen, iterativ förfining, lagerseparering i verktyg med stöd för detta och transparenta bakgrunder. Påståendena återges från CoreTools beskrivning; någon självständig testning eller verifiering ingår inte.",
+    "en": {
+      "ttl": "Google Nano Banana 3 targets precise image edits",
+      "sum": "According to the YouTube channel CoreTools, Google Nano Banana 3 is an AI model for image generation and editing that can change individual objects, adjust colours and refine images step by step without recreating the entire picture.",
+      "full": "Google Nano Banana 3 focuses on targeted changes to existing images. According to CoreTools, the model can replace or change individual objects in an image, allowing users to correct a defined area instead of starting over.\n\nThe channel also describes colour editing that preserves the surrounding scene. This allows users to change the colour of a selected element without affecting the rest of the image context, according to the video description.\n\nThe workflow supports multiple editing instructions in sequence. CoreTools says images can be refined step by step, enabling users to adjust the result progressively rather than trying to describe the entire final image in one instruction.\n\nIn tools that support the feature, images can also be separated into editable layers. The description additionally mentions creating images with transparent backgrounds. It does not specify which tools support layer separation or what limitations apply.",
+      "deep": "The video description presents Google Nano Banana 3 as Google's latest AI model for image generation and editing, but provides no technical details about the model architecture, resolution, availability or release date. It links to Gemini as a place to try the service, but does not state when the feature became available or which subscriptions are required.\n\nThe concrete use cases listed are object editing, colour changes that preserve the surrounding scene, iterative refinement, layer separation in supporting tools and transparent backgrounds. These claims are attributed to CoreTools; no independent testing or verification is included."
+    },
+    "cat": "foto",
+    "date": "2026-12-10T02:30:17Z",
+    "meta": "CoreTools · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=6OojYsTT4PE",
+    "img": "https://i.ytimg.com/vi/6OojYsTT4PE/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "CoreTools"
+    ],
+    "parts": [],
+    "views": 228,
+    "buzz": 48,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "4cbecfca61745dbd90be36753a8a6e5ab141cdd6900145ea8bad4de2b7ca03a9",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Google Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "ChatGPT와 대화하면서 다크 판타지 도시 제작을 진행해봤습니다. 콘셉트와 에셋 리스트를 정리하고, Tripo CLI로 건물·지형 등의 3D 모델과 텍스처를 제작한 뒤, 블렌더에서 보수하고 언리얼 엔진에서 배경을",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "-Y-cd3oYdLU",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "ChatGPT och Tripo CLI används för att bygga en mörk fantasy-stad i 3D",
+    "sum": "Kanalen 씨지봉 | 3D 그래픽 멘토 beskriver ett arbetsflöde där ChatGPT används för planering och Tripo CLI för att skapa 3D-modeller och texturer innan scenen färdigställs i Blender och Unreal Engine.",
+    "full": "Kanalen 씨지봉 | 3D 그래픽 멘토 visar ett arbetsflöde för att bygga en mörk fantasy-stad genom dialog med ChatGPT. Enligt kanalens beskrivning börjar arbetet med att sammanställa konceptet och en lista över tillgångar.\n\nDärefter används Tripo CLI för att skapa 3D-modeller och texturer till bland annat byggnader och terräng. Arbetsflödet fortsätter sedan i Blender, där materialet bearbetas, och i Unreal Engine, där bakgrunden och scenen sätts samman.\n\nEn central del är att repetitiva moment kan kopplas ihop, från generering och nedladdning till filsortering. Kanalen framhåller detta som en märkbar fördel med arbetsflödet, men beskriver också begränsningar. Tomma ytor i modellerna, skala, den slutliga bildkompositionen och ljussättningen behöver kontrolleras och justeras manuellt.\n\nVideon innehåller betald reklam för Tripo. Artikeln återger kanalens beskrivning och är inte en självständig testning av verktygen.",
+    "deep": "Källan anger inte vilken ChatGPT-modell eller vilken Tripo-version som används. Den beskriver inte heller tekniska prestandamått, genereringstider, kvalitetspoäng eller ett fullständigt steg-för-steg-resultat. Det som stöds är ett sammanhängande arbetsflöde: ChatGPT används i planeringsfasen, Tripo CLI genererar byggnader, terräng, 3D-modeller och texturer, Blender används för efterbearbetning och Unreal Engine för scenens bakgrund.\n\nKanalens viktigaste förbehåll gäller kontrollen efter genereringen. Modellerna kan innehålla tomma ytor och problem med skala, medan komposition och ljussättning fortfarande kräver manuella beslut och justeringar. Källan nämner även att hela processen och dess svagheter behandlas i huvudvideon, men ger inga ytterligare detaljer om dessa delar.",
+    "en": {
+      "ttl": "ChatGPT and Tripo CLI used to build a dark fantasy city in 3D",
+      "sum": "The channel 씨지봉 | 3D 그래픽 멘토 describes a workflow in which ChatGPT is used for planning and Tripo CLI for creating 3D models and textures before the scene is refined in Blender and Unreal Engine.",
+      "full": "The channel 씨지봉 | 3D 그래픽 멘토 presents a workflow for building a dark fantasy city through dialogue with ChatGPT. According to the channel’s description, the process begins by organizing the concept and an asset list.\n\nTripo CLI is then used to create 3D models and textures for buildings, terrain and other elements. The workflow continues in Blender, where the material is refined, and in Unreal Engine, where the background and scene are assembled.\n\nA key aspect is the ability to connect repetitive steps, from generation and downloading to file organization. The channel identifies this as a notable advantage of the workflow, while also describing limitations. Empty areas in models, scale, final composition and lighting still need to be checked and adjusted manually.\n\nThe video contains paid promotion for Tripo. This article reports the channel’s description and is not an independent test of the tools.",
+      "deep": "The source does not specify which ChatGPT model or Tripo version is used. It also provides no performance metrics, generation times, quality scores or complete step-by-step output. The supported workflow is that ChatGPT is used during planning, Tripo CLI generates buildings, terrain, 3D models and textures, Blender is used for refinement, and Unreal Engine is used to assemble the scene background.\n\nThe channel’s main caveat concerns post-generation review. Models may contain empty areas and scale issues, while composition and lighting still require manual decisions and adjustments. The source also says that the full process and its shortcomings are covered in the main video, but gives no further details about those parts."
+    },
+    "cat": "3d",
+    "date": "2026-12-10T00:40:08Z",
+    "meta": "씨지봉 | 3D 그래픽 멘토 · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=-Y-cd3oYdLU",
+    "img": "https://i.ytimg.com/vi/-Y-cd3oYdLU/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "씨지봉 | 3D 그래픽 멘토"
+    ],
+    "parts": [],
+    "views": 1292,
+    "buzz": 57,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "e975c6fb7ed97c4817fb28719f6deb5d2789cc7c437fb340e752bf9e2f7129ef",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tripo CLI"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Alibaba's new HappyWan AI delivers INCREDIBLE realism! ✅ 45-Second AI Videos → Extended cinematic scenes with consistent characters. ✅ Precise Video Editing → Modify existing",
+    "evidenceIds": [
+      2,
+      4,
+      5
+    ],
+    "id": "9mdLOjNphC8",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Alibaba visar upp HappyWan för AI-video med längre scener och precis redigering",
+    "sum": "Kingy AI beskriver Alibaba's HappyWan som en ny AI-videomodell med stöd för 45 sekunder långa filmiska scener, konsekventa rollfigurer och redigering av befintligt material med referensbilder.",
+    "full": "Kingy AI presenterar Alibaba's HappyWan som en ny AI-videomodell och beskriver en genomgång med fem demonstrationer. Enligt kanalens beskrivning fokuserar modellen på filmiskt berättande, videoredigering, kamerakontroll, karaktärsuttryck och reklamproduktion.\n\nEn central funktion är möjligheten att skapa 45 sekunder långa AI-videor med utsträckta filmiska scener och konsekventa rollfigurer. Beskrivningen anger inte hur konsekvensen uppnås eller vilka begränsningar som gäller, men positionerar funktionen för längre berättande sekvenser snarare än enskilda korta klipp.\n\nHappyWan uppges också kunna ändra befintligt videomaterial med hjälp av referensbilder. Det innebär enligt beskrivningen ett arbetsflöde för precis AI-redigering, även om inga konkreta exempel på vilka delar som kan bytas ut eller hur resultatet påverkas av referensbilden anges.\n\nKanalen lyfter dessutom fram filmisk kamerakontroll med dynamisk action, kamerarörelser och realistisk fysik. Andra demonstrationer ska visa naturliga ansiktsuttryck och subtila känslor samt kompletta produktannonser med filmiska bilder och ljuddesign. Kingy AI beskriver funktionerna som imponerande, men texten innehåller inga oberoende testresultat eller kvantitativa jämförelser.",
+    "deep": "Källbeskrivningen strukturerar genomgången kring fem användningsfall: 45 sekunder långt filmiskt berättande, precis videoredigering med referensbilder, kamerakontroll i actionscener, realistiska karaktärskänslor och kompletta AI-genererade produktannonser. Den nämner även dynamisk action, kamerarörelser och realistisk fysik som delar av kamerademonstrationen.\n\nBeskrivningen kallar HappyWan Alibaba's nya AI-videomodell och använder även namnet HappyWan AI. Den anger däremot inte någon separat produktversion, lanseringsdag, tekniska modellmått, upplösning, ljudmodellens ursprung eller tillgänglighetsvillkor. Videon är därför underlaget för kanalens presentation av funktionerna, inte ett bekräftat oberoende test eller en källa till ett produktreleasedatum.",
+    "en": {
+      "ttl": "Alibaba presents HappyWan for AI video with longer scenes and precise editing",
+      "sum": "Kingy AI describes Alibaba's HappyWan as a new AI video model supporting 45-second cinematic scenes, consistent characters, and editing of existing footage with reference images.",
+      "full": "Kingy AI presents Alibaba's HappyWan as a new AI video model and describes a review built around five demonstrations. According to the channel's description, the model focuses on cinematic storytelling, video editing, camera control, character expressions, and advertising production.\n\nA central feature is the ability to create 45-second AI videos with extended cinematic scenes and consistent characters. The description does not explain how consistency is achieved or what limitations apply, but it frames the feature for longer narrative sequences rather than isolated short clips.\n\nHappyWan is also said to modify existing footage using reference images. According to the description, this provides a workflow for precise AI editing, although it gives no concrete examples of which elements can be replaced or how the reference image affects the result.\n\nThe channel also highlights cinematic camera control with dynamic action, camera movement, and realistic physics. Other demonstrations are said to show natural facial expressions and subtle emotions, along with complete product advertisements featuring cinematic visuals and sound design. Kingy AI calls the capabilities impressive, but the text contains no independent test results or quantitative comparisons.",
+      "deep": "The source description organizes the review around five use cases: 45-second cinematic storytelling, precise video editing with reference images, camera control in action scenes, realistic character emotions, and complete AI-generated product commercials. It also mentions dynamic action, camera movement, and realistic physics as part of the camera demonstration.\n\nThe description calls HappyWan Alibaba's new AI video model and also uses the name HappyWan AI. It does not provide a separate product version, launch date, technical model metrics, resolution, the origin of the audio model, or availability terms. The video is therefore the channel's presentation of the capabilities, not a confirmed independent test or a source for a product release date."
+    },
+    "cat": "film",
+    "date": "2026-12-10T00:32:29Z",
+    "meta": "Kingy AI · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=9mdLOjNphC8",
+    "img": "https://i.ytimg.com/vi/9mdLOjNphC8/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Kingy AI"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "HappyWan AI Video Model — Preview"
+      },
+      {
+        "t": 41,
+        "l": "Introduction & Features"
+      },
+      {
+        "t": 62,
+        "l": "Demo 1 — 45-Second Cinematic Storytelling"
+      },
+      {
+        "t": 157,
+        "l": "Demo 2 — Precise AI Video Editing"
+      },
+      {
+        "t": 253,
+        "l": "Demo 3 — Cinematic Camera Control & Boxing"
+      },
+      {
+        "t": 316,
+        "l": "Demo 4 — Realistic Character Emotions"
+      },
+      {
+        "t": 396,
+        "l": "Demo 5 — Complete AI Product Commercial"
+      },
+      {
+        "t": 441,
+        "l": "Final Thoughts & HappyWan Review"
+      }
+    ],
+    "views": 436,
+    "buzz": 52,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "bf68163c2ee5aa20b5b70a409d3aa30137d5ab488b67353629c0eec9f1bfe9b0",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "HappyWan"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Creating a 3D model with AI is one thing, but turning it into an editable asset for a real project is another challenge. In this",
+    "evidenceIds": [
+      10,
+      11,
+      14
+    ],
+    "id": "lDn7D9AY4mQ",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tripo AI kopplar ihop AI-steg för redigerbara 3D-modeller",
+    "sum": "Loco AI testar Tripo AI:s Agentic Canvas, en nodbaserad AI-arbetsyta för att skapa och förädla 3D-modeller. Arbetsflödet omfattar bland annat en futuristisk spaningsdrönare, geometriförfining, polygonkontroll, AI-baserad granskning och PBR-texturer.",
+    "full": "Kanalen Loco AI testar Tripo AI:s Agentic Canvas som ett sammanhängande AI-arbetsflöde för 3D-skapande. I stället för att enbart generera en modell fokuserar videon på hur olika steg kan kopplas ihop till en redigerbar tillgång för ett verkligt projekt.\n\nI testet skapar Loco AI en futuristisk spaningsdrönare med naturligt språk. Arbetsflödet omfattar generering av visuella referenser och omvandling av dessa till 3D-modeller. Därefter förfinas geometrin med Smart Mesh, där polygonantalet kan kontrolleras.\n\nVideon tar också upp AI3DLab för att inspektera och förbättra 3D-tillgången. Loco AI utforskar dessutom generering av realistiska texturer och PBR-kartor, innan olika operationer kopplas samman till ett återanvändbart 3D-arbetsflöde.\n\nBeskrivningen presenterar detta som ett test av hur Tripo AI kan förenkla processen från idé och referensmaterial till en mer användbar, redigerbar 3D-modell. Den redovisar däremot inga oberoende mätningar, kvalitetsjämförelser eller detaljerade resultat utöver de moment som ska visas i videon.",
+    "deep": "Agentic Canvas beskrivs som en nodbaserad arbetsyta där olika delar av 3D-processen ansluts. De angivna momenten är skapande med naturligt språk, visuella referenser, modellgenerering, geometriförfining, kontroll av polygonantal, AI3DLab för inspektion och förbättring samt textur- och PBR-generering.\n\nDet centrala användningsfallet är att göra en AI-genererad modell mer lämpad för fortsatt arbete, snarare än att stanna vid en enda genererad bild eller ett fristående modellresultat. Beskrivningen anger att operationerna kan kopplas till ett återanvändbart arbetsflöde.\n\nLoco AI nämner även ett erbjudande för nya användare: 500 kostnadsfria krediter, 60 procent rabatt på den första Pro- eller Max-månaden och en tidsbegränsad chans att få den första månaden utan kostnad. Detta är ett sponsrat erbjudande och inte en del av den tekniska utvärderingen.",
+    "en": {
+      "ttl": "Tripo AI connects AI steps for editable 3D models",
+      "sum": "Loco AI tests Tripo AI's Agentic Canvas, a node-based AI workspace for creating and refining 3D models. The workflow covers a futuristic reconnaissance drone, geometry refinement, polygon control, AI-based inspection and PBR textures.",
+      "full": "Loco AI tests Tripo AI's Agentic Canvas as a connected AI workflow for 3D creation. Instead of focusing only on generating a model, the video examines how different stages can be linked into an editable asset for a real project.\n\nIn the test, Loco AI creates a futuristic reconnaissance drone using natural language. The workflow includes generating visual references and converting them into 3D models. Geometry is then refined with Smart Mesh, including control over polygon count.\n\nThe video also covers AI3DLab for inspecting and improving the 3D asset. Loco AI explores generating realistic textures and PBR maps before connecting different operations into a reusable 3D workflow.\n\nThe description presents this as a test of how Tripo AI may simplify the process from an idea and reference material to a more usable, editable 3D model. It does not provide independent measurements, quality comparisons or detailed results beyond the steps planned for the video.",
+      "deep": "Agentic Canvas is described as a node-based workspace in which different parts of the 3D process are connected. The listed stages include natural-language creation, visual references, model generation, geometry refinement, polygon-count control, AI3DLab inspection and improvement, and texture and PBR generation.\n\nThe main use case is making an AI-generated model more suitable for continued work rather than stopping at a single generated image or isolated model result. The description says the operations can be connected into a reusable workflow.\n\nLoco AI also mentions an offer for new users: 500 free credits, 60% off the first Pro or Max month, and a limited-time chance to receive the first month free. This is a sponsored offer, not part of the technical evaluation."
+    },
+    "cat": "3d",
+    "date": "2026-12-09T23:22:40Z",
+    "meta": "Loco AI · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=lDn7D9AY4mQ",
+    "img": "https://i.ytimg.com/vi/lDn7D9AY4mQ/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Loco AI"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Introducing Tripo AI Agentic Canvas"
+      },
+      {
+        "t": 50,
+        "l": "Creating a Futuristic Drone With Natural Language"
+      },
+      {
+        "t": 75,
+        "l": "Building a Connected AI 3D Workflow"
+      },
+      {
+        "t": 100,
+        "l": "Refining Geometry With Smart Mesh"
+      },
+      {
+        "t": 151,
+        "l": "Inspecting and Improving Models With AI3DLab"
+      },
+      {
+        "t": 202,
+        "l": "Generating Textures and Exploring PBR Materials"
+      },
+      {
+        "t": 227,
+        "l": "Final Thoughts and Tripo AI's New User Offer"
+      }
+    ],
+    "views": 1842,
+    "buzz": 59,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "12ea1400912399aaafe680bffe09f35cea478a0b72798a82c3bd240be56d04b1",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tripo AI",
+      "Agentic Canvas",
+      "Smart Mesh",
+      "AI3DLab"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "最強の画像生成AI「Nano Banana 3」の使い方を、おすすめプロンプト付きで徹底解説します。 Geminiアプリで実際に作りながら、うまくいくプロンプトの型を紹介。さらにChatGPTのGPT-image 2.6と同じお題を7つ作り比べました。顔の再現・一部だけ直す編集・色の指定はNano Banana 3、スライドの見た目と書体はGPT-image 2.6。私はこれからのメインをNano Banana 3にします。投影資料とプロンプト集は、すぐ下のリンクから受け取れます。 ※比較はAPIで各お題1回だけ生成し選別していない結果です（2026年12月9日時点）。料金はAPIが返したトークン数×公式単価で計算した参考値です。",
+    "evidenceIds": [
+      1,
+      2,
+      15
+    ],
+    "id": "gtTOeoMG-sA",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Nano Banana 3 jämförs med GPT-image 2.6 i praktiskt bildgenereringsarbete",
+    "sum": "Kanalen チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ beskriver Nano Banana 3 och visar hur modellen används i Gemini-appen med promptmallar. Kanalen jämför också Nano Banana 3 med GPT-image 2.6 i sju bilduppgifter och framhåller olika styrkor för ansiktsåtergivning, riktade redigeringar, färgangivelser, bildspel och typsnitt.",
+    "full": "Kanalen チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ presenterar Nano Banana 3 som en ny bildgenereringsmodell och fokuserar på praktisk användning i Gemini-appen. Beskrivningen anger att genomgången innehåller rekommenderade promptar och en promptstruktur som kan användas när bilder skapas direkt i appen.\n\nDet centrala arbetsflödet är en jämförelse mellan Nano Banana 3 och GPT-image 2.6. Kanalen uppger att samma sju uppgifter skapades i båda systemen: resefoton, infografik, affischer, Instagram-bilder, bildspel, färgangivelser och klistermärken. Enligt kanalens slutsats är Nano Banana 3 särskilt starkt för ansiktsåtergivning, redigering av en avgränsad del av en bild och precisa färgangivelser, medan GPT-image 2.6 föredras för bildspels visuella uttryck och typsnitt.\n\nKanalen säger att den framöver kommer att använda Nano Banana 3 som sitt huvudsakliga verktyg. Det är dock kanalens egen bedömning, inte resultatet av ett oberoende test. Beskrivningen betonar dessutom att jämförelsen genomfördes via API, med en enda generering per uppgift och utan att resultaten valdes ut efteråt. Uppgifterna om kostnad beskrivs som referensvärden beräknade från antalet returnerade token multiplicerat med den officiella enhetskostnaden.",
+    "deep": "Beskrivningen anger att genomgången även tar upp sex nya funktioner i Nano Banana 3, var modellen kan användas och API-prissättning, men den specificerar inte vilka de sex funktionerna är. Den nämner också en praktisk demonstration i Gemini-appen samt två rekommenderade promptar, utan att återge deras exakta innehåll.\n\nFör arbetsflöden där ansikten, lokala ändringar eller färger är viktigast rekommenderar kanalen Nano Banana 3, medan GPT-image 2.6 enligt samma jämförelse passar bättre när fokus ligger på utformningen av bildspel och typsnitt. Dessa slutsatser ska läsas med hänsyn till testets begränsning: varje uppgift genererades bara en gång och resultaten selekterades inte i efterhand. Videons uppladdningsdatum är 9 december 2026 och ska inte tolkas som modellens lanseringsdatum.",
+    "en": {
+      "ttl": "Nano Banana 3 compared with GPT-image 2.6 in practical image-generation workflows",
+      "sum": "The channel チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ explains how Nano Banana 3 is used in the Gemini app with prompt templates. It also compares Nano Banana 3 with GPT-image 2.6 across seven image tasks and highlights different strengths for facial reproduction, targeted edits, color specifications, slides and typography.",
+      "full": "The channel チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ presents Nano Banana 3 as a new image-generation model and focuses on practical use in the Gemini app. The description says the video includes recommended prompts and a prompt structure for creating images directly in the app.\n\nThe central workflow is a comparison between Nano Banana 3 and GPT-image 2.6. The channel says it created the same seven tasks in both systems: travel photos, infographics, posters, Instagram images, slides, color specifications and stickers. According to the channel’s conclusion, Nano Banana 3 is particularly strong for facial reproduction, editing a selected part of an image and specifying colors, while GPT-image 2.6 is preferred for the visual appearance and typography of slides.\n\nThe channel says it will use Nano Banana 3 as its main tool going forward. This is the channel’s own assessment, not the result of an independent test. The description also states that the comparison used the API, with one generation per task and no selection of results afterward. The cost figures are described as reference values calculated from returned token counts multiplied by the official unit price.",
+      "deep": "The description says the video also covers six new features in Nano Banana 3, where the model can be used and API pricing, but it does not specify the six features. It also mentions a practical demonstration in the Gemini app and two recommended prompts without reproducing their exact contents.\n\nFor workflows where faces, localized edits or colors matter most, the channel recommends Nano Banana 3, while GPT-image 2.6 is considered better in this comparison when slide design and typography are the priority. These conclusions should be viewed in light of the test’s limitation: each task was generated only once and the results were not selected afterward. The video was uploaded on December 9, 2026; that date should not be interpreted as the model’s release date."
+    },
+    "cat": "foto",
+    "date": "2026-12-09T23:09:33Z",
+    "meta": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=gtTOeoMG-sA",
+    "img": "https://i.ytimg.com/vi/gtTOeoMG-sA/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "オープニング｜Nano Banana 3が公開　GPT-image 2.6とも比較"
+      },
+      {
+        "t": 68,
+        "l": "本編スタート｜まず実物から（Nano Banana 3とGPT-image 2.6）"
+      },
+      {
+        "t": 139,
+        "l": "Nano Banana 3とは｜6つの新機能・使える場所・APIの料金"
+      },
+      {
+        "t": 243,
+        "l": "使い方とプロンプト｜Geminiアプリで実演・うまくいく型・おすすめ2つ"
+      },
+      {
+        "t": 420,
+        "l": "GPT-image 2.6と比較｜旅行写真・図解・ポスター・インスタ・スライド・色指定・ステッカー"
+      },
+      {
+        "t": 549,
+        "l": "結論と使い分け｜気をつけること・まとめ"
+      },
+      {
+        "t": 655,
+        "l": "特典の受け取り方と告知（デジライズのご案内）"
+      }
+    ],
+    "views": 1619,
+    "buzz": 59,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "a05a7e45a5b0b2b55f846ee47de519cf1a840ea41c36e774b42b721b70a53a87",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Nano Banana 3 tested: realism, text, editing, layers and restrictions. Google just released Nano Banana 3. I ran it through my full test suite on",
+    "evidenceIds": [
+      1,
+      6,
+      9
+    ],
+    "id": "XzWHbeyDPZ0",
+    "tag": "mdl",
+    "lab": "Teknik",
+    "ico": "⚙️",
+    "ttl": "AI Samson testar Nano Banana 3 med realism, text, redigering och lager",
+    "sum": "AI Samson beskriver ett omfattande test av Nano Banana 3 med fokus på realism, text, bildredigering, lager, transparens och begränsningar. Verktyget jämförs även med GPT Image 2.6 och Nano Banana Pro.",
+    "full": "AI Samson beskriver Nano Banana 3 som en ny bildgenereringsmodell från Google och presenterar ett testupplägg som omfattar realism, text, redigering, lager och transparens. Kanalen uppger att modellen testades mot en rad olika uppgifter och därefter jämfördes sida vid sida med GPT Image 2.6 och Nano Banana Pro.\n\nEtt centralt användningsområde i genomgången är att dela upp en bild i lager. Beskrivningen anger också tester av varumärkesstyrning med exakta hexkoder, SVG och text, samt hur modellen hanterar ljus, skuggor och logik från verkliga situationer. Det gör genomgången relevant för kreativa arbetsflöden där samma bild behöver kunna justeras eller anpassas i flera steg.\n\nAI Samson testar dessutom praktiska användningsfall och hänvisar till en fullständig testsvit med tillhörande promptar. Genomgången innehåller även restriktionstester för att undersöka vad Nano Banana 3 gör och inte gör. Beskrivningen ger dock inga detaljerade resultat för de enskilda testerna, så påståendena här återger testets upplägg och fokus snarare än oberoende slutsatser om modellens prestanda.\n\nI videons senare delar behandlas Nano Banana 3 i Claude och ett kostnadsfritt alternativ. Dessa delar nämns som en del av kanalens genomgång, men den tillgängliga beskrivningen specificerar inte hur integrationen fungerar eller vilket alternativ som avses.",
+    "deep": "De namngivna testområdena är realism, text, redigering, lager och transparens. Kapitelrubrikerna preciserar ytterligare tester av bildlager, exakta hexkoder för varumärkesfärger, SVG, text, ljus, skuggor och verklighetslogik. AI Samson uppger också att restriktionstester användes för att kartlägga vilka bilder modellen accepterar eller avvisar.\n\nJämförelsen omfattar GPT Image 2.6 och Nano Banana Pro. Källbeskrivningen anger inte några poäng, mätvärden eller vinnare från benchmarkdelen och innehåller inte heller ett lanseringsdatum utöver videons publiceringsdatum. ElevenLabs-inslaget är sponsrat och handlar om en Professional Voice Clone samt en AI-avatar; det är därför inte en del av artikelns huvudämne.",
+    "en": {
+      "ttl": "AI Samson tests Nano Banana 3 for realism, text, editing and layers",
+      "sum": "AI Samson describes an extensive test of Nano Banana 3 focused on realism, text, image editing, layers, transparency and restrictions. The model is also compared with GPT Image 2.6 and Nano Banana Pro.",
+      "full": "AI Samson describes Nano Banana 3 as a new image-generation model from Google and presents a test setup covering realism, text, editing, layers and transparency. The channel says the model was tested across a range of tasks and then compared side by side with GPT Image 2.6 and Nano Banana Pro.\n\nA central use case in the review is splitting an image into layers. The description also lists tests of brand control using exact hex codes, SVG and text, as well as the model’s handling of light, shadows and real-world logic. These areas are relevant to creative workflows in which an image needs to be adjusted or adapted across multiple stages.\n\nAI Samson also tests practical use cases and refers to a complete test suite with accompanying prompts. The review includes restriction tests intended to examine what Nano Banana 3 will and will not generate. However, the supplied description does not provide detailed results for the individual tests, so these claims describe the test scope and focus rather than independent conclusions about the model’s performance.\n\nThe later sections cover Nano Banana 3 inside Claude and a free alternative. These topics are mentioned as part of the channel’s review, but the available description does not specify how the integration works or which alternative is meant.",
+      "deep": "The named test areas are realism, text, editing, layers and transparency. The chapter titles further specify tests of image layers, exact hex codes for brand colors, SVG, text, light, shadows and real-world logic. AI Samson also says restriction tests were used to map which images the model accepts or rejects.\n\nThe comparison includes GPT Image 2.6 and Nano Banana Pro. The source description gives no scores, measurements or winner from the benchmark section, and it does not provide a release date apart from the video’s publication date. The ElevenLabs segment is sponsored and concerns a Professional Voice Clone and an AI avatar; it is therefore not part of the article’s main subject."
+    },
+    "cat": "tech",
+    "date": "2026-12-09T21:10:14Z",
+    "meta": "AI Samson · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=XzWHbeyDPZ0",
+    "img": "https://i.ytimg.com/vi/XzWHbeyDPZ0/hqdefault.jpg",
+    "plat": "ChatGPT Images 2.6",
+    "platformIds": [
+      "chatgpt-images-2-0"
+    ],
+    "chans": [
+      "AI Samson"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Nano Banana 3 is here"
+      },
+      {
+        "t": 27,
+        "l": "Split any image into layers"
+      },
+      {
+        "t": 60,
+        "l": "Brand control with exact hex codes"
+      },
+      {
+        "t": 132,
+        "l": "SVG and text"
+      },
+      {
+        "t": 181,
+        "l": "Light and shadows"
+      },
+      {
+        "t": 298,
+        "l": "Real-world logic"
+      },
+      {
+        "t": 431,
+        "l": "Use cases"
+      },
+      {
+        "t": 566,
+        "l": "Benchmarks"
+      },
+      {
+        "t": 603,
+        "l": "Where to use Nano Banana 3"
+      },
+      {
+        "t": 934,
+        "l": "Sponsor: ElevenLabs"
+      },
+      {
+        "t": 979,
+        "l": "Full testing suite"
+      },
+      {
+        "t": 1383,
+        "l": "Restrictions"
+      },
+      {
+        "t": 1493,
+        "l": "Nano Banana 3 inside Claude"
+      },
+      {
+        "t": 1516,
+        "l": "Free alternative"
+      }
+    ],
+    "views": 10101,
+    "buzz": 68,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "f118fa0194c0c9e795fd9fee470e8a97a44d6708f256428cd0577ee8d0deaa93",
+    "trusted": true,
+    "sourceId": "aisamsonreal",
+    "newPlatforms": [
+      "Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google has officially launched Nano Banana 3, its latest AI image generation and editing model, bringing powerful new capabilities for creators, designers and AI enthusiasts.",
+    "evidenceIds": [
+      1,
+      2,
+      5
+    ],
+    "id": "JaDmk5VOYJs",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Google Nano Banana 3 lanseras med AI-redigering på objektnivå och lagerseparation",
+    "sum": "Kanalen Uncreative beskriver Google Nano Banana 3 som en ny modell för AI-bildgenerering och bildredigering, med objektnivåredigering, transparenta bakgrunder, bildlager, konsekventa karaktärer och förbättrad textåtergivning.",
+    "full": "Enligt YouTube-kanalen Uncreative har Google lanserat Nano Banana 3, en AI-modell för bildgenerering och bildredigering. Kanalens beskrivning riktar in sig på användning för kreatörer, designers och andra som arbetar med visuellt innehåll.\n\nDen centrala nyheten är ett redigeringsflöde med mer detaljerad kontroll över enskilda bildobjekt. Beskrivningen nämner precis objektnivåredigering, vilket enligt kanalen kompletteras av stöd för att skapa bilder med transparenta bakgrunder och separera en bild i olika lager.\n\nNano Banana 3 uppges också förbättra konsekvensen hos återkommande karaktärer. Det kan enligt kanalens angivna användningsområden vara relevant för innehållsskapare som behöver behålla samma visuella figur i flera bilder. Därutöver lyfts förbättrad text- och typografiåtergivning fram, tillsammans med anpassade stilar och varumärkeskonsekvens.\n\nKanalen nämner även högkvalitativ bildgenerering och uppskalning. Källan ger däremot inga mätvärden, jämförelser, prisuppgifter eller oberoende testresultat, och videons publiceringsdatum ska inte tolkas som modellens lanseringsdatum.",
+    "deep": "Uncreative beskriver Nano Banana 3 som Googles senaste AI-modell för både generering och redigering, snarare än som ett verktyg för enbart text-till-bild. De funktioner som uttryckligen anges är avancerad bildgenerering, precis redigering av objekt, transparenta bakgrunder, separering av bildlager, förbättrad karaktärskonsekvens samt bättre text- och typografiåtergivning.\n\nBeskrivningen pekar dessutom ut anpassade stilar och konsekvent visuell varumärkesprofil som användningsområden. Den nämner grafiska designers, innehållsskapare och digitala marknadsförare, men specificerar inte vilka arbetsflöden, filformat eller tekniska begränsningar som gäller. Inga påståenden om prestanda, tillgänglighet eller överlägsenhet gentemot andra modeller kan beläggas i det levererade materialet.",
+    "en": {
+      "ttl": "Google Nano Banana 3 launches with object-level AI editing and layer separation",
+      "sum": "The channel Uncreative describes Google Nano Banana 3 as a new AI image-generation and editing model with object-level editing, transparent backgrounds, image layers, consistent characters and improved text rendering.",
+      "full": "According to the YouTube channel Uncreative, Google has launched Nano Banana 3, an AI model for image generation and image editing. The channel’s description presents it as a tool for creators, designers and others working with visual content.\n\nThe main development is a workflow with more detailed control over individual image objects. The description specifically mentions precise object-level editing, alongside transparent-background generation and the ability to separate an image into layers.\n\nNano Banana 3 is also said to improve consistency for recurring characters. Based on the use cases listed by the channel, this could matter to creators who need the same visual character across multiple images. The description also highlights improved text and typography rendering, custom styles and brand consistency.\n\nThe channel additionally mentions high-quality image generation and upscaling. However, the source provides no measurements, comparisons, pricing or independent test results, and the video’s upload date should not be treated as the model’s release date.",
+      "deep": "Uncreative presents Nano Banana 3 as Google’s latest model for both generation and editing, rather than solely as a text-to-image tool. The explicitly listed features are advanced image generation, precise object editing, transparent backgrounds, image-layer separation, improved character consistency and better text and typography rendering.\n\nThe description also identifies custom styles and consistent visual branding as use cases. It mentions graphic designers, content creators and digital marketers, but does not specify workflows, file formats or technical limitations. The supplied material does not support claims about performance, availability or superiority over other models."
+    },
+    "cat": "foto",
+    "date": "2026-12-09T20:02:54Z",
+    "meta": "Uncreative · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=JaDmk5VOYJs",
+    "img": "https://i.ytimg.com/vi/JaDmk5VOYJs/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Uncreative"
+    ],
+    "parts": [],
+    "views": 259,
+    "buzz": 49,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "b6fda662e62bec5b63026860d7da56e51b6b8d45108dfd6d775676b5ce59cdb9",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Tencent Hunyuan has released Hy3D PolyGen 3.0, a new AI-powered topology generation model designed to produce optimized low-poly 3D meshes from images or existing high-poly",
+    "evidenceIds": [
+      2,
+      5,
+      35
+    ],
+    "id": "yAQSJuwJL4Y",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tencent Hy3D PolyGen 3.0 automatiserar AI-retopologi för produktionsklara 3D-meshar",
+    "sum": "ABV | AI, Technology & Creativity beskriver Tencent Hy3D PolyGen 3.0 som en AI-modell för att skapa optimerade low-poly-meshar från bilder eller befintliga high-poly-modeller. Modellen erbjuder bland annat quad-baserad topologi, konfigurerbar polygonbudget och separering av objekt i logiska komponenter.",
+    "full": "Tencent Hy3D PolyGen 3.0 riktar in sig på ett problem som uppstår efter att en AI har skapat en 3D-modell: geometrin kan vara tät, oregelbunden och svår att redigera, texturera, animera eller använda i en spelmotor. Enligt kanalen är modellen utformad för AI-baserad retopologi, där den ursprungliga formen och utseendet försöker bevaras samtidigt som polygonstrukturen byggs om.\n\nModellen kan enligt beskrivningen skapa low-poly-meshar direkt från bilder eller retopologisera befintliga high-poly-modeller. Bland funktionerna finns 4K-geometrisk precision, en konfigurerbar polygonbudget från 100 till 60 000 ytor, native quad-baserad topologi, förbättrat edge flow och automatisk separering av objekt i logiska komponenter. Generering kan ske på så lite som 15 sekunder, och tjänsten har stöd för Cloud API och MCP-integration.\n\nTencent erbjuder två varianter. PolyGen 3.0 Flash är avsedd för snabb prototypframtagning och för att testa flera tillgångsvariationer, med en angiven genereringstid på så lite som 15 sekunder. PolyGen 3.0 Pro har den fullständiga annonserade 4K-precisionen, stöd för upp till 60 000 polygonala ytor och är avsedd för mer detaljerade produktionstillgångar. Den angivna genereringstiden för Pro är ungefär 30 sekunder. Tencent rekommenderar enligt kanalen Flash under konceptutforskning och flaggskeppsmodellen när en tillgång ska förberedas för produktion.\n\nAnvändningsområden som nämns är arbetsflöden i Blender och Autodesk Maya, tillgångsskapande för Unreal Engine och Unity, spelmiljöer, karaktärs- och creature-modellering, virtuell produktion, AI-filmskapande, optimering av fotogrammetri samt AR- och VR-upplevelser. Den centrala förändringen är enligt kanalen steget från visuellt imponerande AI-objekt till geometri som kan ingå i faktiska produktionsflöden.",
+    "deep": "Enligt kanalens beskrivning har den rumsliga precisionen ökat från 1024 till 4096 nivåer per axel jämfört med föregående generation. Den maximala polygonmängden har ökat från 20 000 till 60 000, samtidigt som antalet tillgängliga rumsliga vertexpositioner uppges vara 64 gånger större. Förbättringarna ska även ge bättre bevarande av små geometriska detaljer, bättre topologi kring komplexa strukturer och mer tillförlitlig automatisk komponentseparering.\n\nI fem publicerade jämförelseexempel från Tencent ökade den genomsnittliga andelen fyrhörniga ytor enligt beskrivningen från 58,7 till 88,6 procent. En högre andel quads kan underlätta efterföljande arbetsmoment som UV-unwrapping, texturmappning, riggning, skelettanimation, meshredigering, optimering för spelmotorer och skapande av olika detaljnivåer.\n\nBeskrivningen innehåller samtidigt en tydlig begränsning: automatisk retopologi garanterar inte nödvändigtvis en mesh som är redo för animation. Komplexa karaktärer och områden som påverkas av deformation kan fortfarande behöva manuell bearbetning och professionell validering. Artikeln bygger på uppgifter som återges av ABV | AI, Technology & Creativity och är inte en självständig testning av modellen.",
+    "en": {
+      "ttl": "Tencent Hy3D PolyGen 3.0 automates AI retopology for production-ready 3D meshes",
+      "sum": "ABV | AI, Technology & Creativity describes Tencent Hy3D PolyGen 3.0 as an AI model for creating optimized low-poly meshes from images or existing high-poly models. The model offers quad-based topology, a configurable polygon budget and automatic separation of objects into logical components.",
+      "full": "Tencent Hy3D PolyGen 3.0 targets a problem that appears after an AI has generated a 3D model: the geometry can be dense, irregular and difficult to edit, texture, animate or use in a game engine. According to the channel, the model is designed for AI-based retopology, attempting to preserve the original shape and appearance while rebuilding the polygon structure.\n\nThe model can, according to the description, create low-poly meshes directly from images or retopologize existing high-poly models. Its features include 4K geometric precision, a configurable polygon budget from 100 to 60,000 faces, native quad-based topology, improved edge flow and automatic separation of objects into logical components. Generation can take as little as 15 seconds, and the service supports Cloud API and MCP integration.\n\nTencent offers two variants. PolyGen 3.0 Flash is intended for rapid prototyping and testing multiple asset variations, with a stated generation time of as little as 15 seconds. PolyGen 3.0 Pro provides the full advertised 4K precision, supports up to 60,000 polygonal faces and is intended for more detailed production assets. Its stated generation time is approximately 30 seconds. According to the channel, Tencent recommends Flash during concept exploration and the flagship model when preparing an asset for production.\n\nMentioned use cases include Blender and Autodesk Maya workflows, asset creation for Unreal Engine and Unity, game environments, character and creature modeling, virtual production, AI filmmaking, photogrammetry optimization and AR and VR experiences. The central change, according to the channel, is the move from visually impressive AI objects to geometry that can participate in actual production workflows.",
+      "deep": "According to the channel’s description, spatial precision increased from 1,024 to 4,096 levels per axis compared with the previous generation. The maximum polygon count increased from 20,000 to 60,000, while the number of available spatial vertex positions is described as 64 times greater. The improvements are also said to provide better preservation of small geometric details, better topology around complex structures and improved automatic component separation.\n\nIn five published comparison examples from Tencent, the average proportion of quadrilateral faces reportedly increased from 58.7% to 88.6%. A higher proportion of quads can support subsequent tasks such as UV unwrapping, texture mapping, rigging, skeletal animation, mesh editing, game-engine optimization and creation of different levels of detail.\n\nThe description also includes a clear limitation: automated retopology does not necessarily guarantee animation-ready topology. Complex characters and deformation-sensitive areas may still require manual refinement and professional validation. This article is based on information presented by ABV | AI, Technology & Creativity and is not an independent test of the model."
+    },
+    "cat": "3d",
+    "date": "2026-12-09T17:15:39Z",
+    "meta": "ABV | AI, Technology & Creativity · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=yAQSJuwJL4Y",
+    "img": "https://i.ytimg.com/vi/yAQSJuwJL4Y/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "ABV | AI, Technology & Creativity"
+    ],
+    "parts": [],
+    "views": 33,
+    "buzz": 38,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "268573c334353e5ddcaa0502923d916b9f8f43e47a67a7b2544e74b4961d9efe",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tencent Hy3D PolyGen 3.0",
+      "PolyGen 3.0 Pro",
+      "PolyGen 3.0 Flash"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google has launched Nano Banana 3, bringing powerful new capabilities to AI image generation and editing! ✅ Precision Editing — Change specific objects without altering",
+    "evidenceIds": [
+      2,
+      4,
+      9
+    ],
+    "id": "N4s0ZpfMRRk",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Nano Banana 3 introducerar precisionsredigering och redigerbara lager",
+    "sum": "Maaran Labs beskriver Nano Banana 3 som en ny AI-modell för bildgenerering och bildredigering, med precisionsredigering, redigerbara lager, konsekventa karaktärer och utvecklarstöd via Gemini API och Google AI Studio. Vissa funktioner och upplösningar beror på vilken Google-produkt eller vilket API som används.",
+    "full": "Google har enligt kanalen Maaran Labs lanserat Nano Banana 3, med fokus på mer kontrollerad AI-bildredigering snarare än enbart text-till-bild-generering. Kanalens beskrivning lyfter fram precisionsredigering, där specifika objekt kan ändras utan att hela bilden påverkas. Det kan ge innehållsskapare, designers och marknadsförare ett mer avgränsat arbetsflöde för ändringar i befintliga bilder.\n\nEn annan central funktion är redigerbara lager. Maaran Labs uppger att bilder kan delas upp i bakgrund, objekt och textlager. Beskrivningen nämner också stöd för konsekventa karaktärer, så att igenkännbara karaktärer och produkter kan behålla sitt utseende genom flera redigeringar.\n\nFör mer professionell kontroll anges stöd för HEX-färger, teckensnitt, transparenta bakgrunder och frilagda objekt. Kanalen nämner dessutom uppskalning till 8K för högupplösta bilder avsedda för professionell användning. Exempel på användningsområden som tas upp är YouTube-miniatyrer, produktbilder, marknadsföringsmaterial och designarbetsflöden.\n\nNano Banana 3 beskrivs även som en plattform för utvecklare. Enligt Maaran Labs kan AI-bildredigeringsappar byggas med Gemini API och Google AI Studio. Det innebär att funktionerna inte bara presenteras som ett fristående kreativt verktyg, utan också som komponenter som kan integreras i egna applikationer.\n\nBeskrivningen innehåller samtidigt en viktig begränsning: vissa redigeringsfunktioner och upplösningar beror på vilken Google-produkt eller vilket API som används. Uppgifterna kommer från Maaran Labs videobeskrivning; någon självständig testning av funktionerna redovisas inte.",
+    "deep": "Maaran Labs placerar Nano Banana 3 i en utveckling där AI-bildverktyg går från enkla text-till-bild-kommandon mot mer strukturerad redigering. De angivna lagren för bakgrund, objekt och text antyder ett arbetsflöde där olika bilddelar kan hanteras separat, medan precisionsredigeringen enligt beskrivningen ska begränsa ändringar till utvalda objekt.\n\nKanalens funktionslista omfattar också bibehållen igenkänning av karaktärer och produkter mellan redigeringar. För grafisk produktion nämns HEX-färger, teckensnitt, transparenta bakgrunder och objektutskärningar. Den påstådda 8K-uppskalningen kopplas till högupplösta visuella produktioner, men beskrivningen anger inte att alla funktioner är tillgängliga i alla versioner eller gränssnitt.\n\nPå utvecklarsidan anges Gemini API och Google AI Studio som integrationsvägar för att bygga bildredigeringsapplikationer. Beskrivningen specificerar inte API-priser, åtkomstvillkor, tekniska gränser eller en separat produktversion för dessa funktioner. Den anger inte heller något lanseringsdatum utöver videons publiceringsdatum.",
+    "en": {
+      "ttl": "Nano Banana 3 introduces precision editing and editable layers",
+      "sum": "Maaran Labs describes Nano Banana 3 as a new AI model for image generation and editing, with precision editing, editable layers, consistent characters, and developer support through the Gemini API and Google AI Studio. Some features and resolutions depend on the Google product or API used.",
+      "full": "According to the channel Maaran Labs, Google has launched Nano Banana 3 with a focus on more controlled AI image editing rather than text-to-image generation alone. The description highlights precision editing, allowing specific objects to be changed without affecting the entire image. This could provide creators, designers, and marketers with a more targeted workflow for modifying existing images.\n\nAnother central feature is editable layers. Maaran Labs says images can be separated into background, object, and text layers. The description also mentions consistent characters, allowing recognizable characters and products to retain their appearance across multiple edits.\n\nFor more professional control, the channel lists support for HEX colors, fonts, transparent backgrounds, and object cutouts. It also mentions upscaling to 8K for high-resolution images intended for professional use. The stated use cases include YouTube thumbnails, product photography, marketing creatives, and design workflows.\n\nNano Banana 3 is also presented as a developer platform. According to Maaran Labs, AI image-editing applications can be built with the Gemini API and Google AI Studio. This positions the capabilities not only as a standalone creative tool, but also as components that can be integrated into custom applications.\n\nThe description includes an important limitation: some editing features and resolutions depend on the Google product or API being used. The claims come from Maaran Labs’ video description; no independent testing of the capabilities is reported.",
+      "deep": "Maaran Labs places Nano Banana 3 within a shift from simple text-to-image commands toward more structured AI editing. The stated layers for backgrounds, objects, and text suggest a workflow in which different image components can be handled separately, while the described precision editing is intended to limit changes to selected objects.\n\nThe channel’s feature list also includes maintaining recognizable characters and products across edits. For graphic production, it mentions HEX colors, fonts, transparent backgrounds, and object cutouts. The claimed 8K upscaling is linked to high-resolution visual production, but the description does not state that every feature is available in every version or interface.\n\nOn the developer side, the description identifies the Gemini API and Google AI Studio as integration routes for building image-editing applications. It does not specify API pricing, access conditions, technical limits, or a separate product version for these capabilities. It also does not provide a release date beyond the video’s publication date."
+    },
+    "cat": "foto",
+    "date": "2026-12-09T17:05:13Z",
+    "meta": "Maaran Labs · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=N4s0ZpfMRRk",
+    "img": "https://i.ytimg.com/vi/N4s0ZpfMRRk/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Maaran Labs"
+    ],
+    "parts": [],
+    "views": 11,
+    "buzz": 33,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "b3825f6b56e850d35eab0e982c10cae416d8ac6e219b4435195adcd526bea2f4",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "This whole intro was filmed in my apartment. The film set, Pisa in a storm, the extra camera angles and the watch swap were all",
+    "evidenceIds": [
+      2,
+      6,
+      8
+    ],
+    "id": "_5810CwwMfg",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Matt Penny visar ett AI-arbetsflöde för filmskapande från lägenheten",
+    "sum": "Kanalen Matt Penny | Applied AI beskriver hur en filmisk introsekvens skapades med AI, från manus och storyboard till klippning, läppsynk och nya kameravinklar. Arbetsflödet kopplar Higgsfield till Claude och omfattar även korrigeringar, ljud och musik.",
+    "full": "Matt Penny | Applied AI beskriver ett AI-baserat filmskaparflöde där hela introsekvensen spelades in i kanalens lägenhet, medan miljöer, bildvinklar och andra visuella förändringar skapades med AI. Enligt beskrivningen förvandlades inspelningen bland annat till ett stormigt Pisa, fick extra kameravinklar och innehöll ett klockbyte. Även redigeringen gjordes med AI.\n\nVideon går igenom arbetsprocessen från början till slut: val av verktyg, storyboard, bildgenerering, korrigeringar och kostnad. Ett centralt inslag är hur Higgsfield kopplas till Claude, samt hur Claude används för att skriva manus och skapa ett första klippförslag. Beskrivningen lyfter också planering av varje bildruta innan några krediter används.\n\nArbetsflödet omfattar vidare AI-läppsynk mot skaparen Matt Pennys verkliga röst, korrigering av bilder som inte fungerar och ändringar av plats, tid på dygnet och väder i en enda tagning. Kanalen beskriver dessutom hur nya kameravinklar kan tas fram från en enda tagning.\n\nLjudproduktionen ingår också i processen. Videon tar upp hur AI lägger till ljudeffekter och skapar musik, innan den avslutas med en genomgång av hur mycket tid och pengar arbetet tog samt vilket Higgsfield-abonnemang som passar olika behov. Beskrivningen anger inte exakta kostnader, tidsåtgång eller tekniska prestandamått.",
+    "deep": "Det mest konkreta AI-arbetsflödet i beskrivningen är kedjan från manus till färdig sekvens: Claude används för manusarbete och ett grovt klipp, varje bild planeras före generering och materialet bearbetas därefter genom korrigeringar, läppsynk, miljöförändringar och nya bildvinklar. Det ger en bild av ett sammanhängande produktionsflöde snarare än en uppräkning av fristående verktyg.\n\nKanalens exempel omfattar flera typer av förändringar i samma projekt: en verklig inspelningsplats ersätts av en AI-skapad miljö, väder och tid på dygnet ändras, ett föremål byts ut och ytterligare kameravinklar skapas från befintligt material. Beskrivningen säger dock inte exakt vilka modeller eller tekniska metoder som används för varje moment.\n\nHiggsfield nämns som sponsor och som en del av arbetsflödet, men den uppgivna rabatten och abonnemangsvalen är inte i sig redaktionella resultat. Matt Penny | Applied AI beskriver processen och kostnaden; källan anger inte att kanalen har genomfört ett oberoende test eller lämnar verifierade jämförelser mellan olika plattformar.",
+    "en": {
+      "ttl": "Matt Penny shows an AI filmmaking workflow from an apartment",
+      "sum": "The channel Matt Penny | Applied AI describes an AI-based filmmaking process covering scriptwriting, storyboarding, editing, lip-sync and new camera angles. The workflow connects Higgsfield to Claude and also includes visual fixes, sound effects and music.",
+      "full": "Matt Penny | Applied AI describes an AI filmmaking workflow in which the entire intro sequence was filmed in the channel's apartment, while environments, camera angles and other visual changes were created with AI. According to the description, the footage was transformed into stormy Pisa, given extra camera angles and used for a watch swap. The edit was also completed with AI.\n\nThe video covers the process from start to finish: tool selection, storyboarding, generations, fixes and cost. A central part is connecting Higgsfield to Claude, as well as using Claude to write the script and create a rough cut. The description also highlights planning every shot before spending any credits.\n\nThe workflow additionally includes AI lip-sync matched to the creator's real voice, fixes for shots that do not look right, and changes to location, time of day and weather in one take. The channel also describes generating new camera angles from a single take.\n\nSound production is part of the process as well. The video covers how AI adds sound effects and creates music, then concludes with a discussion of the time and money required and which Higgsfield plan to choose. The description does not provide exact costs, production times or technical performance measurements.",
+      "deep": "The most concrete AI workflow in the description is the chain from script to finished sequence: Claude is used for script work and a rough cut, each shot is planned before generation, and the material is then processed through fixes, lip-sync, environmental changes and new camera angles. This presents an integrated production workflow rather than a list of unrelated tools.\n\nThe channel's example includes several types of changes in one project: a real filming location is replaced with an AI-created environment, weather and time of day are changed, an object is swapped and additional camera angles are created from existing footage. The description does not specify which models or technical methods are used for each step.\n\nHiggsfield is mentioned as a sponsor and as part of the workflow, but the advertised discount and plan recommendations are not independent editorial findings. Matt Penny | Applied AI describes the process and cost; the source does not claim that the channel conducted an independent test or provide verified comparisons between platforms."
+    },
+    "cat": "film",
+    "date": "2026-12-09T16:56:33Z",
+    "meta": "Matt Penny | Applied AI · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=_5810CwwMfg",
+    "img": "https://i.ytimg.com/vi/_5810CwwMfg/hqdefault.jpg",
+    "plat": "Higgsfield",
+    "platformIds": [
+      "higgsfield"
+    ],
+    "chans": [
+      "Matt Penny | Applied AI"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "How did I make this intro without leaving my apartment?"
+      },
+      {
+        "t": 28,
+        "l": "What tools do you need to make an AI film?"
+      },
+      {
+        "t": 111,
+        "l": "How do you connect Higgsfield to Claude?"
+      },
+      {
+        "t": 158,
+        "l": "How should you write the script?"
+      },
+      {
+        "t": 199,
+        "l": "How does Claude make the rough cut for you?"
+      },
+      {
+        "t": 247,
+        "l": "How do you plan every shot before spending a single credit?"
+      },
+      {
+        "t": 458,
+        "l": "How does AI lip-sync the shots to your real voice?"
+      },
+      {
+        "t": 529,
+        "l": "What do you do when a shot doesn't look right?"
+      },
+      {
+        "t": 605,
+        "l": "How do you change the location, time of day and weather in one take?"
+      },
+      {
+        "t": 661,
+        "l": "How do you get new camera angles from one take?"
+      },
+      {
+        "t": 732,
+        "l": "How does AI add the sound effects?"
+      },
+      {
+        "t": 840,
+        "l": "How does AI make the music?"
+      },
+      {
+        "t": 953,
+        "l": "How much time and money did it take?"
+      },
+      {
+        "t": 1014,
+        "l": "Which Higgsfield plan should you get?"
+      }
+    ],
+    "views": 376,
+    "buzz": 51,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "3d29d1ae3e09d13a279c83444cab1859f9168dc05ce322604883c25eb5fa22ac",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Turn one line of idea into three shot prompts with a four-part template and an AI assistant, then check the draft as the director. 1:38",
+    "evidenceIds": [
+      1,
+      7,
+      8
+    ],
+    "id": "VVnwleJYr80",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "Så skriver du AI-videoprompter för tre filmklipp",
+    "sum": "The Bearded AI Guy visar en metod där en enda idé omvandlas till tre AI-videoprompter med hjälp av en fyrdelad mall och en AI-assistent. Skaparen betonar samtidigt att utkastet måste granskas som av en regissör.",
+    "full": "The Bearded AI Guy presenterar lektion 1.1 i kursen Learn AI Filmmaking, där fokus ligger på att omvandla en enda textrad till tre sammanhängande bildprompter för en kort AI-film. Metoden börjar med en enkel idé, exempelvis att någon upptäcker något, och delar sedan upp den i tre filmklipp.\n\nKärnan är en fyrdelad promptmall som används för att strukturera varje klipp. En AI-assistent kan skriva ett första utkast till prompterna, men enligt kanalens upplägg är det skaparen som måste läsa och bedöma texten som regissör. Lektionen framställer alltså AI-assistenten som ett stöd i förarbetet, inte som en ersättning för kreativ eller berättarmässig kontroll.\n\nArbetsflödet är avsett för korta projekt. Lektionen ingår i ett kursmoment där målet är att färdigställa en film på 15–20 sekunder som kan publiceras och sparas. Som exempel nämns No Quarter, med ett segel, en utkik och en svart flagga. Till lektionen hör även promptmallar och en fil med prompter för tre klipp.",
+    "deep": "Kanalens beskrivning anger en tydlig ordning: skriv först en rad med idén, dela därefter upp idén i tre klipp, använd den fyrdelade mallen och låt sedan AI-assistenten formulera ett utkast. Det sista steget är en manuell genomläsning där skaparen granskar materialet som regissör innan de egna prompterna skrivs.\n\nBeskrivningen uppger också att de visade utkasten till prompter kommer från Claude Sonnet och är oredigerade. Exemplet No Quarter skapades med Runway Gen-4.5, medan öppningsbilden gjordes med GPT Image. Dessa uppgifter beskriver hur lektionens exempel producerades; de utgör inte ett oberoende test av verktygen. Kursmaterialet omfattar filerna prompt-templates.txt och three-shot-prompts.txt samt undertexter. Lektionen är en del av en kostnadsfri kurs och kompletterar boken AI Filmmaking från BPB Publications.",
+    "en": {
+      "ttl": "How to Write AI Video Prompts for Three Film Shots",
+      "sum": "The Bearded AI Guy presents a method for turning one idea into three AI video prompts with a four-part template and an AI assistant. The creator also stresses that the draft must be reviewed like a director.",
+      "full": "The Bearded AI Guy presents lesson 1.1 of Learn AI Filmmaking, focusing on turning a single line of text into three connected prompts for a short AI film. The method starts with a simple idea, such as someone noticing something, and then divides it into three shots.\n\nThe core is a four-part prompt template used to structure each shot. An AI assistant can produce a first draft, but the channel says the creator must read and assess the prompts as a director. AI is therefore presented as support during pre-production, not as a replacement for creative or storytelling control.\n\nThe workflow is designed for short projects. The lesson is part of a course module whose goal is to complete a 15–20 second film that can be posted and kept. The example is No Quarter, featuring a sail, a lookout and a black flag. The lesson also includes prompt templates and a three-shot prompt file.",
+      "deep": "The publisher description gives a specific sequence: write one line containing the idea, split it into three shots, apply the four-part template and ask an AI assistant to draft the prompts. The final step is a manual review in which the creator evaluates the material as a director before writing their own prompts.\n\nThe description also states that the displayed draft prompts come from Claude Sonnet and are unedited. No Quarter was made with Runway Gen-4.5, while its opening still was made with GPT Image. These details describe the production of the lesson’s example and are not an independent test of the tools. The course materials include prompt-templates.txt, three-shot-prompts.txt and captions. The lesson is part of a free course and accompanies the book AI Filmmaking from BPB Publications."
+    },
+    "cat": "film",
+    "date": "2026-12-09T16:00:08Z",
+    "meta": "The Bearded AI Guy · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=VVnwleJYr80",
+    "img": "https://i.ytimg.com/vi/VVnwleJYr80/hqdefault.jpg",
+    "plat": "Runway Gen-4.5",
+    "platformIds": [
+      "runway-gen-4-5"
+    ],
+    "chans": [
+      "The Bearded AI Guy"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Three shots from one line of text"
+      },
+      {
+        "t": 38,
+        "l": "Write one line: someone notices"
+      },
+      {
+        "t": 70,
+        "l": "Split the line into three shots"
+      },
+      {
+        "t": 98,
+        "l": "The four-part prompt template"
+      },
+      {
+        "t": 144,
+        "l": "Let your assistant draft the prompts"
+      },
+      {
+        "t": 159,
+        "l": "Read the draft as the director"
+      },
+      {
+        "t": 210,
+        "l": "Now write yours"
+      }
+    ],
+    "views": 6,
+    "buzz": 30,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "967f905f0d85b7f43d0e85e2075b6f35ffe2986ec42942f9b34154bc03825577",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Claude Sonnet",
+      "GPT Image"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Claude, Gemini and ChatGPT can all make motion graphics from a prompt now, so I ran the same five challenges through each one to see",
+    "evidenceIds": [
+      4,
+      5,
+      8
+    ],
+    "id": "5ZipC9Qd5Ns",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "AI-drivna rörlig grafik i kod: Claude, Gemini och ChatGPT ställs mot varandra",
+    "sum": "Futurepedia jämför Claude, Gemini och ChatGPT i fem utmaningar för rörlig grafik. Alla resultat skapas helt i kod från en enda prompt, med tester som omfattar 3D-animation, synkronisering mot voiceover, kartanimation, musikvideo och styrning av Blender.",
+    "full": "Futurepedia har genomfört en jämförelse av Claude, Gemini och ChatGPT för AI-baserad rörlig grafik. Enligt kanalen kan alla tre systemen nu skapa motion graphics från en prompt, och jämförelsen riktar sig till personer som vill göra animerade videor med AI.\n\nTestet består av fem utmaningar. De omfattar att återskapa en Tesla Roadster i 3D, animera till en voiceover, skapa en kartanimation, göra en musikvideo från en vag prompt och styra Blender. Futurepedia uppger att varje resultat skapades helt i kod från en enda prompt.\n\nKanalen använde Opus 5.5 och Fable i Claude Code, Gemini 4 Neon i Antigravity samt GPT 6.2 Astra i Codex. Videon visar resultaten och hur lång tid varje försök tog. Futurepedia inkluderar även en tio timmar lång körning med Claudes Ultra Code-inställning, vilket gör uthållighet och arbetsflöde till en del av jämförelsen.\n\nBeskrivningen anger inte vilket system som vinner eller hur resultaten bedöms i detalj. Den stöder därför en rapport om jämförelsens upplägg och användningsområden, men inte säkra slutsatser om överlägsen kvalitet eller prestanda.",
+    "deep": "Jämförelsen fokuserar på ett kodbaserat arbetsflöde snarare än traditionell manuell animering. De fem scenarierna prövar olika delar av produktionen: 3D-rekonstruktion, ljudstyrd animering, geografisk visualisering, kreativ videoproduktion från en vag instruktion och kontroll av Blender.\n\nFuturepedia nämner separata miljöer och modellnamn för varje deltagare: Opus 5.5 och Fable i Claude Code, Gemini 4 Neon i Antigravity samt GPT 6.2 Astra i Codex. Beskrivningen säger också att tidsåtgången redovisas för varje resultat, medan den längre tio timmar långa Claude-körningen använder Ultra Code. Inga resultatpoäng, kvalitetsmått eller exakta tidsvärden anges i källmaterialet.",
+    "en": {
+      "ttl": "AI-driven motion graphics in code: Claude, Gemini and ChatGPT face off",
+      "sum": "Futurepedia compares Claude, Gemini and ChatGPT across five motion-graphics challenges. According to the channel, every result is created entirely in code from a single prompt, covering 3D animation, voiceover-driven animation, map animation, a music video and Blender control.",
+      "full": "Futurepedia has compared Claude, Gemini and ChatGPT for AI-based motion graphics. According to the channel, all three systems can now create motion graphics from a prompt, with the comparison aimed at people who want to make animated videos with AI.\n\nThe test contains five challenges: recreating a Tesla Roadster in 3D, animating to a voiceover, creating a map animation, making a music video from a vague prompt and controlling Blender. Futurepedia says every result was created entirely in code from a single prompt.\n\nThe channel used Opus 5.5 and Fable in Claude Code, Gemini 4 Neon in Antigravity, and GPT 6.2 Astra in Codex. The video shows each result and how long it took. Futurepedia also includes a ten-hour run with Claude’s Ultra Code setting, making endurance and workflow part of the comparison.\n\nThe description does not identify a winner or explain a detailed evaluation method. It therefore supports reporting on the comparison’s structure and use cases, but not firm conclusions about superior quality or performance.",
+      "deep": "The comparison focuses on a code-based workflow rather than conventional manual animation. Its five scenarios test different parts of production: 3D reconstruction, audio-driven animation, geographic visualization, creative video generation from a vague instruction and Blender control.\n\nFuturepedia names separate environments and model names for each participant: Opus 5.5 and Fable in Claude Code, Gemini 4 Neon in Antigravity, and GPT 6.2 Astra in Codex. The description also says that the runtime for each result is shown, while the longer ten-hour Claude run uses Ultra Code. No scores, quality metrics or exact runtimes are provided in the source material."
+    },
+    "cat": "film",
+    "date": "2026-12-09T15:04:38Z",
+    "meta": "Futurepedia · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
+    "img": "https://i.ytimg.com/vi/5ZipC9Qd5Ns/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Futurepedia"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Intro"
+      },
+      {
+        "t": 37,
+        "l": "Challenge 1: Recreating the Tesla Roadster in 3D"
+      },
+      {
+        "t": 409,
+        "l": "Challenge 2: Animating to a voiceover"
+      },
+      {
+        "t": 682,
+        "l": "Challenge 3: Map animation"
+      },
+      {
+        "t": 811,
+        "l": "Challenge 4: Music video from a vague prompt"
+      },
+      {
+        "t": 1005,
+        "l": "Challenge 5: Controlling Blender"
+      },
+      {
+        "t": 1215,
+        "l": "Summarizing the Results"
+      }
+    ],
+    "views": 25000,
+    "buzz": 73,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "9767540fa00b746e02f4d8cfd3e250912fa9ac3e11effb017d426da1c5427b1c",
+    "trusted": true,
+    "sourceId": "futurepedia_io",
+    "newPlatforms": [
+      "Claude",
+      "Gemini",
+      "ChatGPT",
+      "Opus 5.5",
+      "Fable",
+      "Claude Code",
+      "Gemini 4 Neon",
+      "Antigravity",
+      "GPT 6.2 Astra",
+      "Codex",
+      "Ultra Code"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "Discover what HappyWan AI video generation can create! 🤯 In this video, we showcase three creative AI-generated video examples, exploring realistic character animation, dynamic fire",
     "evidenceIds": [
       1,
@@ -435,6 +1246,50 @@
     "sourceId": null,
     "newPlatforms": [
       "HappyWan"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Anyone who has worked with AI generated 3D models knows the problem. The preview looks great, then you rotate the model and the surface is",
+    "evidenceIds": [
+      2,
+      3,
+      5
+    ],
+    "id": "FoYPs-3Ge7c",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tencent Hunyuan 3D 3.6 sätts på prov för bild- och textbaserad 3D-generering",
+    "sum": "Beckett Ai granskar Tencent Hunyuan 3D 3.6 genom tester med en Hulk-bild, en båtbjild och en textbeskrivning utan referensbild. Genomgången fokuserar på geometri, detaljer, material och hur resultaten kan användas i AI-stödda 3D-arbetsflöden.",
+    "full": "Beckett Ai undersöker om Tencent Hunyuan 3D 3.6 förbättrar ett vanligt problem med AI-genererade 3D-modeller: att en modell kan se bra ut i förhandsvisningen men få ojämna ytor, otydliga detaljer och ett lerliknande intryck när den roteras. Videon är upplagd som en praktisk granskning av modellens förmåga att skapa 3D-innehåll från både bilder och text.\n\nGenomgången omfattar tre tester med olika krav. Den första utgår från en bild av Hulk, där modellen behöver hantera muskeldefinition, trasiga kläder och varierande ytor. Det andra använder en bild av en båt, vilket ställer krav på hårda kanter och långa, raka linjer. Det tredje testet använder endast en textbeskrivning utan referensbild och visar vad Tencent Hunyuan 3D 3.6 kan skapa från ord.\n\nBeckett Ai visar även hur sidan kan växlas till engelska och redovisar inställningar som användes i arbetsflödet, däribland 2 miljoner polygoner och texturgenerering. En viktig del av kontrollen är att granska modellens form under texturerna, i stället för att enbart bedöma det färdiga ytutseendet.\n\nEnligt kanalens beskrivning bedöms resultaten utifrån geometri, detaljnivå och material. AI-genererade tillgångar kan fortfarande behöva efterarbete beroende på projektet, men ett bättre utgångsläge kan spara tid för 3D-konstnärer, spelutvecklare och digitala kreatörer som utforskar AI-stödda 3D-arbetsflöden.",
+    "deep": "Videon fokuserar på Tencent Hunyuan 3D 3.6 som en generativ AI-modell för att skapa 3D-modeller från bildreferenser och text. Testupplägget är varierat: Hulk-bilden pressar modellen på organiska former och ytdetaljer, båten på precision i hårda kanter och raka linjer, och texttestet på förmågan att skapa en modell utan visuell referens.\n\nBeskrivningen anger att arbetsflödet omfattar texturgenerering och en inställning på 2 miljoner polygoner. Den betonar också vikten av att kontrollera själva geometrin innan texturerna maskerar eventuella problem. Någon oberoende verifiering eller separat testning utanför Beckett Ais genomgång anges inte, och beskrivningen innehåller inga specifika resultatmått eller påståenden om att efterarbete kan undvikas.",
+    "en": {
+      "ttl": "Tencent Hunyuan 3D 3.6 tested for image- and text-based 3D generation",
+      "sum": "Beckett Ai reviews Tencent Hunyuan 3D 3.6 through tests using a Hulk image, a boat image and a text description without a reference image. The review focuses on geometry, detail, materials and potential uses in AI-assisted 3D workflows.",
+      "full": "Beckett Ai examines whether Tencent Hunyuan 3D 3.6 improves a common problem with AI-generated 3D models: a model may look good in the preview but develop lumpy surfaces, mushy details and a clay-like appearance when rotated. The video presents a practical review of the model’s ability to create 3D content from both images and text.\n\nThe review includes three tests with different requirements. The first uses an image of Hulk, requiring the model to handle muscle definition, torn clothing and varied surfaces. The second uses an image of a boat, testing hard edges and long, straight lines. The third uses only a text description with no reference image, showing what Tencent Hunyuan 3D 3.6 can create from words alone.\n\nBeckett Ai also shows how to switch the page to English and reports the workflow settings, including 2 million polygons and texture generation. An important part of the inspection is checking the model’s shape beneath the textures rather than judging only the finished surface appearance.\n\nAccording to the channel’s description, the results are assessed for geometry, detail and materials. AI-generated assets may still require cleanup depending on the project, but a stronger starting point can save time for 3D artists, game developers and digital creators exploring AI-assisted 3D workflows.",
+      "deep": "The video focuses on Tencent Hunyuan 3D 3.6 as a generative AI model for creating 3D models from image references and text. The test design is varied: the Hulk image stresses organic forms and surface detail, the boat stresses precision in hard edges and straight lines, and the text test evaluates generation without a visual reference.\n\nThe description states that the workflow includes texture generation and a 2-million-polygon setting. It also emphasizes checking the actual geometry before textures conceal potential problems. No independent verification or testing outside Beckett Ai’s review is given, and the description provides no specific performance metrics or claim that cleanup can be avoided."
+    },
+    "cat": "3d",
+    "date": "2026-12-09T04:34:40Z",
+    "meta": "Beckett Ai · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=FoYPs-3Ge7c",
+    "img": "https://i.ytimg.com/vi/FoYPs-3Ge7c/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Beckett Ai"
+    ],
+    "parts": [],
+    "views": 13702,
+    "buzz": 70,
+    "sourceCheckedAt": "2026-12-10T05:02:03.593Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "92e99c0ffe48f6a8c57f20481901b65d7ba4cb440004ec632e2f48872cc878d9",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tencent Hunyuan 3D 3.6"
     ]
   },
   {

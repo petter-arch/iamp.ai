@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-09T14:50:23.352Z",
+  "startedAt": "2026-12-10T05:02:03.593Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
+      "checkedAt": "2026-12-10T05:02:03.593Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-09T14:50:23.352Z",
-      "found": 8
+      "checkedAt": "2026-12-10T05:02:03.593Z",
+      "found": 6
     }
   },
   "apiCalls": 19,
-  "cacheHits": 139,
+  "cacheHits": 130,
   "rssChannels": 35,
   "selection": {
     "fetched": 157,
-    "relevant": 41,
-    "supported": 31
+    "relevant": 40,
+    "supported": 29
   },
   "rejected": [
     {
@@ -48,14 +48,6 @@
       "evidenceIds": [
         13,
         14
-      ]
-    },
-    {
-      "video": "BWpsNrkt6Z4",
-      "title": "I've never seen a drone do this...",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1
       ]
     },
     {
@@ -104,15 +96,6 @@
       ]
     },
     {
-      "video": "ZJREzslloDw",
-      "title": "3D Model Generation Is Getting Crazy - Hi3D Is The Best Model Generator Out There?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        3
-      ]
-    },
-    {
       "video": "rp32mtux5gk",
       "title": "En İyi Yapay Zeka 3D Model Dokulandırma Aracı Hangisi? Meshy 7'yi Test Ettim!",
       "stage": "classification-evidence",
@@ -123,11 +106,42 @@
       ]
     },
     {
-      "video": "NVYCAabqYTI",
-      "title": "Tripo H3.5 Game Ready 3D Character Workflow",
+      "video": "rqKz6v3yoqU",
+      "title": "Google Nano Banana 3: Edit AI Images in Layers (and How It Ranks vs OpenAI)",
       "stage": "classification-evidence",
       "evidenceIds": [
-        1
+        1,
+        2
+      ]
+    },
+    {
+      "video": "D-xmmpC0WkA",
+      "title": "Nano Banana 3 GRATIS: Cómo Crear y Editar Imágenes con IA en Gemini",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        8,
+        11
+      ]
+    },
+    {
+      "video": "2UNfFiecp_s",
+      "title": "45 secondi di CINEMA con un solo prompt! Nuovo modello ASSURDO",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "video": "xu70KSIA3ak",
+      "title": "Hi3D 맥스 요금제 리뷰 + 1크레딧으로 사용가능한 플래시 모드 도전기!",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        2,
+        4,
+        19
       ]
     },
     {
@@ -136,49 +150,54 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "M8XyFRofMaQ",
+      "title": "Google Releases Nano Banana 3 Image Model with Layer Editing",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "8RqiUoFA-dM",
+      "title": "Introducing Nano Banana 3 🍌 – Google's New AI Image Model #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "kbeal03hIDk",
       "title": "HI 3Dは分割もスケール変更もOKなオールインワンな3D GENだった。",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "9cAkSBXcPUk",
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "15T6rgxjqlY",
-      "title": "🤯 सिर्फ 1 क्लिक में बनाएं शानदार AI फोटो! | AI Image Creation #ytshorts #short",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "1dH5CbxgVik",
-      "title": "🔥 AI Image Create कैसे करें? 😍 | New Trending AI Photo Editing 2026 | #Shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "r7la6t59MWo",
-      "title": "First Look at HappyWan | Runway",
+      "video": "Bf2pAcn394M",
+      "title": "Sneaky AI Breakthroughs Everybody Missed",
       "stage": "article-evidence",
       "evidenceIds": [
+        1,
         2,
-        6,
-        8
+        21,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
       ]
     }
   ],
-  "accepted": 11,
-  "completedAt": "2026-12-09T14:51:37.037Z",
+  "accepted": 13,
+  "completedAt": "2026-12-10T05:03:47.171Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 19,
     "blockedBy": null,
     "day": {
-      "requests": 35,
-      "reservedMicrousd": 422394
+      "requests": 19,
+      "reservedMicrousd": 242281
     },
     "month": {
-      "requests": 167,
-      "reservedMicrousd": 2056700
+      "requests": 186,
+      "reservedMicrousd": 2298981
     },
     "limits": {
       "dayMicrousd": 500000,
