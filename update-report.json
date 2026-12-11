@@ -1,49 +1,44 @@
 {
-  "startedAt": "2026-12-11T07:07:06.238Z",
+  "startedAt": "2026-12-11T18:08:43.050Z",
   "mode": "news",
-  "errors": [
-    {
-      "video": "o7as22stg8A",
-      "message": "Unknown platform ID"
-    }
-  ],
+  "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "checkedAt": "2026-12-11T18:08:43.050Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-11T07:07:06.238Z",
-      "found": 8
+      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "found": 6
     }
   },
-  "apiCalls": 15,
-  "cacheHits": 133,
+  "apiCalls": 20,
+  "cacheHits": 124,
   "rssChannels": 35,
   "selection": {
-    "fetched": 155,
-    "relevant": 36,
-    "supported": 25
+    "fetched": 151,
+    "relevant": 38,
+    "supported": 27
   },
   "rejected": [
     {
@@ -92,35 +87,6 @@
       ]
     },
     {
-      "video": "2UNfFiecp_s",
-      "title": "45 secondi di CINEMA con un solo prompt! Nuovo modello ASSURDO",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        4,
-        5,
-        7
-      ]
-    },
-    {
-      "video": "WkAfQdOk-aQ",
-      "title": "Seed Audio 1.5: AI makes the sound for your video 🔊 #shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
-    },
-    {
-      "video": "zUy3kxWoMZo",
-      "title": "Nano Banana 3 Launched in Google Gemini! 6 New Features (Photoshop Khatam?) #shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        8,
-        11
-      ]
-    },
-    {
       "video": "6AOFMX-vEK4",
       "title": "ByteDance Seed Audio 1.5 Does Voice, SFX & Music in One 6-Minute Pass! #Shorts",
       "stage": "classification-evidence",
@@ -138,13 +104,40 @@
       ]
     },
     {
-      "video": "cpHLlBXzISg",
-      "title": "Unreal Canvas - How to Generate a Game Environment in Unreal Engine 5.9",
+      "video": "WkAfQdOk-aQ",
+      "title": "Seed Audio 1.5: AI makes the sound for your video 🔊 #shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
         1,
+        2
+      ]
+    },
+    {
+      "video": "9F8JBZJqrfA",
+      "title": "Google Nano Banana 3 Explained | New AI Image Editing Features vs GPT Image | Simplilearn",
+      "stage": "classification-evidence",
+      "evidenceIds": [
         6,
-        9
+        9,
+        11
+      ]
+    },
+    {
+      "video": "ICcBU4Of7h0",
+      "title": "Ideogram 4.6 Dev in ComfyUI – Nano Banana 3 Killer? | Image Generation & Editing",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        5,
+        12
+      ]
+    },
+    {
+      "video": "FBtm_tTtq2Y",
+      "title": "Epic Games brings AI asset generation into Unreal Engine 5.9 | Creative AI News",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1
       ]
     },
     {
@@ -153,24 +146,34 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "-8RY8ww1D1E",
-      "title": "Tripo AI: Turn a Prompt or Photo Into a 3D Model #AI",
+      "video": "W34n64LITxo",
+      "title": "Google Just Changed AI Image Editing Forever",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "vKHfm3UYzY0",
+      "title": "Google Nano Banana 3 Tutorial 🍌 | How to Access & Create AI Images #NanoBanana3 #GoogleFlow",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "0sHrfn7OEYc",
+      "title": "Free 3D model generation | Tripo 3d ai",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 11,
-  "completedAt": "2026-12-11T07:08:38.133Z",
+  "accepted": 15,
+  "completedAt": "2026-12-11T18:10:10.647Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 15,
+    "runRequests": 20,
     "blockedBy": null,
     "day": {
-      "requests": 15,
-      "reservedMicrousd": 185355
+      "requests": 35,
+      "reservedMicrousd": 429190
     },
     "month": {
-      "requests": 220,
-      "reservedMicrousd": 2716159
+      "requests": 240,
+      "reservedMicrousd": 2959994
     },
     "limits": {
       "dayMicrousd": 500000,
