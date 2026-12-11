@@ -1,6 +1,473 @@
 [
   {
     "editorialStatus": "approved",
+    "aiEvidence": "Ideogram 4.6 dev review & tutorial. How to use Ideogram 4.6 in ComfyUI. Free offline image generator & editor. Thanks to our sponsor Abacus AI.",
+    "evidenceIds": [
+      1,
+      10,
+      13
+    ],
+    "id": "UceVAUQfJmU",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Ideogram 4.6 dev granskas som lokal bildgenerator och redigerare i ComfyUI",
+    "sum": "Kanalen AI Search beskriver Ideogram 4.6 dev som en kostnadsfri, lokal bildgenerator och redigerare för ComfyUI, med fokus på text-till-bild, bildredigering, flera referensbilder och användning med lägre VRAM.",
+    "full": "AI Search granskar Ideogram 4.6 dev som en lokal bildgenerator och bildredigerare för ComfyUI. Enligt kanalens beskrivning handlar videon om hur modellen används offline, hur den installeras och hur modellerna laddas ned för ett lokalt arbetsflöde.\n\nGenomgången omfattar flera AI-bildfunktioner. Kapitlen nämner ett kunskapstest, jämförelse mellan Ideogram 4.6 och Krea 2 samt tester av bildredigering. Därefter går videon igenom text-till-bild, bildredigering och arbete med flera referensbilder.\n\nBeskrivningen lyfter även stöd för 4K och preciserad redigering i videons titel, men ger inga ytterligare detaljer om upplösning, kvalitetsnivå eller hur resultaten har bedömts. AI Search nämner dessutom ett arbetsflöde för lägre VRAM, vilket gör lokal körning till en central del av presentationen.\n\nFör installationen hänvisar kanalen till Ideogram 4.6 för ComfyUI och till GGUF-modeller på Hugging Face. Artikeln bygger på kanalens beskrivning och är inte en självständig testning av Ideogram 4.6 dev.",
+    "deep": "Kanalens kapitelstruktur visar att genomgången rör hela det lokala arbetsflödet: först Ideogram 4.6 dev och ett kunskapstest, därefter jämförelse med Krea 2 och bildredigeringstester. Installationsdelen följs av instruktioner för att ladda ned modeller, text-till-bild, bildredigering och användning av flera referenser. Ett separat avsnitt behandlar körning med lägre VRAM.\n\nDe angivna resurserna omfattar en ComfyUI-version av Ideogram 4.6 på Hugging Face samt GGUF-filer. Beskrivningen nämner också ChatLLM via en sponsorslänk, men sponsorinslaget är inte en del av artikelns huvudsakliga AI-utveckling eller arbetsflöde.",
+    "en": {
+      "ttl": "Ideogram 4.6 dev reviewed as a local image generator and editor in ComfyUI",
+      "sum": "AI Search describes Ideogram 4.6 dev as a free, local image generator and editor for ComfyUI, focusing on text-to-image, image editing, multiple reference images and use with lower VRAM.",
+      "full": "AI Search reviews Ideogram 4.6 dev as a local image generator and image editor for ComfyUI. According to the channel’s description, the video covers offline use, installation and downloading models for a local workflow.\n\nThe presentation covers several AI image features. Its chapters mention a knowledge test, a comparison between Ideogram 4.6 and Krea 2, and image-editing tests. The video then covers text-to-image generation, image editing and working with multiple reference images.\n\nThe title also highlights 4K and precise editing, but the description provides no further details about resolution, quality levels or how the results were evaluated. AI Search also mentions a workflow for lower VRAM, making local execution a central part of the presentation.\n\nFor installation, the channel links to Ideogram 4.6 for ComfyUI and to GGUF models on Hugging Face. This article is based on the channel’s description and is not an independent test of Ideogram 4.6 dev.",
+      "deep": "The channel’s chapter structure shows that the presentation covers the full local workflow: Ideogram 4.6 dev and a knowledge test, followed by a comparison with Krea 2 and image-editing tests. The installation section is followed by model downloads, text-to-image generation, image editing and multiple-reference use. A separate section addresses operation with lower VRAM.\n\nThe listed resources include a ComfyUI version of Ideogram 4.6 on Hugging Face and GGUF files. The description also mentions ChatLLM through a sponsor link, but that sponsorship is not part of the article’s main AI development or workflow."
+    },
+    "cat": "foto",
+    "date": "2026-12-11T03:11:00Z",
+    "meta": "AI Search · 2026-12-11",
+    "url": "https://www.youtube.com/watch?v=UceVAUQfJmU",
+    "img": "https://i.ytimg.com/vi/UceVAUQfJmU/hqdefault.jpg",
+    "plat": "Ideogram 4.6",
+    "platformIds": [
+      "ideogram-v3"
+    ],
+    "chans": [
+      "AI Search"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Ideogram 4.6 dev"
+      },
+      {
+        "t": 100,
+        "l": "Knowledge test"
+      },
+      {
+        "t": 151,
+        "l": "Ideogram 4.6 vs Krea 2"
+      },
+      {
+        "t": 287,
+        "l": "Image editing tests"
+      },
+      {
+        "t": 410,
+        "l": "How to install"
+      },
+      {
+        "t": 454,
+        "l": "ChatLLM"
+      },
+      {
+        "t": 561,
+        "l": "Downloading the models"
+      },
+      {
+        "t": 704,
+        "l": "Text to image"
+      },
+      {
+        "t": 793,
+        "l": "Image edit"
+      },
+      {
+        "t": 895,
+        "l": "Multi reference"
+      },
+      {
+        "t": 992,
+        "l": "For lower vram"
+      }
+    ],
+    "views": 36754,
+    "buzz": 75,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "e1dabcf411d5f4f33d80888143f554d76b12c06e6d51ffa7c8b5b81edde95cc0",
+    "trusted": true,
+    "sourceId": "theaisearch",
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "1. Nano Banana 3 (Google, Dec 8, 2026) — Tap one object to edit it, split pictures into layers, transparent backgrounds, layered SVG output, upscaling",
+    "evidenceIds": [
+      2,
+      3,
+      4
+    ],
+    "id": "PWMknTsNRxg",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Tre nya AI-bildverktyg lyfts fram av AI Money Lab",
+    "sum": "AI Money Lab beskriver tre nya AI-bildverktyg: Nano Banana 3, Midjourney V9 och Ideogram 4.6 Dev. Verktygen uppges erbjuda objektredigering, lager, högre upplösning, förbättrade arbetsflöden och starkare textåtergivning, men priser och uppgifter bör kontrolleras eftersom de kan ändras.",
+    "full": "AI Money Lab presenterar tre nya AI-bildverktyg som enligt kanalens beskrivning lanserades under samma vecka: Nano Banana 3, Midjourney V9 och Ideogram 4.6 Dev. Fokus ligger på praktiska funktioner för bildskapande och redigering samt på vad verktygen kan kosta i olika användningsfall.\n\nNano Banana 3, som beskrivningen kopplar till Google och ett datum i december 2026, ska låta användaren redigera ett objekt genom att trycka på det. Verktyget uppges också kunna dela upp bilder i lager, skapa transparenta bakgrunder, exportera lager som SVG och skala upp bilder till 8K. Enligt AI Money Lab finns det i Gemini-appen, även i gratisplanen för användare från 18 år. På Geminis betalda API-nivå anges en ungefärlig kostnad på 0,0336 dollar för en standardbild i 1K och 0,3402 dollar för en bild i 8K.\n\nMidjourney V9 beskrivs som en version som flyttade hela Midjourney-communityn till V9 samtidigt och kom med en omgjord webbplats. AI Money Lab nämner ett tänkandeläge, en uppskalare till 4K, längre textbaserade instruktioner och förhandsvisningar som uppdateras medan användaren skriver. Den angivna Basic-planen kostar 10 dollar per månad.\n\nIdeogram 4.6 Dev beskrivs som en bildredigeringsmodell med 9,3 miljarder parametrar och öppna vikter. Enligt beskrivningen får företag med mindre än 1 miljon dollar i årsintäkt använda modellen kommersiellt utan kostnad. Ideogram uppges hävda att modellen ligger etta på en topplista för redigering i flera steg, före Nano Banana 3. AI Money Lab framhåller särskilt affischer och logotyper, där texten enligt kanalens beskrivning återges korrekt. Plus-planen anges kosta 20 dollar per månad.\n\nKanalen kopplar också verktygen till ett illustrativt tjänsteexempel: en produktbildsuppdatering för en lokal butik kan erbjudas för 49 dollar, medan själva bilden uppges kosta omkring tre cent. AI Money Lab betonar att 49 dollar är ett exempelpris och inte en garanterad inkomst. Priser och villkor kan ändras och bör kontrolleras innan de citeras. Beskrivningen anger dessutom att videons bilder är AI-genererade illustrationer snarare än riktiga skärminspelningar och att berättarrösten är AI-baserad text-till-tal.",
+    "deep": "Nano Banana 3 uppges vara tillgängligt i Gemini-appen och ha stöd för objektbaserad redigering, lagerindelning, transparenta bakgrunder, lagerbaserad SVG-export och 8K-uppskalning. Den angivna prisbilden omfattar Google AI Plus för 4,99 dollar per månad, Pro för 19,99 dollar och Ultra från 99,99 dollar. API-exemplet gäller ungefär 0,0336 dollar för standardbildgenerering i 1K och 0,3402 dollar i 8K.\n\nMidjourney V9:s beskrivna arbetsflöde kombinerar längre styckeinstruktioner med liveförhandsvisningar, vilket enligt AI Money Lab ska ge användaren återkoppling under tiden instruktionen skrivs. Kanalen nämner även ett tänkandeläge och 4K-uppskalning, men beskrivningen ger inga oberoende testresultat.\n\nIdeogram 4.6 Dev anges vara en modell med öppna vikter snarare än enbart en sluten tjänst. Den specifika kommersiella användningsregeln gäller enligt beskrivningen företag under gränsen 1 miljon dollar i årsintäkt. Påståendet om förstaplatsen på en topplista för redigering i flera steg tillskrivs Ideogram och presenteras inte som ett oberoende test. Källbeskrivningen listar dessutom externa pris- och modellkällor och varnar för att priser kan ändras.",
+    "en": {
+      "ttl": "AI Money Lab highlights three new AI image tools",
+      "sum": "AI Money Lab describes three new AI image tools: Nano Banana 3, Midjourney V9 and Ideogram 4.6 Dev. The tools are presented with object editing, layers, higher resolution, improved workflows and stronger text rendering, but prices and claims should be checked because they may change.",
+      "full": "AI Money Lab presents three AI image tools that the channel description says launched during the same week: Nano Banana 3, Midjourney V9 and Ideogram 4.6 Dev. The focus is on practical image creation and editing features, along with potential costs for different use cases.\n\nNano Banana 3, which the description associates with Google and a December 2026 date, is said to let users edit an object by tapping it. It is also described as supporting image layer separation, transparent backgrounds, layered SVG output and upscaling to 8K. According to AI Money Lab, it is available in the Gemini app, including the free plan for users aged 18 and over. On Gemini’s paid API tier, the description gives an approximate cost of $0.0336 for a standard 1K image and $0.3402 for an 8K image.\n\nMidjourney V9 is described as a version that moved the entire Midjourney community to V9 at once and introduced a redesigned website. AI Money Lab mentions a thinking mode, a 4K upscaler, longer paragraph prompts and live previews while users type. The listed Basic plan costs $10 per month.\n\nIdeogram 4.6 Dev is described as a 9.3-billion-parameter open-weight image editing model. The description says companies with less than $1 million in annual revenue can use it commercially for free. AI Money Lab says Ideogram claims the model ranks first on a multi-step editing leaderboard, ahead of Nano Banana 3. The channel highlights posters and logos, where the description says the text renders correctly. The Plus plan is listed at $20 per month.\n\nThe channel also connects the tools to an illustrative service example: a product-photo refresh for a local shop could be offered for $49, while the image itself is said to cost about three cents. AI Money Lab stresses that $49 is an example price, not guaranteed income. Prices and terms may change and should be checked before being quoted. The description also states that the video uses AI-generated illustrations rather than real screen recordings and that the narration is AI text-to-speech.",
+      "deep": "Nano Banana 3 is said to be available in the Gemini app and to support object-based editing, layer separation, transparent backgrounds, layered SVG export and 8K upscaling. The listed pricing includes Google AI Plus at $4.99 per month, Pro at $19.99 and Ultra from $99.99. The API example is approximately $0.0336 for standard 1K image generation and $0.3402 at 8K.\n\nThe described Midjourney V9 workflow combines longer paragraph prompts with live previews, which AI Money Lab presents as feedback while the prompt is being written. The channel also mentions thinking mode and 4K upscaling, but the description provides no independent test results.\n\nIdeogram 4.6 Dev is presented as an open-weight model rather than only a closed service. The specific commercial-use rule applies, according to the description, to companies below the $1 million annual-revenue threshold. The first-place leaderboard claim is attributed to Ideogram and is not presented as an independent test. The source description also lists external pricing and model sources and warns that prices can change."
+    },
+    "cat": "foto",
+    "date": "2026-12-11T02:27:27Z",
+    "meta": "AI Money Lab · 2026-12-11",
+    "url": "https://www.youtube.com/watch?v=PWMknTsNRxg",
+    "img": "https://i.ytimg.com/vi/PWMknTsNRxg/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "AI Money Lab"
+    ],
+    "parts": [],
+    "views": 45,
+    "buzz": 40,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "53703c3b7c572ce11324230590cd353dc281a6bba4b2a1f1e37f0fffd437bf27",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3",
+      "Midjourney V9",
+      "Ideogram 4.6 Dev"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google Nano Banana 3 has arrived with advanced AI image generation and photo editing features. Launched by Google DeepMind on December 8, 2026, the new",
+    "evidenceIds": [
+      4,
+      5
+    ],
+    "id": "JzOfU0tGHcI",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Google Nano Banana 3 lanseras med AI-redigering av enskilda objekt",
+    "sum": "Kanak News Digital beskriver Google Nano Banana 3 som en ny AI-modell för bildgenerering och fotoredigering. Den ska kunna redigera utvalda objekt samtidigt som resten av bilden förblir konsekvent, med lagerbaserad redigering, transparenta bakgrunder, noggrann kontroll över färg och typsnitt samt uppskaligering upp till 8K i arbetsflöden som stöds.",
+    "full": "Kanak News Digital rapporterar att Google Nano Banana 3 har lanserats som ett AI-verktyg för bildgenerering och fotoredigering. Enligt kanalens beskrivning ligger fokus på att göra riktade ändringar i bilder utan att påverka övriga delar av scenen. Användaren ska kunna välja specifika objekt och redigera dem samtidigt som bildens övriga innehåll hålls konsekvent.\n\nBeskrivningen lyfter fram lagerbaserad redigering som en central funktion. Den nämner också stöd för transparenta bakgrunder samt mer exakt kontroll över färger och typsnitt. För arbetsflöden där funktionen stöds anges dessutom förbättrad bildkvalitet och uppskaligering upp till 8K.\n\nKanak News Digital uppger att Nano Banana 3 rullas ut i flera Google-produkter, däribland Gemini-appen, Google Search och Google AI Studio. Beskrivningen nämner även integrationer med kreativa plattformar som Adobe och Figma, vilket placerar modellen i både Googles egna tjänster och externa arbetsflöden för innehållsskapande.\n\nBilder som skapas eller redigeras med modellen ska enligt kanalens uppgifter innehålla SynthID-vattenmärken och C2PA Content Credentials. Dessa anges som delar av modellens hantering av AI-genererat och AI-redigerat bildinnehåll. Kanak News Digital kopplar därför lanseringen till både praktisk fotoredigering och spårbarhet för det skapade materialet.",
+    "deep": "Kanak News Digital anger att Google DeepMind lanserade modellen den 8 december 2026. Den tillgängliga beskrivningen specificerar inte vilka funktioner som kräver vissa produkter eller abonnemang, men begränsar uttryckligen 8K-uppskalering till arbetsflöden som stöds. Den ger inte heller detaljer om tekniska modellmått, prissättning eller exakt utrullningstakt.\n\nDe konkreta användningsområden som stöds av beskrivningen är selektiv objektredigering, lagerbaserat arbete, friläggning eller användning av transparenta bakgrunder, justering av färger och typsnitt samt förbättring och uppskaligering av bilder. Integrationen med Gemini-appen, Google Search, Google AI Studio, Adobe och Figma anges som delar av utrullningen, men beskrivningen förklarar inte exakt hur respektive integration fungerar.",
+    "en": {
+      "ttl": "Google Nano Banana 3 launches with AI editing of individual objects",
+      "sum": "Kanak News Digital describes Google Nano Banana 3 as a new AI model for image generation and photo editing. It is said to edit selected objects while keeping the rest of an image consistent, with layer-based editing, transparent backgrounds, precise colour and font control, and upscaling up to 8K in supported workflows.",
+      "full": "Kanak News Digital reports that Google Nano Banana 3 has launched as an AI tool for image generation and photo editing. According to the channel’s description, its focus is on making targeted changes without affecting the rest of a scene. Users are said to be able to select specific objects and edit them while keeping the remaining image content consistent.\n\nThe description highlights layer-based editing as a central feature. It also mentions transparent backgrounds and more precise control over colour and fonts. For supported workflows, it additionally lists improved image quality and upscaling of up to 8K.\n\nKanak News Digital says Nano Banana 3 is rolling out across Google products including the Gemini app, Google Search and Google AI Studio. The description also mentions integrations with creative platforms such as Adobe and Figma, placing the model both in Google’s own services and in external content-creation workflows.\n\nImages created or edited with the model are said to carry SynthID watermarks and C2PA Content Credentials. The channel presents these as part of the model’s handling of AI-generated and AI-edited image content. Kanak News Digital therefore connects the launch to both practical photo editing and provenance for created material.",
+      "deep": "Kanak News Digital states that Google DeepMind launched the model on December 8, 2026. The available description does not specify which features require particular products or subscriptions, but it explicitly limits 8K upscaling to supported workflows. It also provides no technical model benchmarks, pricing information or precise rollout schedule.\n\nThe concrete use cases supported by the description are selective object editing, layer-based work, transparent-background handling, colour and font adjustments, and image enhancement and upscaling. The rollout across the Gemini app, Google Search, Google AI Studio, Adobe and Figma is mentioned, but the description does not explain exactly how each integration works."
+    },
+    "cat": "foto",
+    "date": "2026-12-11T01:30:14Z",
+    "meta": "Kanak News Digital · 2026-12-11",
+    "url": "https://www.youtube.com/watch?v=JzOfU0tGHcI",
+    "img": "https://i.ytimg.com/vi/JzOfU0tGHcI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Kanak News Digital"
+    ],
+    "parts": [],
+    "views": 2003,
+    "buzz": 60,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "ecfac6755c73f82a1bac266e1689081b9f1ed60489d9bc37a9b28709e341b212",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Google Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google DeepMind released Nano Banana 3 (gemini-nano-banana-3), turning AI image generation into a layered editing workflow with object isolation, automatic hidden-background fill, native alpha transparency,",
+    "evidenceIds": [
+      1,
+      4
+    ],
+    "id": "pIFgLQEyVeU",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Nano Banana 3 delar platta AI-bilder i redigerbara lager och SVG-filer",
+    "sum": "Kanalen How To AI beskriver Nano Banana 3 från Google DeepMind som ett bildarbetsflöde för lagerbaserad redigering, med objektisolering, automatisk fyllning av dolda bakgrunder, alfatransparens, färg- och typografikontroll, uppskalning till 8K samt redigerbar SVG-export via Gemini API.",
+    "full": "Enligt How To AI gör Nano Banana 3 AI-bilder mer redigerbara genom att dela upp platta bilder i separata lager. Arbetsflödet omfattar objektisolering och automatisk fyllning av bakgrunder som blir synliga när ett objekt flyttas eller tas bort. Det ger ett mer strukturerat sätt att bearbeta genererade bilder än att enbart skapa en färdig, sammanhängande bild.\n\nBeskrivningen lyfter också fram inbyggd alfatransparens, vilket kan användas när isolerade objekt ska placeras i andra kompositioner. Användaren kan dessutom styra färger med hexkoder och ange namngivna typsnitt. Dessa funktioner riktar sig mot produktioner där grafiska detaljer, text och objekt behöver kunna justeras efter den första bildgenereringen.\n\nNano Banana 3 uppges även kunna skala upp bilder till 8K och skapa redigerbara SVG-filer via Gemini API. Enligt kanalens beskrivning är arbetsflödet tillgängligt i Google AI Studio, ComfyUI, Adobe och Figma. Källan som anges av kanalen är Google DeepMinds publicering om Nano Banana 3, daterad den 8 december 2026.",
+    "deep": "Det centrala i beskrivningen är kombinationen av generering och efterföljande redigering. Objektisolering, dold bakgrundsfyllning och alfatransparens beskrivs som delar av samma lagerbaserade arbetsflöde. Det innebär enligt källmaterialet att användaren kan arbeta vidare med enskilda bildelement i stället för att behandla hela resultatet som en enda platt bild.\n\nKontrollen över hexkoder och namngivna typsnitt är särskilt relevant för visuella produktioner med definierade färger och typografiska krav. SVG-exporten via Gemini API anges som redigerbar, vilket placerar funktionen nära vektorbaserade designflöden. Beskrivningen anger dock inte hur funktionerna presterar i praktiken, vilka begränsningar som gäller eller vilka tillgänglighetsnivåer som stöds i de nämnda verktygen. Uppgifterna återges därför som påståenden från How To AI och den angivna Google DeepMind-källan, inte som ett oberoende test.",
+    "en": {
+      "ttl": "Nano Banana 3 splits flat AI images into editable layers and SVG files",
+      "sum": "How To AI describes Google DeepMind’s Nano Banana 3 as an image workflow for layer-based editing, with object isolation, automatic hidden-background fill, alpha transparency, color and typography controls, 8K upscaling, and editable SVG export through the Gemini API.",
+      "full": "According to How To AI, Nano Banana 3 makes AI-generated images more editable by separating flat images into individual layers. The workflow includes object isolation and automatic filling of backgrounds that become visible when an object is moved or removed. This provides a more structured way to process generated images than simply creating one finished composite.\n\nThe description also highlights native alpha transparency, which can be used when isolated objects need to be placed in other compositions. Users can control colors with hex codes and specify named fonts. These functions target productions where graphic details, text, and objects need adjustment after the initial image generation.\n\nNano Banana 3 is also said to upscale images to 8K and create editable SVG files through the Gemini API. The channel’s description says the workflow is available in Google AI Studio, ComfyUI, Adobe, and Figma. The source cited by the channel is Google DeepMind’s publication about Nano Banana 3, dated December 8, 2026.",
+      "deep": "The key point in the description is the combination of generation and subsequent editing. Object isolation, hidden-background filling, and alpha transparency are presented as parts of the same layer-based workflow. According to the supplied material, this allows users to work with individual visual elements rather than treating the result as one flat image.\n\nHex-code and named-font control are particularly relevant to visual productions with defined color and typography requirements. The editable SVG export through the Gemini API places the feature close to vector-based design workflows. However, the description does not state how the functions perform in practice, what limitations apply, or what level of availability is supported in the named tools. These details are therefore attributed to How To AI and its cited Google DeepMind source, not presented as an independent test."
+    },
+    "cat": "foto",
+    "date": "2026-12-10T23:00:12Z",
+    "meta": "How To AI · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=pIFgLQEyVeU",
+    "img": "https://i.ytimg.com/vi/pIFgLQEyVeU/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "How To AI"
+    ],
+    "parts": [],
+    "views": 1,
+    "buzz": 24,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "58bc01a944f29693a33ad1e3ed8f9af45c0164699289108fabbe9c943036d997",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Can HappyWan really take on Seedance 2.5? In this video, I’m testing HappyWan by creating a cinematic 45-second movie scene in ONE SHOT. I’ll walk",
+    "evidenceIds": [
+      1,
+      2,
+      7
+    ],
+    "id": "ChOB20ILnQI",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "HappyWan testas mot Seedance 2.5 för en AI-genererad filmscen på 45 sekunder",
+    "sum": "YouTube-kanalen Kelly Brainz AI beskriver ett test där HappyWan används för att skapa en filmisk scen på 45 sekunder i en enda körning. Videon fokuserar på arbetsflöde, promptar, inställningar och hur verktyget hanterar berättande, karaktärskontinuitet, kamerarörelser och scenövergångar.",
+    "full": "Kelly Brainz AI testar HappyWan i ett AI-videoprojekt med målet att skapa en filmisk filmscen på 45 sekunder i en enda körning. Enligt kanalens beskrivning jämförs resultatet med Seedance 2.5, men beskrivningen anger inte vilket verktyg som faktiskt presterar bäst.\n\nVideon är upplagd som ett praktiskt arbetsflöde. Kanalen säger att den går igenom den använda prompten och inställningarna, innan det färdiga resultatet visas. Det gör promptdesign och konfiguration till centrala delar av testet, snarare än enbart en presentation av ett färdigt AI-klipp.\n\nDet som särskilt ska bedömas är HappyWans förmåga att hantera filmiskt berättande, konsekventa karaktärer, kamerarörelser och övergångar mellan scener. Beskrivningen kallar projektet ett test av AI-baserad videogenerering och filmskapande, med en så kallad one-shot-metod för den 45 sekunder långa scenen.\n\nVideon är publicerad av Kelly Brainz AI den 10 december 2026. Det datumet är videons publiceringsdatum och ska inte tolkas som ett lanseringsdatum för HappyWan eller Seedance 2.5. Beskrivningen innehåller inte heller tillräckliga uppgifter för att fastställa produktversioner, tekniska begränsningar eller resultatets kvalitet oberoende av kanalens egen demonstration.",
+    "deep": "Kanalens upplägg omfattar tre tydligt angivna delar: skapandet av en 45 sekunder lång AI-filmscen med HappyWan, genomgång av prompten och arbetsflödet samt en jämförelse mellan HappyWan och Seedance 2.5. Den slutliga utvärderingen sägs omfatta det färdiga resultatet och hur väl den filmiska videogenereringen fungerar.\n\nDe konkreta användningsfallen som stöds av beskrivningen är att skapa filmiska scener, experimentera med AI-baserat filmskapande och använda text-till-video för en sammanhängande scen. Kelly Brainz AI framställer innehållet som ett experiment och en handledning; uppgifterna ska därför förstås som kanalens testupplägg, inte som ett oberoende test eller en verifierad jämförelse mellan plattformarna.",
+    "en": {
+      "ttl": "HappyWan tested against Seedance 2.5 for a 45-second AI-generated movie scene",
+      "sum": "The YouTube channel Kelly Brainz AI describes a test in which HappyWan is used to create a 45-second cinematic scene in a single run. The video focuses on the workflow, prompts, settings, and how the tool handles storytelling, character consistency, camera movements, and scene transitions.",
+      "full": "Kelly Brainz AI tests HappyWan in an AI video project aiming to create a 45-second cinematic movie scene in a single run. According to the channel’s description, the result is compared with Seedance 2.5, but the description does not state which tool performs better.\n\nThe video is presented as a practical workflow. The channel says it covers the prompt and settings used before showing the final result. This makes prompt design and configuration central parts of the test rather than merely presenting a finished AI clip.\n\nThe specific capabilities under review are HappyWan’s handling of cinematic storytelling, character consistency, camera movements, and transitions between scenes. The description frames the project as a test of AI video generation and filmmaking using a one-shot approach for the 45-second scene.\n\nThe video was uploaded by Kelly Brainz AI on December 10, 2026. That is the video’s upload date and should not be interpreted as a release date for HappyWan or Seedance 2.5. The description also does not provide enough information to establish product versions, technical limitations, or the quality of the result independently of the channel’s demonstration.",
+      "deep": "The channel’s format includes three clearly stated elements: creating a 45-second AI movie scene with HappyWan, explaining the prompt and workflow, and comparing HappyWan with Seedance 2.5. The final evaluation is described as covering the completed result and how well the cinematic video generation works.\n\nThe supported use cases are creating cinematic scenes, experimenting with AI filmmaking, and using text-to-video for a coherent scene. Kelly Brainz AI presents the content as an experiment and tutorial; the claims should therefore be understood as the channel’s test setup, not as an independent test or verified comparison between the platforms."
+    },
+    "cat": "film",
+    "date": "2026-12-10T22:58:10Z",
+    "meta": "Kelly Brainz AI · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=ChOB20ILnQI",
+    "img": "https://i.ytimg.com/vi/ChOB20ILnQI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Kelly Brainz AI"
+    ],
+    "parts": [],
+    "views": 12,
+    "buzz": 33,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "d8d2c16379c5b9ff071a4965d505ca815a69721aa95930a3cf6f9a1c174c89ba",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "HappyWan",
+      "Seedance 2.5"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Here's how to turn a photo or an idea into a 3D model with Meshy AI — generate it, clean up the mesh, texture it,",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "CCnT8bBKSC8",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Meshy AI omvandlar bilder och idéer till 3D-modeller i webbläsaren",
+    "sum": "NEXTGEN visar hur Meshy AI kan skapa 3D-modeller från en enda bild eller från en textbeskriven idé, bearbeta modellen och exportera den i flera format.",
+    "full": "I videon visar kanalen NEXTGEN ett arbetsflöde för AI-baserad 3D-skapande med Meshy AI. Utgångspunkten kan vara antingen ett fotografi eller en idé som beskrivs i text. Enligt kanalens beskrivning sker hela processen i webbläsaren, från generering till bearbetning och export.\n\nArbetsflödet omfattar sju steg. För bildbaserad modellering används funktionen Image to 3D, medan Meshy Agent kan användas för att beskriva och generera en modell när användaren inte har någon bild. Videon tar också upp inställningar för Smart Topology eller Standard samt A-pose eller T-pose för karaktärer.\n\nEfter genereringen kan modellen bearbetas vidare genom remeshing till fyrkanter eller trianglar och med ett angivet mål för polygonantalet. NEXTGEN beskriver även hur textur kan läggas till innan modellen exporteras. Tillgängliga format som nämns är GLB, FBX, STL och 3MF.\n\nKanalen uppger att användaren behöver en bild eller en idé, en webbläsare och ett kostnadsfritt konto. Beskrivningen anger dessutom ett moment om att animera en karaktär, men ger inga ytterligare tekniska detaljer om den funktionen. NEXTGEN framhåller att videon är en oberoende handledning och inte är ansluten till eller sponsrad av Meshy.",
+    "deep": "Det centrala AI-arbetsflödet kombinerar bild-till-3D och textbaserad generering i samma webbaserade miljö. Det gör enligt beskrivningen att användaren kan börja med ett visuellt underlag eller formulera ett eget objekt som idé och sedan gå vidare med modelljustering, texturering och export.\n\nDe angivna geometrialternativen ger arbetsflödet olika val för modellens struktur: Smart Topology eller Standard vid genereringen och därefter remeshing till quads eller triangles med ett specificerat polygonmål. För karaktärer nämns dessutom val mellan A-pose och T-pose. Källan förklarar dock inte hur alternativen påverkar kvalitet, hastighet eller kompatibilitet.\n\nExportdelen omfattar GLB, FBX, STL och 3MF, vilket enligt videobeskrivningen låter användaren välja format efter fortsatt användning. Några påståenden om modellernas kvalitet, exakta genereringstider eller resultat i oberoende tester finns inte i det tillhandahållna materialet.",
+    "en": {
+      "ttl": "Meshy AI turns images and ideas into 3D models in the browser",
+      "sum": "NEXTGEN shows how Meshy AI can create 3D models from a single image or a text-described idea, process the model, and export it in several formats.",
+      "full": "In the video, the channel NEXTGEN presents an AI-based 3D creation workflow using Meshy AI. The starting point can be either a photograph or an idea described in text. According to the channel’s description, the entire process takes place in the browser, from generation through processing and export.\n\nThe workflow consists of seven steps. Image to 3D is used for image-based modeling, while Meshy Agent can be used to describe and generate a model when the user has no image. The video also covers settings for Smart Topology or Standard, as well as A-pose or T-pose for characters.\n\nAfter generation, the model can be further processed through remeshing to quads or triangles with a target polygon count. NEXTGEN also describes adding texture before exporting the model. The listed export formats are GLB, FBX, STL, and 3MF.\n\nThe channel states that users need an image or an idea, a browser, and a free account. The description also mentions a character animation step, but provides no further technical details about that function. NEXTGEN emphasizes that the video is an independent tutorial and is not affiliated with or sponsored by Meshy.",
+      "deep": "The central AI workflow combines image-to-3D and text-based generation in the same browser-based environment. According to the description, users can begin with visual source material or formulate an object as an idea, then continue with model adjustment, texturing, and export.\n\nThe listed geometry options provide several choices for the model structure: Smart Topology or Standard during generation, followed by remeshing to quads or triangles with a specified polygon target. For characters, the source also mentions choosing between an A-pose and a T-pose. The source does not explain how these options affect quality, speed, or compatibility.\n\nThe export section includes GLB, FBX, STL, and 3MF, allowing users to select a format for subsequent use according to the video description. The supplied material contains no claims about model quality, exact generation times, or results from independent tests."
+    },
+    "cat": "3d",
+    "date": "2026-12-10T19:00:33Z",
+    "meta": "NEXTGEN · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=CCnT8bBKSC8",
+    "img": "https://i.ytimg.com/vi/CCnT8bBKSC8/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "NEXTGEN"
+    ],
+    "parts": [
+      {
+        "t": 0,
+        "l": "Intro"
+      },
+      {
+        "t": 13,
+        "l": "Step 1 — Sign up and upload an image"
+      },
+      {
+        "t": 30,
+        "l": "Step 3 — Describe your idea and generate"
+      },
+      {
+        "t": 51,
+        "l": "Step 5 — Remesh and texture"
+      },
+      {
+        "t": 72,
+        "l": "Step 7 — Download and pick a format"
+      },
+      {
+        "t": 83,
+        "l": "Animate a character"
+      }
+    ],
+    "views": 0,
+    "buzz": 20,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "b3d85db4660526ededd31be85b44360594c9e249fef6d368c4cf1f092e85fc0d",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Midjourney V9 is officially here, bringing real-time image previews, improved prompt understanding, advanced typography, a new editing model, and 4K upscaling. - Live image previews",
+    "evidenceIds": [
+      1,
+      5,
+      19
+    ],
+    "id": "-dS69uTjAbI",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Midjourney V9 ger realtidsbilder, tänkarläge och uppskalning till 4K",
+    "sum": "ABV | AI, Technology & Creativity beskriver Midjourney V9 som en ny bildgenereringsmodell med förhandsvisningar i realtid, förbättrad förståelse av komplexa instruktioner, ett särskilt tänkarläge, uppdaterad redigering och en ny uppskalare till 4096 pixlar.",
+    "full": "Enligt kanalen ABV | AI, Technology & Creativity är Midjourney V9 nu den nya standardmodellen för Midjourney-användare. Modellen ska ge realtidsförhandsvisningar medan användaren skriver sin prompt, så att den visuella kompositionen kan utforskas innan beskrivningen är färdig. Kanalen framställer detta som ett mer interaktivt arbetssätt än att skriva en komplett prompt, vänta på resultatet och sedan börja om.\n\nMidjourney V9 ska också förstå komplexa instruktioner bättre och tillåta upp till fyra gånger längre prompter än V8.2. Enligt beskrivningen omfattar förbättringarna bland annat små objekt, fina texturer, typografi, textgenerering, komposition och visuell sammanhållning. Modellen har dessutom ett särskilt Thinking Mode för detaljerade kompositioner, komplicerade rumsliga relationer, typografi, scener med flera objekt och enkla illustrativa diagram. Läget kan aktiveras i webbgränssnittet eller med parametern --thinking.\n\nFör bildbearbetning introducerar V9 en ny uppskalare som kan öka upplösningen till 4096 pixlar. Beskrivningen anger 4x uppskalning för bilder i standardupplösning och 2x för HD-bilder. Uppskalaren ska bevara den ursprungliga kompositionen och samtidigt lägga till finare visuella detaljer, och ersätter de tidigare alternativen Subtle och Creative.\n\nDet uppdaterade redigeringssystemet ska ge större kontroll över ändringar och bättre bevara ansiktsdrag, figuridentitet och visuella detaljer. Kanalen lyfter särskilt återkommande fiktiva figurer, illustrerade berättelser, filmisk konceptkonst och visuellt sammanhängande narrativ som användningsområden. Bland andra föreslagna tillämpningar nämns karaktärsdesign, redaktionella illustrationer, arkitektkoncept, visuell storytelling och reklamkampanjer.\n\nABV | AI, Technology & Creativity placerar Midjourney V9 i en bildgenerator-marknad där andra plattformar enligt beskrivningen fokuserar mer på produktivitet, automatisering och strukturerade visuella tillgångar. Kanalens bedömning är att Midjourney i stället fortsätter att prioritera konstnärligt uttryck, estetik, kreativ tolkning och själva bildskapandet. Detta är kanalens karaktärisering, inte resultatet av en oberoende test.",
+    "deep": "Beskrivningen anger att Midjourney V9 ersätter V8.2 som standardmodell och att modellen lanserades den 9 december 2026. Realtidsfunktionen är kopplad till promptgränssnittet: användaren kan se hur bilden börjar ta form medan texten fortfarande skrivs och använda förändringar i beskrivningen för att påverka kompositionen under arbetets gång.\n\nThinking Mode är avsett för särskilt komplexa instruktioner och anges kunna användas för flera samtidiga objekt, rumsliga förhållanden, typografi och enkla diagram. Den specificerade promptparametern är --thinking. Beskrivningen säger inte hur mycket längre genereringen tar, hur läget påverkar kostnaden eller hur resultaten står sig i en oberoende jämförelse.\n\nDen nya uppskalaren har enligt kanalen en slutlig upplösning på upp till 4096 pixlar. Standardbilder ska kunna skalas upp fyra gånger och HD-bilder två gånger. De tidigare lägena Subtle och Creative ska inte längre vara de aktuella uppskalningsalternativen.\n\nFör tidigare betalande abonnenter utan aktiv plan nämns dessutom ett erbjudande om 25 kostnadsfria bildgenereringar efter inloggning. Beskrivningen specificerar inte erbjudandets övriga villkor. Kanalen nämner även jämförelser med Nano Banana 3 och FLUX, men dessa avsnitt återger kanalens positionering och innehåller ingen oberoende mätning.",
+    "en": {
+      "ttl": "Midjourney V9 brings live image generation, Thinking Mode and 4K upscaling",
+      "sum": "ABV | AI, Technology & Creativity describes Midjourney V9 as a new image-generation model with real-time previews, improved understanding of complex instructions, a dedicated Thinking Mode, updated editing and a new upscaler reaching 4096 pixels.",
+      "full": "According to ABV | AI, Technology & Creativity, Midjourney V9 is now the default model for Midjourney users. The model is described as offering live previews while users type prompts, allowing them to explore the visual composition before the description is complete. The channel presents this as a more interactive workflow than writing a complete prompt, waiting for the result and starting over.\n\nMidjourney V9 is also said to understand complex instructions better and support prompts up to four times longer than V8.2. The description lists improvements to small objects, fine textures, typography, text generation, composition and visual coherence. A dedicated Thinking Mode is intended for detailed compositions, complex spatial relationships, typography, multi-object scenes and simple illustrative diagrams. It can be activated in the web interface or with the --thinking parameter.\n\nFor image processing, V9 introduces a new upscaler that can increase resolution to 4096 pixels. The description specifies 4x upscaling for standard-resolution images and 2x for HD images. It is said to preserve the original composition while adding finer visual detail, replacing the previous Subtle and Creative options.\n\nThe updated editing model is described as offering more control over changes while better preserving facial features, character identity and visual details. The channel highlights recurring fictional characters, illustrated stories, cinematic concept art and consistent visual narratives as use cases. Other suggested applications include character design, editorial illustration, architectural concepts, visual storytelling and advertising campaigns.\n\nABV | AI, Technology & Creativity positions Midjourney V9 in an image-generation market where other platforms are described as focusing more on productivity, automation and structured visual assets. The channel’s view is that Midjourney continues to prioritize artistic expression, aesthetics, creative interpretation and the act of image creation itself. This is the channel’s characterization, not the result of an independent test.",
+      "deep": "The description states that Midjourney V9 replaces V8.2 as the default model and was released on December 9, 2026. The live feature is tied to the prompt interface: users can see an image begin to take shape while the text is still being written and use changes to the description to influence the composition during the process.\n\nThinking Mode is intended for particularly complex instructions and is listed for multiple simultaneous objects, spatial relationships, typography and simple diagrams. The specified prompt parameter is --thinking. The description does not state how much longer generation takes, whether the mode affects cost or how its results perform in an independent comparison.\n\nThe new upscaler is described as reaching a final resolution of up to 4096 pixels. Standard images are said to support 4x upscaling and HD images 2x. The former Subtle and Creative modes are no longer presented as the current upscaling options.\n\nA separate offer for former paid subscribers without an active plan is also mentioned: after signing in, they can receive 25 free image generations. The description does not provide the offer’s other terms. The channel also mentions comparisons with Nano Banana 3 and FLUX, but those passages provide the channel’s positioning rather than independent measurements."
+    },
+    "cat": "foto",
+    "date": "2026-12-10T18:56:39Z",
+    "meta": "ABV | AI, Technology & Creativity · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=-dS69uTjAbI",
+    "img": "https://i.ytimg.com/vi/-dS69uTjAbI/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "ABV | AI, Technology & Creativity"
+    ],
+    "parts": [],
+    "views": 7,
+    "buzz": 31,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "8e2a7e0f4441409e962913837b14ef21ba85f49811f429a0c6bbf10d6d6c91da",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Midjourney V9"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "Google has officially introduced Nano Banana 3, its next-generation AI image model, promising editable image layers, 8K upscaling, native transparency, editable SVG files and unprecedented",
+    "evidenceIds": [
+      1,
+      3,
+      19
+    ],
+    "id": "uTHberfT6Rg",
+    "tag": "img",
+    "lab": "Bild",
+    "ico": "📷",
+    "ttl": "Nano Banana 3 ska ge lagerbaserad AI-bildredigering och SVG-export",
+    "sum": "Synthwise beskriver Googles Nano Banana 3 som en bildmodell med redigerbara lager, transparenta bilder, redigerbara SVG-filer och uppskalning till 8K. Den centrala förändringen är att enskilda objekt ska kunna flyttas, färgsättas, ersättas eller tas bort utan att resten av kompositionen genereras om.",
+    "full": "Synthwise rapporterar att Google har introducerat Nano Banana 3, en nästa generations AI-bildmodell byggd på Gemini 3.6 Flash. Enligt kanalens beskrivning fokuserar modellen på mer precis efterredigering: användaren ska kunna isolera, flytta, färgsätta, ersätta och ta bort enskilda objekt samtidigt som den ursprungliga kompositionen bevaras. Det skiljer arbetsflödet från att upprepade gånger generera om hela bilden.\n\nBland de angivna funktionerna finns lagerbaserad bildredigering, intelligent objektborttagning med bakgrundsrekonstruktion samt transparent bildgenerering. Synthwise nämner också lagerbaserad SVG-export, redigerbar vektortext, exaktare teckensnittshantering och HEX-färgkontroll. Beskrivningen anger dessutom generering i 1K och 2K samt 8K-uppskalning, men preciserar att 8K-funktionen bygger på uppskalning och inte på inbyggd 8K-generering.\n\nFör kreatörer lyfter kanalen möjligheten att använda upp till 14 referensbilder i Google Flow för karaktärskonsistens. Beskrivningen tar även upp ett omarbetat bildredigeringsgränssnitt i Gemini och annonserade integrationer med Adobe, Figma, ComfyUI och Unreal Engine. Det pekar enligt Synthwise mot ett sammanhängande arbetsflöde från generering till redigering och leverans för grafiska formgivare, innehållsskapare, marknadsförare, YouTubers och andra kreativa yrkesroller.\n\nKanalens beskrivning framhåller samtidigt flera begränsningar och osäkerheter. Nano Banana 3 hade vid den tidpunkt som videon behandlar ännu inget oberoende resultat på Artificial Analysis ledarlista. Synthwise noterar också att OpenAI redan erbjöd transparent bildgenerering och att Googles annonserade 8K-kapacitet inte innebär native 8K. Google Cloud anges ha ett startpris på 0,034 dollar per 1K-bild via API, samma startpris som för föregångaren. Synthwise beskriver därför modellens praktiska precision som något som måste bedömas i verklig användning, inte som ett oberoende verifierat resultat.",
+    "deep": "Synthwise beskriver Nano Banana 3:s huvudidé som ett skifte från helbildsgenerering till selektiv redigering av separata bildelement. De angivna funktionerna omfattar isolering och förflyttning av objekt, färgändringar, ersättning och borttagning med bevarande av kompositionen. Objektborttagning ska kompletteras med bakgrundsrekonstruktion.\n\nBeskrivningen skiljer mellan native 1K- och 2K-generering och 8K-uppskalning. Den säger uttryckligen att 8K inte är native, vilket är en viktig begränsning när modellens tekniska kapacitet jämförs med andra system. Synthwise nämner även redigerbara SVG-filer, transparenta bilder, vektortext, teckensnitt och HEX-färger som delar av arbetsflödet.\n\nGoogle Flow ska enligt beskrivningen kunna använda upp till 14 referensbilder för karaktärskonsistens. De nämnda integrationerna med Adobe, Figma, ComfyUI och Unreal Engine anges som annonserade integrationer; källan ger inte tillräckligt underlag för att fastställa exakt tillgänglighet eller funktionalitet i varje integration.\n\nSom jämförelse återger Synthwise en tidigare Artificial Analysis-poäng på 1 266 för OpenAI:s GPT Image 2.6 Sunburst och 1 172 för Nano Banana 2.1, en skillnad på 94 poäng. Nano Banana 3 saknade enligt beskrivningen ännu en oberoende ranking vid videons tidpunkt. De siffrorna gäller därför inte Nano Banana 3 och utgör inte ett oberoende test av den nya modellen. Prisuppgiften gäller Googles angivna API-startpris på 0,034 dollar per 1K-bild.",
+    "en": {
+      "ttl": "Nano Banana 3 aims to bring layered AI image editing and SVG export",
+      "sum": "Synthwise describes Google's Nano Banana 3 as an image model with editable layers, transparent images, editable SVG files and 8K upscaling. Its central change is the ability to move, recolor, replace or remove individual objects without regenerating the rest of the composition.",
+      "full": "Synthwise reports that Google has introduced Nano Banana 3, a next-generation AI image model built on Gemini 3.6 Flash. According to the channel's description, the model focuses on more precise post-editing: users are expected to isolate, move, recolor, replace and remove individual objects while preserving the original composition. This differs from repeatedly regenerating the entire image.\n\nThe listed features include layered image editing, intelligent object removal with background reconstruction, and transparent image generation. Synthwise also mentions layered SVG export, editable vector text, more precise font handling and HEX color control. The description further states that the model supports 1K and 2K generation and 8K upscaling, while clarifying that the 8K function relies on upscaling rather than native 8K generation.\n\nFor creators, the channel highlights the use of up to 14 reference images in Google Flow for character consistency. The description also mentions a redesigned image-editing interface in Gemini and announced integrations with Adobe, Figma, ComfyUI and Unreal Engine. According to Synthwise, this points toward a connected workflow from generation to editing and delivery for graphic designers, content creators, marketers, YouTubers and other creative professionals.\n\nThe channel's description also emphasizes limitations and uncertainty. At the time covered by the video, Nano Banana 3 had not yet received an independent result on the Artificial Analysis leaderboard. Synthwise also notes that OpenAI already offered transparent image generation and that Google's advertised 8K capability is not native 8K. Google Cloud is said to list a starting price of $0.034 per 1K image through the API, matching the predecessor's starting price. Synthwise therefore presents the model's practical precision as something that still needs to be assessed in real-world use, rather than as an independently verified result.",
+      "deep": "Synthwise presents Nano Banana 3's main idea as a shift from full-image generation to selective editing of separate image elements. The listed functions include isolating and moving objects, changing colors, replacing elements and removing them while preserving the composition. Object removal is described as being paired with background reconstruction.\n\nThe description distinguishes native 1K and 2K generation from 8K upscaling. It explicitly says that 8K is not native, which is an important limitation when comparing the model's technical capability with other systems. Synthwise also mentions editable SVG files, transparent images, vector text, fonts and HEX colors as parts of the workflow.\n\nAccording to the description, Google Flow can use up to 14 reference images for character consistency. The integrations with Adobe, Figma, ComfyUI and Unreal Engine are described as announced integrations; the source does not provide enough information to establish their exact availability or functionality.\n\nAs a comparison, Synthwise cites an earlier Artificial Analysis score of 1,266 for OpenAI's GPT Image 2.6 Sunburst and 1,172 for Nano Banana 2.1, a difference of 94 points. According to the description, Nano Banana 3 had not yet received an independent ranking at the time of the video. Those figures therefore do not apply to Nano Banana 3 and are not an independent test of the new model. The pricing information refers to Google's stated API starting price of $0.034 per 1K image."
+    },
+    "cat": "foto",
+    "date": "2026-12-10T18:46:25Z",
+    "meta": "Synthwise  · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=uTHberfT6Rg",
+    "img": "https://i.ytimg.com/vi/uTHberfT6Rg/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Synthwise "
+    ],
+    "parts": [],
+    "views": 0,
+    "buzz": 20,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "0418496e1d3f54f03fc37b6dfd6fde47d6dbca39c0c285700d2e0e091d677472",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Nano Banana 3",
+      "Gemini 3.6 Flash",
+      "Google Flow"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "What if you could turn a simple image or text prompt into a complete 3D model using artificial intelligence? In today's video, I'm exploring Tripo",
+    "evidenceIds": [
+      4,
+      5,
+      6
+    ],
+    "id": "Zi4CCv9VTUw",
+    "tag": "mdl",
+    "lab": "3D",
+    "ico": "🧊",
+    "ttl": "Tripo AI omvandlar bilder och text till 3D-modeller",
+    "sum": "Kanalen Crypto Horizon beskriver hur Tripo AI använder artificiell intelligens för att skapa kompletta 3D-modeller från en bild eller textbeskrivning. Arbetsflödet omfattar även Multi-view Generation, som skapar flera perspektiv av samma objekt från en enda bild inför modellgenereringen.",
+    "full": "Crypto Horizon presenterar Tripo AI som en AI-baserad 3D-arbetsyta för att förenkla hela processen från en första idé till en färdig 3D-resurs. Enligt kanalens beskrivning kan användaren börja med antingen en enkel bild eller en textbeskrivning och låta systemet generera en komplett 3D-modell.\n\nVideon fokuserar på Tripo AI:s genereringsarbetsflöde och kreativa verktyg. Det handlar alltså inte enbart om att skapa en enskild bild, utan om att använda artificiell intelligens för att gå från tvådimensionellt eller textbaserat underlag till ett 3D-objekt.\n\nEn central funktion som Crypto Horizon uppger sig utforska är Multi-view Generation. Funktionen ska kunna skapa flera perspektiv av samma objekt utifrån en enda bild. Dessa perspektiv används sedan för att generera en sammanhängande 3D-modell, vilket enligt beskrivningen ger ett arbetsflöde för att rekonstruera ett objekt från begränsat visuellt underlag.\n\nBeskrivningen anger inte modellens kvalitet, vilka filformat som stöds eller hur väl resultatet fungerar i praktiken. Uppgifterna bygger därför på kanalens presentation av Tripo AI och ska inte tolkas som ett oberoende test.",
+    "deep": "Tripo AI beskrivs som en samlad AI-driven arbetsyta där idé, generering och färdig 3D-resurs ingår i samma arbetsflöde. De angivna ingångarna är bild och text, medan Multi-view Generation särskilt lyfts fram för bildbaserad modellgenerering.\n\nDet konkreta användningsfallet i källmaterialet är att utgå från en enda bild, skapa flera perspektiv av objektet och använda dessa perspektiv för att generera en komplett 3D-modell. Källan nämner inga verifierade prestandamått, begränsningar, versionsuppgifter eller lanseringsdatum.",
+    "en": {
+      "ttl": "Tripo AI turns images and text into 3D models",
+      "sum": "The channel Crypto Horizon describes how Tripo AI uses artificial intelligence to create complete 3D models from an image or text description. The workflow also includes Multi-view Generation, which creates multiple perspectives of the same object from a single image before model generation.",
+      "full": "Crypto Horizon presents Tripo AI as an AI-based 3D workspace designed to simplify the process from an initial idea to a finished 3D asset. According to the channel’s description, users can start with either a simple image or a text description and have the system generate a complete 3D model.\n\nThe video focuses on Tripo AI’s generation workflow and creative tools. This is therefore not limited to creating a single image, but involves using artificial intelligence to move from two-dimensional or text-based input to a 3D object.\n\nA central feature that Crypto Horizon says it explores is Multi-view Generation. The feature is described as creating multiple perspectives of the same object from a single image. Those perspectives are then used to generate one complete 3D model, providing a workflow for reconstructing an object from limited visual input.\n\nThe description does not specify the model’s quality, supported file formats, or how well the result performs in practice. The claims therefore reflect the channel’s presentation of Tripo AI and are not an independent test.",
+      "deep": "Tripo AI is described as an all-in-one AI-powered workspace combining ideation, generation, and the creation of a finished 3D asset in one workflow. The stated inputs are images and text, while Multi-view Generation is specifically highlighted for image-based model generation.\n\nThe concrete use case in the source material is to start with a single image, create multiple perspectives of the object, and use those perspectives to generate a complete 3D model. The source provides no verified performance measurements, limitations, version details, or release date."
+    },
+    "cat": "3d",
+    "date": "2026-12-10T18:41:50Z",
+    "meta": "Crypto Horizon · 2026-12-10",
+    "url": "https://www.youtube.com/watch?v=Zi4CCv9VTUw",
+    "img": "https://i.ytimg.com/vi/Zi4CCv9VTUw/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Crypto Horizon"
+    ],
+    "parts": [],
+    "views": 1555,
+    "buzz": 58,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "fbb2ca649c3d4d3370d7533a9a7fcab3545bd9153552daa63413f2be229844c6",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "Tripo AI"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
     "aiEvidence": "Generate your three shots in Runway on the budget path, judge every take, and write down what each one really cost. Lesson 1.2 of Learn",
     "evidenceIds": [
       1,
@@ -1623,6 +2090,52 @@
       "GPT 6.2 Astra",
       "Codex",
       "Ultra Code"
+    ]
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "45 seconds. Five reference images. One generation. The Duel of the Silent Lake is an original cinematic fantasy sequence created to explore the capabilities of",
+    "evidenceIds": [
+      2,
+      3,
+      15
+    ],
+    "id": "YYPK58ZJKH0",
+    "tag": "vid",
+    "lab": "Film",
+    "ico": "🎬",
+    "ttl": "HappyWan skapar 45 sekunder wuxiafilm i en enda AI-generering",
+    "sum": "Alike Inside TV visar ett första experiment med HappyWan på Higgsfield: en 45 sekunder lång, vertikal wuxia-sekvens skapad från fem referensbilder i en enda generering. Arbetsflödet kombinerar referens-till-video, ett tidskodat storyboard, två figurer, en miljö och två svärd.",
+    "full": "Alike Inside TV beskriver HappyWan som Alibaba:s nya AI-videogenereringsmodell och visar ett första experiment med modellen i kortfilmen The Duel of the Silent Lake. Sekvensen är en originalproducerad fantasyduell inspirerad av wuxia-filmens poetiska uttryck. Kanalens upplägg fokuserar på om modellen kan hantera en sammanhängande actionscen i stället för enbart enkla rörelser.\n\nArbetsflödet använde HappyWan på Higgsfield i läget Reference-to-video. Skaparen matade in fem originalbilder och genererade 45 sekunder video i en enda körning, utan förlängningar. Materialet har upplösningen 1080 × 1920 och 24 bilder per sekund. Scenen innehåller två figurer, en miljö och två svärd samt inbyggt AI-genererat ljud.\n\nEnligt Alike Inside TV byggde experimentet på ett tidskodat storyboard med flera filmiska bildutsnitt, krävande kameravinklar och kamerarörelser, närbilder, dynamisk svärdskoreografi och stiliserade luftburna wuxia-rörelser. Beskrivningen tar även upp krav på konsekvens i figurer, kläder och rekvisita, rumslig kontinuitet, miljöinteraktioner, vattenreflektioner, böljande tyger och stämningsskapande ljus.\n\nKanalen uppger att HappyWan i experimentet följde den filmiska regi som angavs och behöll en igenkännbar visuell identitet genom actionscenen. Samtidigt betonas att detta är ett oberoende första intryck, inte ett omfattande jämförelsetest. Storykonceptet, de visuella referenserna och storyboarden utvecklades med ChatGPT för Alike Inside TV, medan den kreativa riktningen förblev mänskligt styrd.",
+    "deep": "Beskrivningen anger att HappyWan stöder genereringar från 2 till 45 sekunder, upp till 70 multimodala referenser och upp till 45 sekunder videoreferens. De nämnda lägena är Reference, Frame, Edit och Extend. På Higgsfield ska referenser även kunna användas i Edit- och Extend-lägena. Dessa uppgifter presenteras av Alike Inside TV i anslutning till experimentet och verifieras inte genom en oberoende testning här.\n\nDet centrala användningsfallet är AI-assisterad filmskapande med flera beroenden mellan bild och handling: samma figurer och rekvisita ska återkomma, koreografin ska följa en tidslinje och kameran ska röra sig genom en sammanhängande miljö. Kanalen beskriver därför projektet som en teknisk utmaning för AI-filmproduktion, men lämnar ingen detaljerad redogörelse för lyckade eller misslyckade enskilda tagningar utöver att resultatet skapades i en generering.",
+    "en": {
+      "ttl": "HappyWan creates 45 seconds of wuxia film in one AI generation",
+      "sum": "Alike Inside TV presents a first experiment with HappyWan on Higgsfield: a 45-second vertical wuxia sequence created from five reference images in one generation. The workflow combines reference-to-video, a time-coded storyboard, two characters, one environment and two swords.",
+      "full": "Alike Inside TV describes HappyWan as Alibaba's new AI video generation model and presents a first experiment with the model in the short film The Duel of the Silent Lake. The sequence is an original fantasy duel inspired by the poetic style of wuxia cinema. The channel focuses on whether the model can handle a coherent action scene rather than only simple movements.\n\nThe workflow used HappyWan on Higgsfield in Reference-to-video mode. The creator supplied five original images and generated 45 seconds of video in a single run, without extensions. The material is 1080 × 1920 at 24 frames per second. The scene includes two characters, one environment and two swords, along with natively AI-generated audio.\n\nAccording to Alike Inside TV, the experiment used a time-coded storyboard with multiple cinematic shots, challenging camera angles and movements, close-ups, dynamic sword-fighting choreography and stylised aerial wuxia movements. The description also identifies requirements for consistency across characters, costumes and props, spatial continuity, environmental interaction, water reflections, flowing fabrics and atmospheric lighting.\n\nThe channel says that HappyWan followed the specified cinematic direction in the experiment and maintained a recognisable visual identity throughout the action sequence. It also stresses that this is an independent first-look experiment, not a comprehensive benchmark. The story concept, visual references and storyboard were developed with ChatGPT for Alike Inside TV, while the creative direction remained human-led.",
+      "deep": "The description states that HappyWan supports generations from 2 to 45 seconds, up to 70 multimodal references and up to 45 seconds of video reference material. The listed modes are Reference, Frame, Edit and Extend. On Higgsfield, references are also said to be supported in Edit and Extend modes. Alike Inside TV presents these details alongside the experiment; they are not independently verified here.\n\nThe main use case is AI-assisted filmmaking with several linked visual and temporal requirements: the same characters and props must recur, the choreography must follow a timeline, and the camera must move through a coherent environment. The channel therefore frames the project as a technical challenge for AI filmmaking, but does not provide a detailed account of individual successful or failed takes beyond stating that the result was created in one generation."
+    },
+    "cat": "film",
+    "date": "2026-12-09T14:58:58Z",
+    "meta": "Alike Inside TV · 2026-12-09",
+    "url": "https://www.youtube.com/watch?v=YYPK58ZJKH0",
+    "img": "https://i.ytimg.com/vi/YYPK58ZJKH0/hqdefault.jpg",
+    "plat": "Higgsfield",
+    "platformIds": [
+      "higgsfield"
+    ],
+    "chans": [
+      "Alike Inside TV"
+    ],
+    "parts": [],
+    "views": 329,
+    "buzz": 50,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "84b2d6050e8a14d9c4740854a844eef4ee7cb02bf8b171360b4179b56cc3523c",
+    "trusted": false,
+    "sourceId": null,
+    "newPlatforms": [
+      "HappyWan"
     ]
   },
   {
@@ -7634,6 +8147,50 @@
     "trusted": false,
     "sourceId": null,
     "newPlatforms": []
+  },
+  {
+    "editorialStatus": "approved",
+    "aiEvidence": "ComfyUI too complicated? In this video I show you how to build your OWN simple AI image app on top of ComfyUI with the help",
+    "evidenceIds": [
+      1,
+      2,
+      3
+    ],
+    "id": "Rm4btmX9MtM",
+    "tag": "mdl",
+    "lab": "Teknik",
+    "ico": "⚙️",
+    "ttl": "Olivio Sarikas visar hur ChatGPT kan bygga ett enklare gränssnitt för ComfyUI",
+    "sum": "Kanalen Olivio Sarikas beskriver ett arbetsflöde där ChatGPT eller Claude används för att skapa en egen, förenklad AI-bildapp ovanpå ComfyUI. Gränssnittet kopplas till ComfyUI API och samlar prompt, generering och utvalda inställningar i ett enklare arbetsflöde.",
+    "full": "Kanalen Olivio Sarikas visar ett arbetsflöde för att bygga ett eget, förenklat gränssnitt ovanpå ComfyUI med hjälp av ChatGPT eller Claude. Enligt beskrivningen kräver upplägget inga programmeringskunskaper och är tänkt för användare som tycker att ComfyUI:s nodbaserade arbetsflöden är svåra att hantera.\n\nI stället för att arbeta direkt med komplexa nodstrukturer får användaren ett renare gränssnitt med ett promptfält, en Generate-knapp och bara de inställningar som behövs. Den egna appen använder AI för att skapa en anpassad frontend som kommunicerar med ComfyUI API.\n\nBeskrivningen anger att bilderna kan genereras lokalt och utan kostnad med användarens favoritmodeller, där MOSS nämns som exempel. Arbetsflödet riktar sig både till nybörjare och till användare som vill göra bildgenereringen snabbare och enklare.\n\nVideon tar även upp hur gränssnittselement kan aktiveras eller stängas av med ett enkelt klick, hur anpassade fält som Prompt Recall kan läggas till och hur bilder kan genereras med ett enda klick. Beskrivningen specificerar inte vilka kodfiler, modeller eller tekniska begränsningar som används utöver kopplingen till ComfyUI API.",
+    "deep": "Det centrala i arbetsflödet är att ComfyUI används som den lokala bildgenereringsmotorn, medan ett separat frontendgränssnitt döljer delar av den underliggande nodbaserade strukturen. ChatGPT eller Claude används för att skapa detta gränssnitt genom så kallad vibe coding, enligt kanalens beskrivning.\n\nDe uttryckligen nämnda funktionerna är ett promptfält, en Generate-knapp, valbara inställningar, av/på-reglage för UI-element och ett anpassat fält kallat Prompt Recall. Beskrivningen säger också att appen ansluter till ComfyUI API, men ger inga uppgifter om prestanda, bildkvalitet, kompatibilitet med specifika modeller utöver MOSS eller hur den färdiga appen distribueras.",
+    "en": {
+      "ttl": "Olivio Sarikas shows how ChatGPT can build a simpler interface for ComfyUI",
+      "sum": "The Olivio Sarikas channel describes a workflow in which ChatGPT or Claude is used to create a custom AI image app on top of ComfyUI. The interface connects to the ComfyUI API and combines prompting, generation and selected settings in a simpler workflow.",
+      "full": "The Olivio Sarikas channel presents a workflow for building a custom, simplified interface on top of ComfyUI with help from ChatGPT or Claude. According to the description, the setup requires no coding skills and is intended for users who find ComfyUI’s node-based workflows difficult to manage.\n\nInstead of working directly with complex node structures, users get a cleaner interface with a prompt field, a Generate button and only the settings they need. The custom app uses AI to create a frontend that communicates with the ComfyUI API.\n\nThe description says that images can be generated locally and for free with the user’s preferred models, with MOSS given as an example. The workflow is aimed at beginners as well as users who want a faster and simpler image-generation process.\n\nThe video also covers enabling or disabling interface elements with a simple click, adding custom fields such as Prompt Recall and generating images with one click. The description does not specify the code files, models or technical limitations involved beyond the ComfyUI API connection.",
+      "deep": "The central workflow uses ComfyUI as the local image-generation engine while a separate frontend hides parts of the underlying node-based structure. ChatGPT or Claude is used to create this interface through what the channel calls vibe coding.\n\nThe explicitly mentioned features are a prompt field, a Generate button, selectable settings, on/off controls for UI elements and a custom field called Prompt Recall. The description also states that the app connects to the ComfyUI API, but provides no information about performance, image quality, compatibility with specific models beyond MOSS or how the finished app is distributed."
+    },
+    "cat": "tech",
+    "date": "2026-11-28T21:01:48Z",
+    "meta": "Olivio Sarikas · 2026-11-28",
+    "url": "https://www.youtube.com/watch?v=Rm4btmX9MtM",
+    "img": "https://i.ytimg.com/vi/Rm4btmX9MtM/hqdefault.jpg",
+    "plat": "",
+    "platformIds": [],
+    "chans": [
+      "Olivio Sarikas"
+    ],
+    "parts": [],
+    "views": 20947,
+    "buzz": 72,
+    "sourceCheckedAt": "2026-12-11T07:07:06.238Z",
+    "sourceBasis": "publisher-description",
+    "sourceHash": "ce38beed27998b5dc320da053764091aae63edb83ebb924ac3f3abbb48cddd7f",
+    "trusted": true,
+    "sourceId": "oliviosarikas",
+    "newPlatforms": [
+      "MOSS"
+    ]
   },
   {
     "editorialStatus": "approved",

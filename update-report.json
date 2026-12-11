@@ -1,44 +1,49 @@
 {
-  "startedAt": "2026-12-10T16:50:14.590Z",
+  "startedAt": "2026-12-11T07:07:06.238Z",
   "mode": "news",
-  "errors": [],
+  "errors": [
+    {
+      "video": "o7as22stg8A",
+      "message": "Unknown platform ID"
+    }
+  ],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
-      "found": 6
+      "checkedAt": "2026-12-11T07:07:06.238Z",
+      "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-10T16:50:14.590Z",
+      "checkedAt": "2026-12-11T07:07:06.238Z",
       "found": 8
     }
   },
-  "apiCalls": 19,
-  "cacheHits": 141,
+  "apiCalls": 15,
+  "cacheHits": 133,
   "rssChannels": 35,
   "selection": {
-    "fetched": 161,
-    "relevant": 40,
-    "supported": 31
+    "fetched": 155,
+    "relevant": 36,
+    "supported": 25
   },
   "rejected": [
     {
@@ -106,23 +111,40 @@
       ]
     },
     {
-      "video": "rp32mtux5gk",
-      "title": "En İyi Yapay Zeka 3D Model Dokulandırma Aracı Hangisi? Meshy 7'yi Test Ettim!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        2,
-        10,
-        17
-      ]
-    },
-    {
-      "video": "nTiCw_dPPcg",
-      "title": "Gemini AI NanoBanana 3 | All new Editing Features and changes",
+      "video": "zUy3kxWoMZo",
+      "title": "Nano Banana 3 Launched in Google Gemini! 6 New Features (Photoshop Khatam?) #shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
         1,
+        8,
+        11
+      ]
+    },
+    {
+      "video": "6AOFMX-vEK4",
+      "title": "ByteDance Seed Audio 1.5 Does Voice, SFX & Music in One 6-Minute Pass! #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1
+      ]
+    },
+    {
+      "video": "E0DpxsciGWc",
+      "title": "SKYAUDIO: ONE AI MODEL FOR VOICE, MUSIC AND SOUND EFFECTS! #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
         2,
         3
+      ]
+    },
+    {
+      "video": "cpHLlBXzISg",
+      "title": "Unreal Canvas - How to Generate a Game Environment in Unreal Engine 5.9",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        6,
+        9
       ]
     },
     {
@@ -131,53 +153,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "kbeal03hIDk",
-      "title": "HI 3Dは分割もスケール変更もOKなオールインワンな3D GENだった。",
+      "video": "-8RY8ww1D1E",
+      "title": "Tripo AI: Turn a Prompt or Photo Into a 3D Model #AI",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "Bf2pAcn394M",
-      "title": "Sneaky AI Breakthroughs Everybody Missed",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40
-      ]
-    },
-    {
-      "video": "AzMCwhZCSMc",
-      "title": "Google's Nano Banana 3 Lets You Spot Edit AI Images, Upscale to 8K, and Export SVGs",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1
-      ]
     }
   ],
-  "accepted": 14,
-  "completedAt": "2026-12-10T16:52:09.243Z",
+  "accepted": 11,
+  "completedAt": "2026-12-11T07:08:38.133Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 19,
+    "runRequests": 15,
     "blockedBy": null,
     "day": {
-      "requests": 38,
-      "reservedMicrousd": 474104
+      "requests": 15,
+      "reservedMicrousd": 185355
     },
     "month": {
-      "requests": 205,
-      "reservedMicrousd": 2530804
+      "requests": 220,
+      "reservedMicrousd": 2716159
     },
     "limits": {
       "dayMicrousd": 500000,
