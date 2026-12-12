@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-12T07:03:50.335Z",
+  "startedAt": "2026-12-12T16:53:25.827Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
+      "checkedAt": "2026-12-12T16:53:25.827Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-12T07:03:50.335Z",
-      "found": 6
+      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "found": 4
     }
   },
-  "apiCalls": 9,
-  "cacheHits": 112,
-  "rssChannels": 3,
+  "apiCalls": 11,
+  "cacheHits": 132,
+  "rssChannels": 35,
   "selection": {
-    "fetched": 124,
-    "relevant": 30,
-    "supported": 19
+    "fetched": 143,
+    "relevant": 26,
+    "supported": 18
   },
   "rejected": [
     {
@@ -67,34 +67,6 @@
       "stage": "classification-evidence",
       "evidenceIds": [
         0
-      ]
-    },
-    {
-      "video": "vF3Pz3sDPqM",
-      "title": "Someone Remade Adobe's Apps (And They Work)",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0
-      ]
-    },
-    {
-      "video": "9F8JBZJqrfA",
-      "title": "Google Nano Banana 3 Explained | New AI Image Editing Features vs GPT Image | Simplilearn",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        6,
-        9,
-        11
-      ]
-    },
-    {
-      "video": "ICcBU4Of7h0",
-      "title": "Ideogram 4.6 Dev in ComfyUI – Nano Banana 3 Killer? | Image Generation & Editing",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        3,
-        5,
-        12
       ]
     },
     {
@@ -132,18 +104,14 @@
       ]
     },
     {
-      "video": "g0MSwhsrZg0",
-      "title": "Ideogram releases open-weight image generation and editing model + 6 more AI updates",
+      "video": "Zv3iHlYsaMs",
+      "title": "Meet Google Nano Banana edit your images without regenerating the entire thing!",
       "stage": "classification-evidence",
       "evidenceIds": [
         2,
-        3
+        3,
+        6
       ]
-    },
-    {
-      "video": "0sHrfn7OEYc",
-      "title": "Free 3D model generation | Tripo 3d ai",
-      "stage": "insufficient-article-source"
     },
     {
       "video": "OZNN85TWzeo",
@@ -151,29 +119,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "W34n64LITxo",
-      "title": "Google Just Changed AI Image Editing Forever",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "vKHfm3UYzY0",
-      "title": "Google Nano Banana 3 Tutorial 🍌 | How to Access & Create AI Images #NanoBanana3 #GoogleFlow",
+      "video": "bvd3zDcQ3o4",
+      "title": "New Year 2027 Ai Photo Prompt 🔥😍 | Happy New Year 2027 Photo Editing #chatgpt #shorts #trending",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 7,
-  "completedAt": "2026-12-12T07:04:55.721Z",
+  "accepted": 8,
+  "completedAt": "2026-12-12T16:54:39.775Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 9,
+    "runRequests": 11,
     "blockedBy": null,
     "day": {
-      "requests": 9,
-      "reservedMicrousd": 120710
+      "requests": 20,
+      "reservedMicrousd": 253484
     },
     "month": {
-      "requests": 249,
-      "reservedMicrousd": 3080704
+      "requests": 260,
+      "reservedMicrousd": 3213478
     },
     "limits": {
       "dayMicrousd": 500000,
