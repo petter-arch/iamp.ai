@@ -1,55 +1,46 @@
 {
-  "startedAt": "2026-12-11T18:08:43.050Z",
+  "startedAt": "2026-12-12T07:03:50.335Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-11T18:08:43.050Z",
+      "checkedAt": "2026-12-12T07:03:50.335Z",
       "found": 6
     }
   },
-  "apiCalls": 20,
-  "cacheHits": 124,
-  "rssChannels": 35,
+  "apiCalls": 9,
+  "cacheHits": 112,
+  "rssChannels": 3,
   "selection": {
-    "fetched": 151,
-    "relevant": 38,
-    "supported": 27
+    "fetched": 124,
+    "relevant": 30,
+    "supported": 19
   },
   "rejected": [
-    {
-      "video": "gUlFwEG_lD0",
-      "title": "They're Making Robot Bees Now?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        13,
-        14
-      ]
-    },
     {
       "video": "9-ac1OqC6ZA",
       "title": "VIBE Coding ComfyUI - Livestream",
@@ -87,6 +78,26 @@
       ]
     },
     {
+      "video": "9F8JBZJqrfA",
+      "title": "Google Nano Banana 3 Explained | New AI Image Editing Features vs GPT Image | Simplilearn",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        6,
+        9,
+        11
+      ]
+    },
+    {
+      "video": "ICcBU4Of7h0",
+      "title": "Ideogram 4.6 Dev in ComfyUI – Nano Banana 3 Killer? | Image Generation & Editing",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        5,
+        12
+      ]
+    },
+    {
       "video": "6AOFMX-vEK4",
       "title": "ByteDance Seed Audio 1.5 Does Voice, SFX & Music in One 6-Minute Pass! #Shorts",
       "stage": "classification-evidence",
@@ -113,32 +124,26 @@
       ]
     },
     {
-      "video": "9F8JBZJqrfA",
-      "title": "Google Nano Banana 3 Explained | New AI Image Editing Features vs GPT Image | Simplilearn",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        6,
-        9,
-        11
-      ]
-    },
-    {
-      "video": "ICcBU4Of7h0",
-      "title": "Ideogram 4.6 Dev in ComfyUI – Nano Banana 3 Killer? | Image Generation & Editing",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        3,
-        5,
-        12
-      ]
-    },
-    {
       "video": "FBtm_tTtq2Y",
       "title": "Epic Games brings AI asset generation into Unreal Engine 5.9 | Creative AI News",
       "stage": "classification-evidence",
       "evidenceIds": [
         1
       ]
+    },
+    {
+      "video": "g0MSwhsrZg0",
+      "title": "Ideogram releases open-weight image generation and editing model + 6 more AI updates",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "video": "0sHrfn7OEYc",
+      "title": "Free 3D model generation | Tripo 3d ai",
+      "stage": "insufficient-article-source"
     },
     {
       "video": "OZNN85TWzeo",
@@ -154,26 +159,21 @@
       "video": "vKHfm3UYzY0",
       "title": "Google Nano Banana 3 Tutorial 🍌 | How to Access & Create AI Images #NanoBanana3 #GoogleFlow",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "0sHrfn7OEYc",
-      "title": "Free 3D model generation | Tripo 3d ai",
-      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 15,
-  "completedAt": "2026-12-11T18:10:10.647Z",
+  "accepted": 7,
+  "completedAt": "2026-12-12T07:04:55.721Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 20,
+    "runRequests": 9,
     "blockedBy": null,
     "day": {
-      "requests": 35,
-      "reservedMicrousd": 429190
+      "requests": 9,
+      "reservedMicrousd": 120710
     },
     "month": {
-      "requests": 240,
-      "reservedMicrousd": 2959994
+      "requests": 249,
+      "reservedMicrousd": 3080704
     },
     "limits": {
       "dayMicrousd": 500000,
