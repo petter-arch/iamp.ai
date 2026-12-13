@@ -51104,7 +51104,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51139,14 +51139,14 @@
         "checkedAt": "2026-11-24T07:51:00.000Z"
       },
       "releaseWatch": {
-        "checkedAt": "2026-12-12T20:48:09.820Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "current",
         "version": "2.6",
         "url": "https://openai.com/research/index/release/"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
-        "status": "baseline",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
+        "status": "unchanged-unverified",
         "sources": [
           {
             "url": "https://openai.com/index/introducing-images-2-6/",
@@ -51180,9 +51180,9 @@
         "board": "image",
         "variant": "GPT Image 2.6 Sunburst (max)",
         "model": "ChatGPT Images 2.6",
-        "elo": 1266,
+        "elo": 1264,
         "ci": 13,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -51228,7 +51228,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51260,12 +51260,12 @@
         "checkedAt": "2026-11-25T07:08:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
-            "hash": "94caf80ff03d9dcbbd4bbfa72d8a6213df07b46f517bc876c2b71834a029b8a4"
+            "hash": "e0d13ea3b95094a777613d3a84d2fcc936e98dba8974e7ee7409086c3ee5b5cd"
           }
         ]
       },
@@ -51278,7 +51278,7 @@
         "model": "MAI-Image-2.7",
         "elo": 1206,
         "ci": 12,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -51329,11 +51329,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "fields": [
           "n",
@@ -51344,7 +51344,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "fetch-failed"
       },
       "catalogueFacts": {
@@ -51378,7 +51378,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -51449,7 +51449,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51465,7 +51465,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -51497,7 +51497,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -51547,7 +51547,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51562,7 +51562,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -51596,7 +51596,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -51645,7 +51645,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51677,7 +51677,7 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -51711,7 +51711,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -51723,7 +51723,7 @@
         "model": "FLUX 3 Image Klein",
         "elo": 1038,
         "ci": 11,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -51869,7 +51869,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -51884,12 +51884,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://elevenlabs.io",
-            "hash": "c3baff4859b9d9aaf870f94b3b98d918c8778070f7fc9e0e714cef976db8c5aa"
+            "hash": "df9602dba1e3d3ba335faa73458cdd2f309d11f210751d87199f27655ab6ad4b"
           }
         ]
       },
@@ -51913,7 +51913,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -51999,7 +51999,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -52014,12 +52014,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://elevenlabs.io/music",
-            "hash": "f31507e8d6a9079e09f5934a9a37f86a02fa7b496e6070efef98ea8a6b8a2c74"
+            "hash": "6bf38d1e23f55873e2c3619a7538a94c566611a7eb9014b45bcc916016a56c9d"
           }
         ]
       },
@@ -52044,7 +52044,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -52159,7 +52159,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -52175,12 +52175,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
-        "status": "unchanged-unverified",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
+        "status": "baseline",
         "sources": [
           {
             "url": "https://www.heygen.com",
-            "hash": "1c5baa7517e0eac527e124d3c320c035ed1f7d17b1f3f405b4d3eabaf6226d21"
+            "hash": "ff41b2f90f2d43e83ba9eacbd94bc64ac2d3b0425d560c31866b34f94353d2aa"
           }
         ]
       },
@@ -52207,7 +52207,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -52301,7 +52301,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -52320,7 +52320,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -52375,11 +52375,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -52389,7 +52389,7 @@
         "factHash": "a57ac21a197ed761a4e82dbfd71c67fc62221dda7e0f5ea57711d2aed3a14566"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "fetch-failed"
       }
     },
@@ -52468,7 +52468,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:10:00.000Z",
@@ -52483,7 +52483,7 @@
       },
       "lastCheckError": "Fullständig faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -52514,7 +52514,7 @@
         ],
         "monitor": {
           "status": "needs-review",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -52578,7 +52578,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
@@ -52592,7 +52592,7 @@
         "factHash": "1f83e5918b34c5c18c6f6fe15ca3271707d1fe36bde87bc465aee75a7303c520"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -52711,11 +52711,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -52742,7 +52742,7 @@
         "factHash": "41118d45920aa48e4440e22da3209695affd2969087e941f1ddb70d8698a34cb"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -52825,10 +52825,10 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -52848,7 +52848,7 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -52982,11 +52982,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -53017,7 +53017,7 @@
         "factHash": "82add3d310c78c2bc256286c3dd70f2f239701c66a0cd24d93705f4c6f4a763e"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -53034,7 +53034,7 @@
           },
           {
             "url": "https://docs.stability.ai/pricing",
-            "hash": "2ae298a54d00bffaa0b814583c6d5a61d33e8ab283d587ec4d8e38e3569e28c7"
+            "hash": "837cc42c024e0a31b09eee6537b9b677237cee63c00fdbb11060f47ed25cfee3"
           },
           {
             "url": "https://stability.ai/news-updates/sd3-5-large-controlnets",
@@ -53085,7 +53085,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:02:00.000Z",
@@ -53107,12 +53107,12 @@
       },
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://higgsfield.ai",
-            "hash": "7ce85aa9e38a251133ad3d10c2af1d10d8bc128c609eaf0151c4af3bb39e87a5"
+            "hash": "4a8d2c17f331c3e9c609f96c419c7859f48c92a8e49e710ee24859822247dda3"
           }
         ]
       },
@@ -53191,11 +53191,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -53222,12 +53222,12 @@
         "factHash": "ca16daa26e448c95ad13fe2e4b7651fce29d2db0593ac9faf2a6a22287f264c7"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
             "url": "https://www.krea.ai/",
-            "hash": "31ee6c2dd95bbeeef422c5b5784428a24cd708632a4b0ab68ae0418603ad4180"
+            "hash": "1a4d36b88f8cf60b2bccb6071937aa90e9c316d28f145e0fd75e862bebd6063f"
           },
           {
             "url": "https://www.krea.ai/pricing",
@@ -53340,11 +53340,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -53375,7 +53375,7 @@
         "factHash": "78c0a79a28925d829d7d0e1c3c68cf8282dd78eadf465bd7b0eb18e471daf9c9"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -53459,11 +53459,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -53486,7 +53486,7 @@
         "factHash": "c71bbb6a0216d3cb898cf9b7ce59f67d005319bf1b55618d1123f394928a54ec"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -53499,7 +53499,7 @@
           },
           {
             "url": "https://pika.art/learn/pika-2-5-tutorial",
-            "hash": "7d22bc77222127e30a96f2ed5a6a58df9548661cdf2f3608b7080847598d8fd6"
+            "hash": "eee963c10b9e81bf070cbd52c489d47490ca2a4b09c9b26fd9d693e0ccb20199"
           }
         ]
       }
@@ -53650,7 +53650,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -53665,7 +53665,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -53698,7 +53698,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -53710,7 +53710,7 @@
         "model": "Recraft V4.1",
         "elo": 1019,
         "ci": 9,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -53758,7 +53758,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -53789,7 +53789,7 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -53829,7 +53829,7 @@
         ],
         "monitor": {
           "status": "needs-review",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -53876,10 +53876,10 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -53890,7 +53890,7 @@
       },
       "lastCheckError": "Official source HTTP 403",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "fetch-failed"
       }
     },
@@ -53937,7 +53937,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -53959,7 +53959,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54006,7 +54006,7 @@
         "model": "Seedance 2.5",
         "elo": 1152,
         "ci": 11,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54055,7 +54055,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54086,12 +54086,12 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
-        "status": "unchanged-unverified",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
+        "status": "baseline",
         "sources": [
           {
             "url": "https://ideogram.ai/models/4.6/",
-            "hash": "5dafce438b02028297f40c8a8b296be72d5ec7d16bdb700c8a0e79bc4251b7ca"
+            "hash": "99861c0ab8e86e1382f3d8b982241cca14969ee655e14688e82b103c6b330904"
           }
         ]
       },
@@ -54118,7 +54118,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -54130,7 +54130,7 @@
         "model": "Ideogram 4.6",
         "elo": 982,
         "ci": 12,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54178,7 +54178,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -54197,7 +54197,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54255,7 +54255,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -54269,7 +54269,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54285,9 +54285,9 @@
         "board": "video",
         "variant": "Wan 3.0",
         "model": "Wan 3.0",
-        "elo": 1171,
+        "elo": 1170,
         "ci": 11,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54336,7 +54336,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:10:00.000Z",
@@ -54351,7 +54351,7 @@
       },
       "lastCheckError": "Fullständig faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54381,7 +54381,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -54391,9 +54391,9 @@
         "board": "image",
         "variant": "Nano Banana Pro (Gemini 3 Pro Image)",
         "model": "Nano Banana Pro",
-        "elo": 1117,
+        "elo": 1116,
         "ci": 10,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54439,7 +54439,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54459,7 +54459,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54518,7 +54518,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -54530,7 +54530,7 @@
         "model": "Nano Banana 2.1",
         "elo": 1171,
         "ci": 11,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54576,7 +54576,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T05:35:00.000Z",
@@ -54608,8 +54608,8 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
-        "status": "baseline",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
+        "status": "unchanged-unverified",
         "sources": [
           {
             "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
@@ -54626,7 +54626,7 @@
         "model": "Seedream 5.5",
         "elo": 1133,
         "ci": 12,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54678,7 +54678,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "OpenAI HTTP 429",
       "verification": {
         "status": "failed",
@@ -54701,7 +54701,7 @@
         "factHash": "5c0150dd20cf90c989c0eb0479f957909633f0e48868b5f047461c6df9a10745"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54781,11 +54781,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -54808,7 +54808,7 @@
         "factHash": "c281c01a5b9dc916ce11fdb03556778ba07e80e489f427b1f89aa3c7fd917c78"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -54911,11 +54911,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Source outside official domain",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -54942,7 +54942,7 @@
         "factHash": "d1a2d8f0ffb3e983ea07f7ffbf91cb4836d2fc6217c8957850944273b8bd12e5"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "fetch-failed"
       }
     },
@@ -55018,11 +55018,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55049,7 +55049,7 @@
         "factHash": "c0cdb400191d4344ca96105234fde8fd897bbd00452f824f7741cb2bf30c3369"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -55114,7 +55114,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -55134,7 +55134,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55186,7 +55186,7 @@
         ],
         "monitor": {
           "status": "needs-review",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       }
     },
@@ -55235,10 +55235,10 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55262,12 +55262,12 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
             "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
-            "hash": "03d0b1c709806b87dfa7bfafa6e9851a39c8a77ae27a0ba75aa08cf00254236b"
+            "hash": "eef117ccb73c5e9b639387bc1d1a89110e447e9ced17f71bc206f9d0eb17aec7"
           },
           {
             "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE",
@@ -55323,11 +55323,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55342,7 +55342,7 @@
         "factHash": "efc91b6b587d6f8683568ce686060a4f39b697f51fa32c6d513f0526e38292d0"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "fetch-failed"
       }
     },
@@ -55401,11 +55401,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55448,7 +55448,7 @@
         "factHash": "79dd80ffb148c3a070356d69f823517e5f390c44839cf49c1fa76e01a2f2c954"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -55461,11 +55461,11 @@
           },
           {
             "url": "https://help.udio.com/en/articles/10739199-changing-or-canceling-your-subscription",
-            "hash": "dcfa17664c5ce190deadb3413c55f6b1599816313d527c322d79d908f11d5635"
+            "hash": "349eac56bbf74d430041b69ac2ab773589ed25fd4ed4f247adc2aeabb2851005"
           },
           {
             "url": "https://help.udio.com/en/articles/10715838-create-your-first-song",
-            "hash": "f0e2f5a9e9e140fadd0f0bed22d50c4fb7f1446252c65b1e19df1eea05bf83be"
+            "hash": "3bd03fa58f8070342172fc0edfe0646ac7d439a708e5ba1a7a4b7197f3471b92"
           },
           {
             "url": "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics",
@@ -55531,7 +55531,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Source outside official domain",
       "verification": {
         "status": "failed",
@@ -55545,7 +55545,7 @@
         "factHash": "7a06aff4c1127250d7e254bd0caa2737e1aaf4aea549952c9751ee81b5a8326a"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55610,11 +55610,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55629,7 +55629,7 @@
         "factHash": "e37b6800e1959770d2fef5b7f6233d0736da5ee9a612e5a07c82c98dbd80d2ca"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -55733,11 +55733,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55760,7 +55760,7 @@
         "factHash": "7f1d6e96c35a157b6c38cbe7b2546bb15ab921a929aead2af752ab6066ac3017"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -55822,7 +55822,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -55836,7 +55836,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55925,10 +55925,10 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55948,7 +55948,7 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56004,11 +56004,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56039,7 +56039,7 @@
         "factHash": "81a3ce3d81f5a6f76358fd3f3ffaf120984fc29bd9a6f2fe1728dc6fa06c87c4"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56109,11 +56109,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56132,7 +56132,7 @@
         "factHash": "e0336478256282d43cb3d84703dae7eaace36b6be89a7a450228f19e19728cef"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56236,11 +56236,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56259,7 +56259,7 @@
         "factHash": "4d00c2d71e5de15a8cdf824783f5cca131b6f9617202f7a33a3c8e120d07331f"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56347,11 +56347,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56382,7 +56382,7 @@
         "factHash": "8e6c856e164e5cc8f4c6ae4be272921b6235c4bc7ebcc12f2f9ecf40ae677834"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56449,7 +56449,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -56468,7 +56468,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -56516,7 +56516,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-11T22:00:37.883Z"
+          "checkedAt": "2026-12-13T19:58:39.486Z"
         }
       },
       "benchmark": {
@@ -56526,9 +56526,9 @@
         "board": "video",
         "variant": "Gemini Omni Flash 1.2",
         "model": "Gemini Omni 1.2 Flash",
-        "elo": 1149,
+        "elo": 1148,
         "ci": 11,
-        "checkedAt": "2026-12-12T20:48:10.103Z",
+        "checkedAt": "2026-12-13T19:59:01.949Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -56709,11 +56709,11 @@
         }
       },
       "addedAt": "2026-10-06T12:03:43.589Z",
-      "lastAttemptAt": "2026-12-11T22:00:37.883Z",
+      "lastAttemptAt": "2026-12-13T19:58:39.486Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-11T22:00:37.883Z",
+        "attemptedAt": "2026-12-13T19:58:39.486Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56744,7 +56744,7 @@
         "factHash": "7013c552ecd2c343c948464d778de7352e7dfbfacda1d71e8c0d16b64f6cc9cf"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-11T22:00:37.883Z",
+        "checkedAt": "2026-12-13T19:58:39.486Z",
         "status": "changed",
         "sources": [
           {
@@ -56773,9 +56773,47 @@
   ],
   "candidates": [
     {
+      "name": "ChatGPT",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=D99-cPP2C3k",
+        "https://www.youtube.com/watch?v=xpEJdMdZJGs",
+        "https://www.youtube.com/watch?v=dfw2_4Rrkl4",
+        "https://www.youtube.com/watch?v=gVatlvyPAxI",
+        "https://www.youtube.com/watch?v=FKIg7Wtsyp0",
+        "https://www.youtube.com/watch?v=T1Thl6mofGQ",
+        "https://www.youtube.com/watch?v=oWrr9AA2CTk",
+        "https://www.youtube.com/watch?v=vhhGPVmcOm8",
+        "https://www.youtube.com/watch?v=ti0Ie018EWY",
+        "https://www.youtube.com/watch?v=4_veqqIu_f4",
+        "https://www.youtube.com/watch?v=dFvtVoY5ng0",
+        "https://www.youtube.com/watch?v=POD2xZpoZF4",
+        "https://www.youtube.com/watch?v=3A0C5SYA21g",
+        "https://www.youtube.com/watch?v=nVP61eMU6hs",
+        "https://www.youtube.com/watch?v=ZvDcMAs1GM0",
+        "https://www.youtube.com/watch?v=w8FZXhPbrdw",
+        "https://www.youtube.com/watch?v=FYag-G_QUhA",
+        "https://www.youtube.com/watch?v=iLmT0etLETw",
+        "https://www.youtube.com/watch?v=aHPnS-ozJBw",
+        "https://www.youtube.com/watch?v=0tSaHo9_u7E",
+        "https://www.youtube.com/watch?v=4UDonY_Qxjg",
+        "https://www.youtube.com/watch?v=E5JWWSJjP4U",
+        "https://www.youtube.com/watch?v=XAVciuSRUa0",
+        "https://www.youtube.com/watch?v=TDyTf7s7HQs",
+        "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
+        "https://www.youtube.com/watch?v=Z0SgKLjc12E"
+      ],
+      "firstSeen": "2026-09-13T09:08:03.910Z",
+      "lastAttemptAt": "2026-10-25T17:40:49.542Z",
+      "status": "retry",
+      "error": "Invalid model identity",
+      "lastSeenAt": "2026-12-13T14:30:19Z",
+      "attempts": 2,
+      "nextAttemptAt": "2026-10-27T17:40:49.542Z"
+    },
+    {
       "name": "Nano Banana 3",
       "firstSeen": "2026-12-09T19:00:16.880Z",
-      "lastSeenAt": "2026-12-12T16:24:52Z",
+      "lastSeenAt": "2026-12-13T08:48:58Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=ms6LOgSrZGA",
         "https://www.youtube.com/watch?v=WsgkIFV-fx8",
@@ -56803,7 +56841,63 @@
         "https://www.youtube.com/watch?v=B_SvFcpw98M",
         "https://www.youtube.com/watch?v=T7ygi-Be-t8",
         "https://www.youtube.com/watch?v=LTcHXdNneqQ",
-        "https://www.youtube.com/watch?v=m05eDRI9KVI"
+        "https://www.youtube.com/watch?v=m05eDRI9KVI",
+        "https://www.youtube.com/watch?v=wFW-H95BjYs",
+        "https://www.youtube.com/watch?v=25GAvA1dId4"
+      ]
+    },
+    {
+      "name": "HappyWan",
+      "firstSeen": "2026-12-08T16:47:44.256Z",
+      "lastSeenAt": "2026-12-13T08:48:58Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
+        "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+        "https://www.youtube.com/watch?v=TaQ0PLGIQo4",
+        "https://www.youtube.com/watch?v=cuPhYbo-Wuo",
+        "https://www.youtube.com/watch?v=wDAAiRA0N_U",
+        "https://www.youtube.com/watch?v=7hE8j9t-RQA",
+        "https://www.youtube.com/watch?v=9mdLOjNphC8",
+        "https://www.youtube.com/watch?v=q7u5H9NuPqc",
+        "https://www.youtube.com/watch?v=qPeJXZHrdVk",
+        "https://www.youtube.com/watch?v=Ue8Nvnoxrcs",
+        "https://www.youtube.com/watch?v=ChOB20ILnQI",
+        "https://www.youtube.com/watch?v=YYPK58ZJKH0",
+        "https://www.youtube.com/watch?v=jrMQT3tEatc",
+        "https://www.youtube.com/watch?v=0wUeVu4lM3c",
+        "https://www.youtube.com/watch?v=m05eDRI9KVI",
+        "https://www.youtube.com/watch?v=wFW-H95BjYs"
+      ]
+    },
+    {
+      "name": "Higgsfield AI",
+      "firstSeen": "2026-11-11T09:26:31.721Z",
+      "lastSeenAt": "2026-12-13T08:48:58Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=2C9s_M5kETc",
+        "https://www.youtube.com/watch?v=zSZkXU8b-kE",
+        "https://www.youtube.com/watch?v=wFW-H95BjYs"
+      ],
+      "lastAttemptAt": "2026-11-12T09:52:15.682Z",
+      "status": "retry",
+      "error": "Invalid model identity",
+      "attempts": 2,
+      "nextAttemptAt": "2026-11-14T09:52:15.682Z"
+    },
+    {
+      "name": "Vizcom",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-13T05:46:38Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=EVWRt43AKX8"
+      ]
+    },
+    {
+      "name": "Sculta",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-13T05:30:17Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=QlQJRbDnJZY"
       ]
     },
     {
@@ -56927,25 +57021,57 @@
       ]
     },
     {
-      "name": "HappyWan",
-      "firstSeen": "2026-12-08T16:47:44.256Z",
-      "lastSeenAt": "2026-12-11T19:17:41Z",
+      "name": "GPT-6.3 Astra",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-12T01:44:16Z",
       "sourceVideos": [
-        "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
-        "https://www.youtube.com/watch?v=ELwBuZq2dbo",
-        "https://www.youtube.com/watch?v=TaQ0PLGIQo4",
-        "https://www.youtube.com/watch?v=cuPhYbo-Wuo",
-        "https://www.youtube.com/watch?v=wDAAiRA0N_U",
-        "https://www.youtube.com/watch?v=7hE8j9t-RQA",
-        "https://www.youtube.com/watch?v=9mdLOjNphC8",
-        "https://www.youtube.com/watch?v=q7u5H9NuPqc",
-        "https://www.youtube.com/watch?v=qPeJXZHrdVk",
-        "https://www.youtube.com/watch?v=Ue8Nvnoxrcs",
-        "https://www.youtube.com/watch?v=ChOB20ILnQI",
-        "https://www.youtube.com/watch?v=YYPK58ZJKH0",
-        "https://www.youtube.com/watch?v=jrMQT3tEatc",
-        "https://www.youtube.com/watch?v=0wUeVu4lM3c",
-        "https://www.youtube.com/watch?v=m05eDRI9KVI"
+        "https://www.youtube.com/watch?v=M7uO1C06vX0",
+        "https://www.youtube.com/watch?v=9Po8TjqUbg8"
+      ]
+    },
+    {
+      "name": "Blender",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=WdmSvISHQm4",
+        "https://www.youtube.com/watch?v=mqoeh_uojS0",
+        "https://www.youtube.com/watch?v=aeuonpwztss",
+        "https://www.youtube.com/watch?v=af3tpCF8mlI",
+        "https://www.youtube.com/watch?v=BExtQ740QgM",
+        "https://www.youtube.com/watch?v=3LIeUZJBpeo",
+        "https://www.youtube.com/watch?v=9K4xHAg5ZQI",
+        "https://www.youtube.com/watch?v=m787D6i0hbU",
+        "https://www.youtube.com/watch?v=CfHshnwrj2Y",
+        "https://www.youtube.com/watch?v=fCKWqeaWMqM",
+        "https://www.youtube.com/watch?v=9Po8TjqUbg8"
+      ],
+      "firstSeen": "2026-09-19T09:34:19.351Z",
+      "lastAttemptAt": "2026-10-03T10:26:44.648Z",
+      "status": "retry",
+      "error": "Evidence quote missing",
+      "lastSeenAt": "2026-12-12T00:07:35Z"
+    },
+    {
+      "name": "fal MCP",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-12T00:07:35Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=9Po8TjqUbg8"
+      ]
+    },
+    {
+      "name": "GPT Codex",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-12T00:07:35Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=9Po8TjqUbg8"
+      ]
+    },
+    {
+      "name": "ThreeJS",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-12T00:07:35Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=9Po8TjqUbg8"
       ]
     },
     {
@@ -57117,6 +57243,14 @@
       "lastSeenAt": "2026-12-11T02:27:27Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=PWMknTsNRxg"
+      ]
+    },
+    {
+      "name": "Synthesia Syren",
+      "firstSeen": "2026-12-13T19:58:39.486Z",
+      "lastSeenAt": "2026-12-11T01:00:10Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=dcjCSPZspx8"
       ]
     },
     {
@@ -57327,43 +57461,6 @@
       "sourceVideos": [
         "https://www.youtube.com/watch?v=Bf2pAcn394M"
       ]
-    },
-    {
-      "name": "ChatGPT",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=D99-cPP2C3k",
-        "https://www.youtube.com/watch?v=xpEJdMdZJGs",
-        "https://www.youtube.com/watch?v=dfw2_4Rrkl4",
-        "https://www.youtube.com/watch?v=gVatlvyPAxI",
-        "https://www.youtube.com/watch?v=FKIg7Wtsyp0",
-        "https://www.youtube.com/watch?v=T1Thl6mofGQ",
-        "https://www.youtube.com/watch?v=oWrr9AA2CTk",
-        "https://www.youtube.com/watch?v=vhhGPVmcOm8",
-        "https://www.youtube.com/watch?v=ti0Ie018EWY",
-        "https://www.youtube.com/watch?v=4_veqqIu_f4",
-        "https://www.youtube.com/watch?v=dFvtVoY5ng0",
-        "https://www.youtube.com/watch?v=POD2xZpoZF4",
-        "https://www.youtube.com/watch?v=3A0C5SYA21g",
-        "https://www.youtube.com/watch?v=nVP61eMU6hs",
-        "https://www.youtube.com/watch?v=ZvDcMAs1GM0",
-        "https://www.youtube.com/watch?v=w8FZXhPbrdw",
-        "https://www.youtube.com/watch?v=FYag-G_QUhA",
-        "https://www.youtube.com/watch?v=iLmT0etLETw",
-        "https://www.youtube.com/watch?v=aHPnS-ozJBw",
-        "https://www.youtube.com/watch?v=0tSaHo9_u7E",
-        "https://www.youtube.com/watch?v=4UDonY_Qxjg",
-        "https://www.youtube.com/watch?v=E5JWWSJjP4U",
-        "https://www.youtube.com/watch?v=XAVciuSRUa0",
-        "https://www.youtube.com/watch?v=TDyTf7s7HQs",
-        "https://www.youtube.com/watch?v=5ZipC9Qd5Ns"
-      ],
-      "firstSeen": "2026-09-13T09:08:03.910Z",
-      "lastAttemptAt": "2026-10-25T17:40:49.542Z",
-      "status": "retry",
-      "error": "Invalid model identity",
-      "lastSeenAt": "2026-12-09T15:04:38Z",
-      "attempts": 2,
-      "nextAttemptAt": "2026-10-27T17:40:49.542Z"
     },
     {
       "name": "Claude",
@@ -57686,26 +57783,6 @@
       "sourceVideos": [
         "https://www.youtube.com/watch?v=ODd8E9hG5D4"
       ]
-    },
-    {
-      "name": "Blender",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=WdmSvISHQm4",
-        "https://www.youtube.com/watch?v=mqoeh_uojS0",
-        "https://www.youtube.com/watch?v=aeuonpwztss",
-        "https://www.youtube.com/watch?v=af3tpCF8mlI",
-        "https://www.youtube.com/watch?v=BExtQ740QgM",
-        "https://www.youtube.com/watch?v=3LIeUZJBpeo",
-        "https://www.youtube.com/watch?v=9K4xHAg5ZQI",
-        "https://www.youtube.com/watch?v=m787D6i0hbU",
-        "https://www.youtube.com/watch?v=CfHshnwrj2Y",
-        "https://www.youtube.com/watch?v=fCKWqeaWMqM"
-      ],
-      "firstSeen": "2026-09-19T09:34:19.351Z",
-      "lastAttemptAt": "2026-10-03T10:26:44.648Z",
-      "status": "retry",
-      "error": "Evidence quote missing",
-      "lastSeenAt": "2026-12-07T04:56:00Z"
     },
     {
       "name": "Claude Opus 5.5",
@@ -59317,20 +59394,6 @@
       "sourceVideos": [
         "https://www.youtube.com/watch?v=4k5HgZjsecE"
       ]
-    },
-    {
-      "name": "Higgsfield AI",
-      "firstSeen": "2026-11-11T09:26:31.721Z",
-      "lastSeenAt": "2026-11-15T21:08:04Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=2C9s_M5kETc",
-        "https://www.youtube.com/watch?v=zSZkXU8b-kE"
-      ],
-      "lastAttemptAt": "2026-11-12T09:52:15.682Z",
-      "status": "retry",
-      "error": "Invalid model identity",
-      "attempts": 2,
-      "nextAttemptAt": "2026-11-14T09:52:15.682Z"
     },
     {
       "name": "Minecraft 3D Model Generator",
@@ -64005,17 +64068,17 @@
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-13T15:57:51.442Z",
+    "calculatedAt": "2026-12-13T19:58:39.486Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 0.9218655385449861,
-      "mai-image-2-6": 0.1696240486099013,
+      "chatgpt-images-2-0": 0.9067264534879158,
+      "mai-image-2-6": 0.1668384439937628,
       "midjourney-v8-2": 0,
-      "runway-gen-4-5": 1.416171417380417,
+      "runway-gen-4-5": 1.3929147290167834,
       "google-veo-3-1": 0,
-      "flux-2": 0.35319600646371396,
-      "elevenlabs": 2.4797656052637223,
+      "flux-2": 0.34739574150087427,
+      "elevenlabs": 2.439042331803541,
       "elevenmusic": 0,
       "heygen": 0,
       "kling-3-0": 0,
@@ -64025,70 +64088,70 @@
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 8.868314539670864,
+      "higgsfield": 8.722677065966359,
       "krea-ai": 0,
       "spline-ai": 0,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.08644616046596547,
+      "meshy-ai": 0.0850265220030536,
       "magnific-ai": 0,
-      "seedance-2-5": 7.494298991497878,
-      "ideogram-v3": 1.163471651893098,
+      "seedance-2-5": 7.37122591290718,
+      "ideogram-v3": 1.1443648564191067,
       "wan-2-7": 0,
-      "wan-3-0": 0.1837350375330591,
+      "wan-3-0": 0.18071769905486057,
       "nano-banana-pro": 0,
-      "nano-banana-2": 0.13811412725312025,
-      "seedream-4": 0.21073298074587693,
+      "nano-banana-2": 0.1358459857155071,
+      "seedream-4": 0.20727227591805883,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.17819826005445366,
-      "hunyuan3d": 1.6335946398850483,
+      "tripo-3-1": 0.17527184779237448,
+      "hunyuan3d": 1.6067673780253326,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
       "pixverse-v4-5": 0,
       "vidu-q3": 0,
-      "ltx-2": 0.6606850719472586,
+      "ltx-2": 0.6498351517778453,
       "luma-genie": 0,
-      "hitem3d": 0.4868708363458243,
+      "hitem3d": 0.4788753329941316,
       "stable-audio-3-0": 0,
-      "synthesia": 0.7712278724964502,
+      "synthesia": 0.7585625933728424,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.6770350880002818,
+      "gemini-omni-flash": 0.665916664157218,
       "luma-agents": 0
     }
   },
   "profileChecks": {
-    "startedAt": "2026-12-12T20:48:09.820Z",
-    "newsCheckedAt": "2026-12-12T16:53:25.827Z",
+    "startedAt": "2026-12-13T19:58:39.486Z",
+    "newsCheckedAt": "2026-12-13T15:57:51.442Z",
     "total": 49,
-    "attempted": 0,
+    "attempted": 49,
     "cached": 0,
     "health": {
       "stale": 44,
       "failed": 5
     },
     "monitor": {
+      "unchanged-unverified": 20,
       "baseline": 6,
       "fetch-failed": 5,
-      "unchanged-unverified": 20,
       "changed": 18
     },
-    "candidatesPending": 628,
-    "completedAt": "2026-12-12T20:48:10.092Z",
+    "candidatesPending": 635,
+    "completedAt": "2026-12-13T19:59:01.947Z",
     "skipped": 0,
     "benchmarks": {
       "image": {
         "status": "updated",
         "updated": 8,
-        "checkedAt": "2026-12-12T20:48:10.103Z"
+        "checkedAt": "2026-12-13T19:59:01.949Z"
       },
       "video": {
         "status": "updated",
         "updated": 3,
-        "checkedAt": "2026-12-12T20:48:10.103Z"
+        "checkedAt": "2026-12-13T19:59:01.949Z"
       }
     }
   },
