@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-13T05:37:01.612Z",
+  "startedAt": "2026-12-13T15:57:51.442Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 7
     },
     "3d": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "checkedAt": "2026-12-13T15:57:51.442Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-13T05:37:01.612Z",
-      "found": 3
+      "checkedAt": "2026-12-13T15:57:51.442Z",
+      "found": 4
     }
   },
-  "apiCalls": 11,
-  "cacheHits": 128,
+  "apiCalls": 12,
+  "cacheHits": 137,
   "rssChannels": 35,
   "selection": {
-    "fetched": 143,
-    "relevant": 25,
-    "supported": 19
+    "fetched": 148,
+    "relevant": 29,
+    "supported": 23
   },
   "rejected": [
     {
@@ -49,6 +49,16 @@
         0,
         11,
         15
+      ]
+    },
+    {
+      "video": "8lfNEwiC9z0",
+      "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        12,
+        17
       ]
     },
     {
@@ -86,18 +96,38 @@
       ]
     },
     {
-      "video": "8lfNEwiC9z0",
-      "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
-      "stage": "classification-evidence",
+      "video": "OZNN85TWzeo",
+      "title": "REVIVER | 15-Minute AI Film",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "4ZV8CSFKKiU",
+      "title": "Hi3D Flash Is Crazy Fast... But Can You 3D Print the Results?",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "iOsEG5zqjOE",
+      "title": "AI Video Just Solved Character Consistency! #ai #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "siYCe-nT5Mo",
+      "title": "Google Nano Banana 3 🔥 BIG UPDATE! आता AI Image Editing होणार SUPERPOWERFUL! | Gemini Marathi",
+      "stage": "article-evidence",
       "evidenceIds": [
-        4,
-        12,
-        17
+        "1",
+        "3",
+        "6"
       ]
     },
     {
-      "video": "OZNN85TWzeo",
-      "title": "REVIVER | 15-Minute AI Film",
+      "video": "B_jBaVP45o8",
+      "title": "Google Nano Banana 3 Killed Photoshop 🤯 #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "wgwkwI7vSq0",
+      "title": "Google releases Nano Banana 3 with advanced image editing 🚀",
       "stage": "insufficient-article-source"
     },
     {
@@ -106,24 +136,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "_XT8UqF-9dY",
-      "title": "Midjourney V9 قلبت الموازين! 😳",
+      "video": "vsswPfhnsb8",
+      "title": "AI GENERATED CINEMATIC VIDEO | RONEXO STUDIOS | Next Generation AI Filmmaking",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 6,
-  "completedAt": "2026-12-13T05:38:03.435Z",
+  "accepted": 5,
+  "completedAt": "2026-12-13T15:58:39.855Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 11,
+    "runRequests": 12,
     "blockedBy": null,
     "day": {
-      "requests": 11,
-      "reservedMicrousd": 141631
+      "requests": 23,
+      "reservedMicrousd": 283674
     },
     "month": {
-      "requests": 271,
-      "reservedMicrousd": 3355109
+      "requests": 283,
+      "reservedMicrousd": 3497152
     },
     "limits": {
       "dayMicrousd": 500000,
