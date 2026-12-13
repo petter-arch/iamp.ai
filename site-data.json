@@ -1,8 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T16:53:25.827Z",
-  "newsCheckedAt": "2026-12-12T16:53:25.827Z",
+  "updatedAt": "2026-12-13T05:37:01.612Z",
+  "newsCheckedAt": "2026-12-13T05:37:01.612Z",
   "news": [
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "In this tutorial I show you Sculta, a free open-source GitHub tool that lets AI create 3D models for you, with no Blender install. ✅",
+      "evidenceIds": [
+        2,
+        4,
+        9
+      ],
+      "id": "QlQJRbDnJZY",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "Sculta låter AI skapa geometriska 3D-modeller utan Blender",
+      "sum": "Smart Hack AI visar Sculta, ett kostnadsfritt verktyg med öppen källkod som låter AI-agenter skapa solida, geometriska 3D-modeller med enkla kommandon och utan en installerad Blender-version.",
+      "full": "Kanalen Smart Hack AI presenterar Sculta som ett kostnadsfritt verktyg med öppen källkod för AI-baserad skapande av 3D-modeller. Enligt kanalens beskrivning behövs ingen Blender-installation. Verktyget är skrivet i Rust och levereras som en binärfil på cirka 1,7 MB.\n\nSculta kan användas av AI-agenter via en MCP-server. Modeller byggs med enkla kommandon som box, bevel, shell och cut, vilket ger ett kommandoorienterat arbetsflöde för att skapa former och bearbeta geometri.\n\nVerktyget kan rendera en förhandsvisning som PNG utan GPU och exportera resultatet i formaten .glb, .stl, .obj och .3mf. Det gör arbetsflödet relevant för delar, föremål och produktformer, även om beskrivningen särskilt nämner stöd för 3D-utskrift.\n\nSmart Hack AI betonar samtidigt en viktig begränsning: Sculta skapar solida, geometriska modeller och är inte ett verktyg för att skulptera karaktärer. Artikeln bygger på kanalens beskrivning och inte på ett självständigt test av verktyget.",
+      "deep": "Den centrala AI-funktionen är kopplingen till AI-agenter genom en MCP-server. Beskrivningen anger inte vilken AI-agent eller modell som används, hur kommandona tolkas eller vilka begränsningar som gäller för komplexiteten i den genererade geometrin. Därför går det inte att dra slutsatser om modellkvalitet, precision eller produktionsberedskap.\n\nSculta kombinerar textbaserade geometrikommandon med lokal hantering av resultatet: en förhandsvisning kan renderas som PNG utan GPU, och modeller kan sparas i fyra angivna format. Kanalens exempel på kommandon — box, bevel, shell och cut — pekar på ett arbetsflöde för grundläggande solida former snarare än organisk modellering.\n\nBeskrivningen anger att Sculta är ett Rust-baserat GitHub-projekt och hänvisar till projektets källkod. Den innehåller däremot inga uppgifter om version, systemkrav, licensvillkor utöver att projektet är öppet, eller hur installationen genomförs.",
+      "en": {
+        "ttl": "Sculta lets AI create geometric 3D models without Blender",
+        "sum": "Smart Hack AI presents Sculta, a free open-source tool that lets AI agents create solid, geometric 3D models with simple commands and without an installed version of Blender.",
+        "full": "Smart Hack AI presents Sculta as a free, open-source tool for AI-assisted 3D model creation. According to the channel’s description, it does not require a Blender installation. The tool is written in Rust and comes as a binary of roughly 1.7 MB.\n\nSculta can be used by AI agents through an MCP server. Models are built with simple commands such as box, bevel, shell, and cut, providing a command-oriented workflow for creating and modifying geometry.\n\nThe tool can render a PNG preview without a GPU and export results in .glb, .stl, .obj, and .3mf formats. This makes the workflow relevant to parts, objects, and product shapes, although the description specifically mentions 3D printing.\n\nSmart Hack AI also highlights an important limitation: Sculta creates solid, geometric models and is not a character-sculpting tool. This article is based on the channel’s description, not on an independent test of the software.",
+        "deep": "The main AI feature is the connection to AI agents through an MCP server. The description does not state which AI agent or model is used, how commands are interpreted, or what limitations apply to the complexity of the generated geometry. It therefore does not support conclusions about model quality, accuracy, or production readiness.\n\nSculta combines text-based geometry commands with local output handling: a preview can be rendered as a PNG without a GPU, and models can be saved in four listed formats. The channel’s examples — box, bevel, shell, and cut — indicate a workflow for basic solid forms rather than organic modeling.\n\nThe description identifies Sculta as a Rust-based GitHub project and links to its source repository. It does not provide version information, system requirements, licensing details beyond describing the project as open source, or installation instructions."
+      },
+      "cat": "3d",
+      "date": "2026-12-13T05:30:17Z",
+      "meta": "Smart Hack AI · 2026-12-13",
+      "url": "https://www.youtube.com/watch?v=QlQJRbDnJZY",
+      "img": "https://i.ytimg.com/vi/QlQJRbDnJZY/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Smart Hack AI"
+      ],
+      "parts": [],
+      "views": 0,
+      "buzz": 20,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "d528884874858d3521f085c01b08fa595801d2eb3b6ff54b30fa6acd6ff26ce7",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Sculta"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Discover **Google Nano Banana 3** and learn how to use its powerful new AI image generation and editing features in this complete step-by-step tutorial. Google",
+      "evidenceIds": [
+        1,
+        2,
+        6
+      ],
+      "id": "25GAvA1dId4",
+      "tag": "img",
+      "lab": "Bild",
+      "ico": "📷",
+      "ttl": "Nano Banana 3 visar nya funktioner för AI-bildskapande och redigering",
+      "sum": "The Suraj Verse beskriver Google Nano Banana 3 som ett AI-verktyg i Google Gemini för bildskapande och redigering. Funktionerna omfattar bland annat objektredigering, lagerseparering, transparenta bakgrunder, text- och typografikontroll samt HEX-färger.",
+      "full": "The Suraj Verse presenterar Google Nano Banana 3 som ett verktyg för AI-bildskapande och AI-bildredigering i Google Gemini. Enligt kanalens beskrivning riktar sig arbetsflödet till bland andra designers, grafiska formgivare, fotoredigerare och innehållsskapare.\n\nBeskrivningen lyfter fram en ny bildskapandeupplevelse med färdiga stilar och möjlighet att generera flera bildvarianter. Användaren kan också markera specifika objekt för redigering och ändra ett objekts färg utan att skapa om hela bilden. Därutöver ska platta bilder kunna delas upp i individuella, redigerbara lager.\n\nBland de övriga funktionerna nämns generering av bilder med transparent bakgrund, förbättrad text och typografi samt kontroll över varumärkesfärger med HEX-koder. Arbetsflödet omfattar även omgestaltning, storleksändring och borttagning av bildelement.\n\nKanalen beskriver användningsområden som inlägg för sociala medier, YouTube-miniatyrer, produktannonser, marknadsföringsmaterial, affischer, grafisk design, produktmockuper och bakgrundsborttagning. Videon uppges visa funktionerna genom praktiska exempel och ett steg-för-steg-arbetsflöde. Uppgifterna är återgivna från kanalens publicerarbeskrivning; någon självständig testning ingår inte.",
+      "deep": "Enligt The Suraj Verse nås Nano Banana 3 via Google Gemini, och beskrivningen nämner även Google AI Studio och Google AI som relaterade länkar. Den angivna arbetsmodellen kombinerar bildgenerering med riktad redigering: användaren kan välja ett enskilt objekt, byta dess färg, radera bildelement eller ändra bildens storlek utan att hela bilden behöver återskapas.\n\nEtt särskilt fokus ligger på designkontroll. Beskrivningen anger stöd för text, typografi och HEX-färgkoder, vilket kopplas till professionella designer och marknadsföringsmaterial. Den nämner också att en färdig, platt bild kan separeras i individuella redigerbara lager samt att transparenta bakgrunder kan genereras.\n\nVideons innehåll beskrivs som en genomgång av den nya bildskapandeupplevelsen, färdiga stilar, flera variationer och praktiska redigeringsflöden. Beskrivningen anger inte självständiga prestandamätningar, begränsningar, tillgänglighetsvillkor eller något separat produktlanseringsdatum.",
+      "en": {
+        "ttl": "Nano Banana 3 presents new features for AI image creation and editing",
+        "sum": "The Suraj Verse describes Google Nano Banana 3 as an AI tool in Google Gemini for image creation and editing. Features include object editing, layer separation, transparent backgrounds, text and typography control, and HEX colour support.",
+        "full": "The Suraj Verse presents Google Nano Banana 3 as a tool for AI image creation and AI image editing in Google Gemini. According to the channel’s description, the workflow is aimed at designers, graphic designers, photo editors, and content creators.\n\nThe description highlights a new image-creation interface with ready-made styles and the ability to generate multiple image variations. Users can also select specific objects for editing and change an object’s colour without recreating the entire image. Flat images can additionally be separated into individual editable layers.\n\nOther listed features include generating images with transparent backgrounds, improving text and typography, and controlling brand colours with HEX codes. The workflow also covers restyling, resizing, and erasing image elements.\n\nThe channel lists social media posts, YouTube thumbnails, product advertisements, marketing creatives, posters, graphic design, product mockups, and background removal as use cases. The video is described as showing these features through practical examples and a step-by-step workflow. These claims are attributed to the publisher description; no independent testing is included.",
+        "deep": "According to The Suraj Verse, Nano Banana 3 can be accessed through Google Gemini, while the description also mentions Google AI Studio and Google AI as related links. The proposed workflow combines image generation with targeted editing: users can select an individual object, change its colour, erase image elements, or resize an image without recreating the entire composition.\n\nThe description places particular emphasis on design control. It specifies support for text, typography, and HEX colour codes, connecting these capabilities to professional designs and marketing material. It also states that a finished flat image can be separated into individual editable layers and that transparent backgrounds can be generated.\n\nThe video is described as covering the new image-creation interface, ready-made styles, multiple variations, and practical editing workflows. The description does not provide independent performance measurements, availability conditions, limitations, or a separate product release date."
+      },
+      "cat": "foto",
+      "date": "2026-12-13T02:00:32Z",
+      "meta": "The Suraj Verse  · 2026-12-13",
+      "url": "https://www.youtube.com/watch?v=25GAvA1dId4",
+      "img": "https://i.ytimg.com/vi/25GAvA1dId4/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "The Suraj Verse "
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "Introduction to Nano Banana 3"
+        }
+      ],
+      "views": 3,
+      "buzz": 27,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "b618f4c071dc3807aed1fc92e9f4674659fac210de50363bd34b76f22ed2b906",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Nano Banana 3"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Join Camille Morgan in Episode 11 of *Behind the Frame* as she takes a comprehensive look at AI video generation tools, explaining how different settings,",
+      "evidenceIds": [
+        2,
+        5,
+        9
+      ],
+      "id": "90JilWFrEcM",
+      "tag": "vid",
+      "lab": "Film",
+      "ico": "🎬",
+      "ttl": "Så påverkar AI-videomodeller och inställningar resultatet",
+      "sum": "I avsnitt 11 av Behind the Frame går Camille Morgan igenom hur AI-videomodeller, kvalitetslägen och tekniska inställningar påverkar kvalitet, konsekvens och kostnad. Streamsbygambrel beskriver lektionen som en praktisk genomgång inför själva genereringen.",
+      "full": "Streamsbygambrel presenterar avsnitt 11 av Behind the Frame som en utbildande genomgång av AI-videogenerering. Enligt kanalens beskrivning visar Camille Morgan hur olika modeller och deras prestandanivåer kan påverka resultatet, samt varför förståelse för verktygen är lika viktig som den kreativa visionen.\n\nGenomgången tar upp flera genereringslägen: Lightweight, Mini, Draft, Standard och Advanced. Beskrivningen anger inte vilka specifika modeller eller plattformar som används, men framhåller att valen kan få konsekvenser för produktionens kvalitet, konsekvens och kostnad.\n\nTekniska grundvalar står också i centrum. Morgan behandlar bildfrekvens och dess inverkan på rörelser, videoupplösning och visuell kvalitet samt begränsningar för klipplängd. Avsnittet tar dessutom upp referensbilder, start- och slutbilder och keyframes som metoder för att styra en genererad sekvens.\n\nEtt annat fokus är kontinuitet. Enligt Streamsbygambrel handlar lektionen bland annat om att bevara karaktärers konsekvens och skapa kontinuitet mellan scener. Rätt bildformat, filmiska kamerarörelser och effekter ingår också i genomgången. Målet är att hjälpa både nybörjare inom AI-filmskapande och mer erfarna kreatörer att fatta bättre kreativa och tekniska beslut innan de startar en generering.",
+      "deep": "Kanalens beskrivning kopplar inställningarna till tre konkreta produktionsfrågor: kvalitet, konsekvens och kostnad. Den lyfter särskilt fram att valet mellan Lightweight, Mini, Draft, Standard och Advanced kan påverka hur en produktion genomförs, men anger inga exakta skillnader, priser eller prestandavärden mellan lägena.\n\nArbetsflödet som beskrivs bygger på att planera innan genereringen trycks igång. Referensbilder, startbilder, slutbilder och keyframes nämns som kontrollpunkter, medan bildfrekvens, upplösning, klipplängd och bildformat fungerar som tekniska parametrar. Beskrivningen framhåller även att onödig regenerering bör undvikas genom bättre kostnadshantering.\n\nAvsnittet presenteras som en masterclass om AI-video och inte som ett oberoende test av en viss modell eller tjänst. Inga specifika produktnamn, versionsnummer, mätresultat eller lanseringsdatum anges i källmaterialet.",
+      "en": {
+        "ttl": "How AI video models and settings affect results",
+        "sum": "In episode 11 of Behind the Frame, Camille Morgan explains how AI video models, quality modes and technical settings affect quality, consistency and cost. Streamsbygambrel describes the lesson as a practical guide to planning before generation.",
+        "full": "Streamsbygambrel presents episode 11 of Behind the Frame as an educational examination of AI video generation. According to the channel’s description, Camille Morgan explains how different models and performance levels can affect results, and why understanding the tools matters as much as having a creative vision.\n\nThe episode covers several generation modes: Lightweight, Mini, Draft, Standard and Advanced. The description does not identify the specific models or platforms used, but says that these choices can influence production quality, consistency and cost.\n\nTechnical fundamentals are also central. Morgan discusses frame rates and their impact on motion, video resolution and visual quality, as well as clip-duration limitations. The episode also covers reference images, starting and ending frames, and keyframes as ways to control a generated sequence.\n\nAnother focus is continuity. According to Streamsbygambrel, the lesson addresses maintaining character consistency and scene continuity. Aspect-ratio selection, cinematic camera movements and effects are also included. The stated aim is to help both newcomers to AI filmmaking and more experienced creators make better creative and technical decisions before starting a generation.",
+        "deep": "The channel’s description connects the settings to three concrete production concerns: quality, consistency and cost. It specifically highlights the choice between Lightweight, Mini, Draft, Standard and Advanced, but gives no exact differences, prices or performance figures for those modes.\n\nThe described workflow emphasizes planning before generation. Reference images, starting frames, ending frames and keyframes are presented as control points, while frame rate, resolution, clip duration and aspect ratio act as technical parameters. The description also highlights managing costs and reducing unnecessary regeneration.\n\nThe episode is presented as a masterclass about AI video, not as an independent test of a particular model or service. No specific product names, version numbers, measurements or release dates are provided in the source material."
+      },
+      "cat": "film",
+      "date": "2026-12-12T17:07:46Z",
+      "meta": "Streamsbygambrel · 2026-12-12",
+      "url": "https://www.youtube.com/watch?v=90JilWFrEcM",
+      "img": "https://i.ytimg.com/vi/90JilWFrEcM/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Streamsbygambrel"
+      ],
+      "parts": [],
+      "views": 6,
+      "buzz": 30,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "e50fc41d73299bf70c27a8ea16eead5953681dd640e8803f8ffcbfc94ee50661",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": []
+    },
     {
       "editorialStatus": "approved",
       "aiEvidence": "Meet Nano Banana 3, Gemini's latest AI image generation and editing model. 🔥 Edit photos using simple prompts. 🚀 Create stunning YouTube thumbnails and social",
@@ -480,6 +615,196 @@
       "sourceId": null,
       "newPlatforms": [
         "Google Nano Banana 3"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "I started with a simple prompt to create a bus, and what happened next completely blew my mind. From detailed 3D models and realistic materials",
+      "evidenceIds": [
+        2,
+        3,
+        5
+      ],
+      "id": "M7uO1C06vX0",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "GPT-6.3 ASTRA skapar 3D-modeller, riggning och animationer i Blender",
+      "sum": "Code Bear visar hur GPT-6.3 ASTRA används i Blender för att skapa 3D-modeller, material, en riggad karaktär och animationer från textinstruktioner. Genomgången visar också hur två tidigare skapade scener kombineras och vilka misstag AI-modellen fortfarande gör.",
+      "full": "Code Bear visar en arbetsprocess där GPT-6.3 ASTRA används direkt i Blender för AI-baserad 3D-produktion. Demonstrationen börjar med en enkel textinstruktion för att skapa en buss och utvecklas sedan mot mer detaljerade 3D-modeller, realistiska material och kontroll av modellens dimensioner och geometri.\n\nArbetsflödet omfattar även skapandet och riggningen av en 3D-karaktär. Enligt kanalens beskrivning testas modellens förmåga att animera mänskliga fingrar, skapa ansiktsuttryck och få karaktären att röra sig. Code Bear visar dessutom hur en buss och en tidigare skapad karaktärsscen förs samman till en enda animation.\n\nVideon innehåller de använda promptarna, uppdateringar i Blender-fönstret, färdiga renderingar och exempel på fel som AI fortfarande gör. Ett senare exempel är en övergiven viktoriansk växthusscen. Beskrivningen nämner också en jämförelse mellan Eevee och Cycles samt att modellinställningar och användningskostnad tas upp, men ger inga närmare siffror eller tekniska specifikationer.",
+      "deep": "Det centrala i demonstrationen är den stegvisa användningen av GPT-6.3 ASTRA för flera delar av en Blender-baserad 3D-process: först en buss, därefter interiördetaljer och material, sedan en mer detaljerad prompt, kontroll av dimensioner och geometri samt skapande och riggning av en karaktär. Kanalens beskrivning anger att resultatet omfattar både ansiktsuttryck och full animation.\n\nCode Bear uppger att allt som visas skapades inuti Blender och att videon följer både mellanlägen och färdiga renderingar. Två tidigare skapade scener kombineras till en animation, vilket visar ett användningsfall där AI-arbetsflödet inte begränsas till en enskild modell. Samtidigt betonas att demonstrationen även visar kvarvarande fel, så beskrivningen stöder inte slutsatsen att processen är felfri eller helt automatiserad.\n\nBeskrivningen anger inte GPT-6.3 ASTRA:s exakta modellarkitektur, tillgänglighet, lanseringsdatum eller hur kostnaden beräknas. Den nämner modellinställningar och användningskostnad som delar av videon, men utan detaljer som kan återges sakligt här.",
+      "en": {
+        "ttl": "GPT-6.3 ASTRA creates 3D models, rigging and animations in Blender",
+        "sum": "Code Bear shows how GPT-6.3 ASTRA is used in Blender to create 3D models, materials, a rigged character and animations from text instructions. The walkthrough also shows how two previously created scenes are combined and which mistakes the AI model still makes.",
+        "full": "Code Bear presents a workflow in which GPT-6.3 ASTRA is used inside Blender for AI-based 3D production. The demonstration begins with a simple text instruction to create a bus and then moves toward more detailed 3D models, realistic materials, and checks of the model’s dimensions and geometry.\n\nThe workflow also includes creating and rigging a 3D character. According to the channel’s description, the model’s ability to animate human fingers, create facial expressions and make the character move is tested. Code Bear also shows how a bus and a previously created character scene are brought together into a single animation.\n\nThe video includes the prompts used, Blender viewport updates, finished renders and examples of mistakes the AI still makes. A later example is an abandoned Victorian greenhouse scene. The description also mentions a comparison between Eevee and Cycles, as well as model settings and usage cost, but provides no further figures or technical specifications.",
+        "deep": "The central development in the demonstration is the step-by-step use of GPT-6.3 ASTRA for several parts of a Blender-based 3D process: first a bus, followed by interior details and materials, then a more detailed prompt, checks of dimensions and geometry, and the creation and rigging of a character. The channel’s description states that the result includes both facial expressions and full animation.\n\nCode Bear says that everything shown was created inside Blender and that the video follows both intermediate states and finished renders. Two previously created scenes are combined into one animation, showing a use case in which the AI workflow is not limited to a single model. At the same time, the demonstration explicitly shows remaining errors, so the description does not support the conclusion that the process is flawless or fully automated.\n\nThe description does not state GPT-6.3 ASTRA’s exact model architecture, availability, release date or how its cost is calculated. It mentions model settings and usage cost as parts of the video, but gives no details that can be reported here without speculation."
+      },
+      "cat": "3d",
+      "date": "2026-12-12T01:44:16Z",
+      "meta": "Code Bear · 2026-12-12",
+      "url": "https://www.youtube.com/watch?v=M7uO1C06vX0",
+      "img": "https://i.ytimg.com/vi/M7uO1C06vX0/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "Code Bear"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "What GPT-6.3 Astra created in Blender"
+        },
+        {
+          "t": 28,
+          "l": "Creating a bus with a simple prompt"
+        },
+        {
+          "t": 49,
+          "l": "AI builds a vintage bus in real time"
+        },
+        {
+          "t": 96,
+          "l": "Interior details and first render"
+        },
+        {
+          "t": 121,
+          "l": "Testing a highly detailed prompt"
+        },
+        {
+          "t": 165,
+          "l": "Building a modern city bus"
+        },
+        {
+          "t": 234,
+          "l": "Checking dimensions and geometry"
+        },
+        {
+          "t": 268,
+          "l": "Can AI animate human fingers?"
+        },
+        {
+          "t": 293,
+          "l": "Creating and rigging a 3D character"
+        },
+        {
+          "t": 358,
+          "l": "Testing movement and facial expressions"
+        },
+        {
+          "t": 406,
+          "l": "Cinematic animation reveal"
+        },
+        {
+          "t": 422,
+          "l": "Combining the character and bus"
+        },
+        {
+          "t": 460,
+          "l": "The results blew my mind"
+        },
+        {
+          "t": 491,
+          "l": "Final rendered bus animation"
+        },
+        {
+          "t": 502,
+          "l": "Photorealistic abandoned greenhouse"
+        },
+        {
+          "t": 524,
+          "l": "Eevee vs Cycles lighting"
+        },
+        {
+          "t": 552,
+          "l": "AI model settings and usage cost"
+        }
+      ],
+      "views": 41753,
+      "buzz": 75,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "4cbbc16abf78eeca10a31dea048bd507c07a26ea6fd05c60c84113897d582530",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "GPT-6.3 ASTRA"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Open AI released GPT-6.3 Astra and it's a noticeable increase in quality in 3D modeling, rigging, texturing, animation AND speed. I tested making a really",
+      "evidenceIds": [
+        1,
+        9,
+        10
+      ],
+      "id": "9Po8TjqUbg8",
+      "tag": "mdl",
+      "lab": "3D",
+      "ico": "🧊",
+      "ttl": "GPT-6.3 Astra uppges ge stora uppgraderingar för AI-assisterad 3D-spelutveckling",
+      "sum": "Kanalen fal beskriver Open AI:s GPT-6.3 Astra som ett steg framåt för 3D-modellering, riggning, texturering, animation och arbetshastighet. I videon används fal MCP, GPT Codex, Blender och ThreeJS för att snabbt bygga en spelbar 3D-prototyp.",
+      "full": "Kanalen fal fokuserar på Open AI:s GPT-6.3 Astra och dess påstådda förbättringar för AI-assisterad 3D-spelutveckling. Enligt beskrivningen märks uppgraderingarna inom 3D-modellering, riggning, texturering, animation och hastighet. Uppgifterna återges som kanalens beskrivning av arbetet, inte som ett oberoende test.\n\nArbetsflödet börjar med konceptbilder och går vidare till Blender för att skapa en 3D-modell. Därefter behandlas modellens skelett, följt av gång- och flyganimationer. Beskrivningen anger också att fal MCP kopplas till GPT Codex, vilket ingår i det arbetsflöde som visas.\n\nSom konkret användningsfall bygger fal en snabb 3D ThreeJS-prototyp med hjälp av konceptbilder från fal MCP och Blender. Projektet omfattar även konceptbilder för miljön och presenteras slutligen som ett spel med en spelbar demonstration. Videons titel kallar demonstrationen Astra Boy Game Demo.",
+      "deep": "Videons kapitelindelning visar en sammanhängande kedja från 2D-konceptbilder till en 3D-modell, ett Blender-skelett, gång- och flyganimationer samt en miljö och ett ThreeJS-spel. Det ger stöd för att huvudämnet är ett AI-assisterat produktionsflöde för spelprototyper, snarare än en fristående genomgång av enskilda verktyg.\n\nBeskrivningen specificerar inte vilka tekniska modeller, metoder eller kvalitetsmått som ligger bakom förbättringarna. Den anger inte heller någon produktlanseringsdag utöver videons publiceringsdatum och innehåller inga oberoende jämförelser. Det som kan beläggas är därför kanalens uppgift om förbättrad kvalitet och hastighet samt den beskrivna demonstrationen med fal MCP, GPT Codex, Blender och ThreeJS.",
+      "en": {
+        "ttl": "GPT-6.3 Astra said to bring major upgrades to AI-assisted 3D game development",
+        "sum": "The channel fal describes Open AI’s GPT-6.3 Astra as a step forward for 3D modeling, rigging, texturing, animation, and speed. The video uses fal MCP, GPT Codex, Blender, and ThreeJS to build a playable 3D prototype quickly.",
+        "full": "The channel fal focuses on Open AI’s GPT-6.3 Astra and its claimed improvements for AI-assisted 3D game development. According to the description, the upgrades concern 3D modeling, rigging, texturing, animation, and speed. These claims are presented as the channel’s description of its workflow, not as an independent test.\n\nThe workflow starts with concept art and continues in Blender to create a 3D model. The model’s skeleton is then addressed, followed by walking and flying animations. The description also says that fal MCP is connected to GPT Codex as part of the workflow shown.\n\nAs a concrete use case, fal builds a quick 3D ThreeJS prototype using concept art from fal MCP and Blender. The project also includes environment concept art and ends with a playable game demonstration. The video title calls the demonstration Astra Boy Game Demo.",
+        "deep": "The chapter list shows a continuous path from 2D concept art to a 3D model, a Blender skeleton, walking and flying animations, and an environment and ThreeJS game. This supports the conclusion that the main subject is an AI-assisted workflow for game prototypes rather than a standalone overview of individual tools.\n\nThe description does not specify the technical models or methods behind the improvements, nor does it provide quality metrics or independent comparisons. It also does not establish a product release date beyond the video’s publication date. The supported claims are therefore the channel’s statements about improved quality and speed and the described demonstration using fal MCP, GPT Codex, Blender, and ThreeJS."
+      },
+      "cat": "3d",
+      "date": "2026-12-12T00:07:35Z",
+      "meta": "fal · 2026-12-12",
+      "url": "https://www.youtube.com/watch?v=9Po8TjqUbg8",
+      "img": "https://i.ytimg.com/vi/9Po8TjqUbg8/hqdefault.jpg",
+      "plat": "",
+      "platformIds": [],
+      "chans": [
+        "fal"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "Intro"
+        },
+        {
+          "t": 31,
+          "l": "fal 2D Concept Art"
+        },
+        {
+          "t": 80,
+          "l": "Blender 3D Model"
+        },
+        {
+          "t": 176,
+          "l": "Blender Skeleton"
+        },
+        {
+          "t": 254,
+          "l": "Walk and Flying Animations"
+        },
+        {
+          "t": 308,
+          "l": "Environment Concept Art and ThreeJS Game"
+        },
+        {
+          "t": 393,
+          "l": "Gamplay Demo"
+        }
+      ],
+      "views": 37488,
+      "buzz": 75,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "c211d59d7f859da943a365b8ff061147575d13d9b528792d1e7713c9c021db81",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "GPT-6.3 Astra",
+        "fal MCP",
+        "GPT Codex",
+        "Blender",
+        "ThreeJS"
       ]
     },
     {
@@ -2031,6 +2356,89 @@
       "sourceId": null,
       "newPlatforms": [
         "Google Nano Banana 3"
+      ]
+    },
+    {
+      "editorialStatus": "approved",
+      "aiEvidence": "Synthesia Syren works like a video agent, creating complete, branded videos from start to finish. Watch as we build and refine a Christmas chocolate commercial",
+      "evidenceIds": [
+        9,
+        21,
+        24
+      ],
+      "id": "dcjCSPZspx8",
+      "tag": "vid",
+      "lab": "Film",
+      "ico": "🎬",
+      "ttl": "Synthesia Syren skapar kompletta företagsvideor från manus till färdig produktion",
+      "sum": "Kingy AI beskriver Synthesia Syren som en videoagent för att skapa och förfina varumärkesanpassade företagsvideor genom samtal, med manus, visuellt material, voiceovers, rörlig grafik och musik i samma arbetsflöde.",
+      "full": "Kanalen Kingy AI lyfter fram Synthesia Syren som sitt val för företagsinriktad AI-videoproduktion. Enligt kanalens beskrivning fungerar Syren som en videoagent som kan skapa kompletta, varumärkesanpassade videor från början till slut.\n\nArbetsflödet omfattar enligt beskrivningen manus, visuellt material, voiceovers, rörlig grafik och musik. Kingy AI anger också att användaren kan skapa och förfina videor genom samtal, vilket placerar iterativ redigering och varumärkesanpassning i centrum för verktygets användning.\n\nSom konkret exempel beskriver kanalen hur en julreklam för choklad byggs och förfinas med AI. Beskrivningen nämner inte reklamens slutresultat eller någon oberoende kvalitetsbedömning, så uppgifterna bör förstås som kanalens presentation av arbetsflödet.\n\nSynthesia Syren kan enligt beskrivningen användas i sin webbapp eller via ChatGPT och Claude. Kingy AI riktar användningen till bland andra marknadsförare, företagare, filmskapare och innehållsskapare, men framhåller samtidigt att det bästa verktyget beror på användarens arbetsflöde.",
+      "deep": "Beskrivningen positionerar Synthesia Syren som ett sammanhållet produktionssystem snarare än ett verktyg för en enskild videodel. Det som uttryckligen nämns är generering och förfining av flera komponenter: manus, visuellt material, voiceovers, rörlig grafik och musik.\n\nDet samtalsbaserade arbetssättet är en central del av den beskrivna funktionen. Användaren ska kunna skapa och justera varumärkesanpassade videor genom dialog, och samma arbetsflöde uppges vara tillgängligt både i webbappen och genom ChatGPT och Claude. Källan anger inte vilka integrationsbegränsningar, exportformat eller tekniska kvalitetsnivåer som gäller.\n\nVideon nämner även Runway, Google Flow och Kling AI som alternativ för andra användningsområden, men den tillgängliga beskrivningen ger inte tillräckligt med detalj för en separat analys av deras funktioner. Huvudämnet är därför Syren och dess AI-baserade arbetsflöde för kompletta företagsvideor.",
+      "en": {
+        "ttl": "Synthesia Syren creates complete business videos from script to finished production",
+        "sum": "Kingy AI describes Synthesia Syren as a video agent for creating and refining branded business videos through conversation, combining scripts, visuals, voiceovers, motion graphics and music in one workflow.",
+        "full": "Kingy AI presents Synthesia Syren as a choice for business-focused AI video production. According to the channel’s description, Syren works as a video agent that can create complete branded videos from start to finish.\n\nThe workflow includes scripts, visuals, voiceovers, motion graphics and music. Kingy AI also says that users can create and refine videos through conversation, placing iterative editing and brand customization at the center of the described workflow.\n\nAs a concrete example, the channel describes building and refining a Christmas chocolate commercial with AI. The description does not state the final result or provide an independent quality assessment, so these points should be understood as the channel’s presentation of the workflow.\n\nAccording to the description, Synthesia Syren can be used in its web app or through ChatGPT and Claude. Kingy AI identifies marketers, business owners, filmmakers and content creators as potential users, while noting that the best tool depends on the user’s workflow.",
+        "deep": "The description positions Synthesia Syren as an integrated production system rather than a tool for a single video component. The explicitly mentioned functions cover the creation and refinement of scripts, visuals, voiceovers, motion graphics and music.\n\nConversation-based interaction is a central part of the described process. Users are said to be able to create and adjust branded videos through dialogue, with the same workflow available in the web app and through ChatGPT and Claude. The source does not specify integration limitations, export formats or technical quality levels.\n\nThe video also mentions Runway, Google Flow and Kling AI for other use cases, but the available description does not provide enough detail for separate analysis of their functions. The main subject is therefore Syren and its AI-based workflow for complete business videos."
+      },
+      "cat": "film",
+      "date": "2026-12-11T01:00:10Z",
+      "meta": "Kingy AI · 2026-12-11",
+      "url": "https://www.youtube.com/watch?v=dcjCSPZspx8",
+      "img": "https://i.ytimg.com/vi/dcjCSPZspx8/hqdefault.jpg",
+      "plat": "Synthesia",
+      "platformIds": [
+        "synthesia"
+      ],
+      "chans": [
+        "Kingy AI"
+      ],
+      "parts": [
+        {
+          "t": 0,
+          "l": "Best AI Video Generators in 2027 — Introduction"
+        },
+        {
+          "t": 51,
+          "l": "Runway — Best for Cinematic Filmmaking"
+        },
+        {
+          "t": 109,
+          "l": "Google Flow — Best for Creative Control & Editing"
+        },
+        {
+          "t": 205,
+          "l": "Kling AI — Best for Viral Content & Creative Effects"
+        },
+        {
+          "t": 288,
+          "l": "Synthesia Syren — Best AI Video Generator for Business"
+        },
+        {
+          "t": 309,
+          "l": "Creating a Complete AI Christmas Commercial"
+        },
+        {
+          "t": 388,
+          "l": "Editing & Refining Videos with Syren"
+        },
+        {
+          "t": 445,
+          "l": "Best AI Video Generators — Final Comparison"
+        },
+        {
+          "t": 462,
+          "l": "Final Thoughts & Recommendations"
+        }
+      ],
+      "views": 104094,
+      "buzz": 80,
+      "sourceCheckedAt": "2026-12-13T05:37:01.612Z",
+      "sourceBasis": "publisher-description",
+      "sourceHash": "d91ea9236514f9be130056ada3699951c2010735dce006f5e91ae5c6839e81c9",
+      "trusted": false,
+      "sourceId": null,
+      "newPlatforms": [
+        "Synthesia Syren"
       ]
     },
     {
@@ -62621,12 +63029,12 @@
       "id": "corridorcrew",
       "group": "🎬 Film & video",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 7220000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCSpFnDQr88xCZ80N-X7t0nQ",
       "uploadsPlaylist": "UUSpFnDQr88xCZ80N-X7t0nQ",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62641,12 +63049,12 @@
       "id": "filmriot",
       "group": "🎬 Film & video",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 2260000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC6P24bhhCmMPOcujA9PKPTA",
       "uploadsPlaylist": "UU6P24bhhCmMPOcujA9PKPTA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62661,12 +63069,12 @@
       "id": "mattih",
       "group": "🎬 Film & video",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1290000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCbvIIQc5Jo9-jIXnkPe03oA",
       "uploadsPlaylist": "UUbvIIQc5Jo9-jIXnkPe03oA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62681,12 +63089,12 @@
       "id": "aputurelighting",
       "group": "🎬 Film & video",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 381000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCc0D1yh3TGE8dJSLm9VmEdg",
       "uploadsPlaylist": "UUc0D1yh3TGE8dJSLm9VmEdg",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62701,12 +63109,12 @@
       "id": "petermckinnon",
       "group": "📷 Foto & bild",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 6090000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC3DkFux8Iv-aYnTRWzwaiBA",
       "uploadsPlaylist": "UU3DkFux8Iv-aYnTRWzwaiBA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62721,12 +63129,12 @@
       "id": "mangostreet",
       "group": "📷 Foto & bild",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1050000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5bp5_6h-ZxkBz6S_33ZUVg",
       "uploadsPlaylist": "UU5bp5_6h-ZxkBz6S_33ZUVg",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62741,12 +63149,12 @@
       "id": "seantuck",
       "group": "📷 Foto & bild",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 624000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC_43mQmHwHPTBBqImFrWU3Q",
       "uploadsPlaylist": "UU_43mQmHwHPTBBqImFrWU3Q",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62761,12 +63169,12 @@
       "id": "blenderguru",
       "group": "🧊 3D",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 3450000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCOKHwx1VCdgnxwbjyb9Iu1g",
       "uploadsPlaylist": "UUOKHwx1VCdgnxwbjyb9Iu1g",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62781,12 +63189,12 @@
       "id": "polygonrunway",
       "group": "🧊 3D",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 546000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCGSJevmBuDyxjLLOBNaYMGA",
       "uploadsPlaylist": "UUGSJevmBuDyxjLLOBNaYMGA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62801,12 +63209,12 @@
       "id": "cgboost",
       "group": "🧊 3D",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 416000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCWWybvw9jnpOdJq_6wTHryA",
       "uploadsPlaylist": "UUWWybvw9jnpOdJq_6wTHryA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62821,12 +63229,12 @@
       "id": "andrewhuang",
       "group": "🎵 Ljud & musik",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 2370000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCdcemy56JtVTrsFIOoqvV8g",
       "uploadsPlaylist": "UUdcemy56JtVTrsFIOoqvV8g",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62841,12 +63249,12 @@
       "id": "producelikeapro",
       "group": "🎵 Ljud & musik",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 846000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCpyUGZeMUtOvt57UACw3H2g",
       "uploadsPlaylist": "UUpyUGZeMUtOvt57UACw3H2g",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62861,12 +63269,12 @@
       "id": "inthemix",
       "group": "🎵 Ljud & musik",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1210000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCIcCXe3iWo6lq-iWKV40Oug",
       "uploadsPlaylist": "UUIcCXe3iWo6lq-iWKV40Oug",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62881,12 +63289,12 @@
       "id": "curtisjudd",
       "group": "🎵 Ljud & musik",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 234000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC9Tyxi96fEu0ho4mlxOEdOQ",
       "uploadsPlaylist": "UU9Tyxi96fEu0ho4mlxOEdOQ",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62901,12 +63309,12 @@
       "id": "mreflow",
       "group": "🤖 AI-verktyg",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1040000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UChpleBmo18P08aKCIgti38g",
       "uploadsPlaylist": "UUhpleBmo18P08aKCIgti38g",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62921,12 +63329,12 @@
       "id": "mattvidpro",
       "group": "🤖 AI-verktyg",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 305000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UC5Wz4fFacYuON6IKbhSa7Zw",
       "uploadsPlaylist": "UU5Wz4fFacYuON6IKbhSa7Zw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62941,12 +63349,12 @@
       "id": "curiousrefuge",
       "group": "🤖 AI-verktyg",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 280000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UClnFtyUEaxQOCd1s5NKYGFA",
       "uploadsPlaylist": "UUlnFtyUEaxQOCd1s5NKYGFA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62961,12 +63369,12 @@
       "id": "oliviosarikas",
       "group": "🤖 AI-verktyg",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 249000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCCKx8mAHiFus-XYQLy_WnaA",
       "uploadsPlaylist": "UUCKx8mAHiFus-XYQLy_WnaA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -62981,12 +63389,12 @@
       "id": "mkbhd",
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 21500000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCBJycsmduvYEL83R_U4JriQ",
       "uploadsPlaylist": "UUBJycsmduvYEL83R_U4JriQ",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63001,12 +63409,12 @@
       "id": "linustechtips",
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 17000000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
       "uploadsPlaylist": "UUXuqSBlHAE6Xw-yeJA0Tunw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63021,12 +63429,12 @@
       "id": "dave2d",
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 3680000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw",
       "uploadsPlaylist": "UUVYamHliCI9rw1tHR1xbkfw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63041,12 +63449,12 @@
       "id": "snazzylabs",
       "group": "🔧 Teknik & hårdvara",
       "enabled": true,
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1270000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "AI med konkret koppling till kreativt arbete; inga allmänna pryltester",
       "youtubeId": "UCO2x-p9gg9TLKneXlibGR7w",
       "uploadsPlaylist": "UUO2x-p9gg9TLKneXlibGR7w",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63061,12 +63469,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 780000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "uploadsPlaylist": "UUIgnGlGkVRhd4qNFcEwLL4A",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63081,12 +63489,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 282000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCED3hlYdD0SlCff7jJ8tF3Q",
       "uploadsPlaylist": "UUED3hlYdD0SlCff7jJ8tF3Q",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63101,12 +63509,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 778000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC_RovKmk0OCbuZjA8f08opw",
       "uploadsPlaylist": "UU_RovKmk0OCbuZjA8f08opw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63121,12 +63529,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 3560,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCqWZ4KJCEanRytZtqKk0I_w",
       "uploadsPlaylist": "UUqWZ4KJCEanRytZtqKk0I_w",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63141,12 +63549,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 348000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCwSozl89jl2zUDzQ4jGJD3g",
       "uploadsPlaylist": "UUwSozl89jl2zUDzQ4jGJD3g",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63161,12 +63569,12 @@
       "av": "🎬",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 204000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UC9Ryt3XOGYBoAJVsBHNGDzA",
       "uploadsPlaylist": "UU9Ryt3XOGYBoAJVsBHNGDzA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63181,12 +63589,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 513000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCHhYXsLBEVVnbvsq57n1MTQ",
       "uploadsPlaylist": "UUHhYXsLBEVVnbvsq57n1MTQ",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63201,12 +63609,12 @@
       "av": "🤖",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 462000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
       "uploadsPlaylist": "UUNJ1Ymd5yFuUPtn21xtRbbw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63221,12 +63629,12 @@
       "av": "📷",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 5470000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCMrvLMUITAImCHMOhX88PYQ",
       "uploadsPlaylist": "UUMrvLMUITAImCHMOhX88PYQ",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63241,12 +63649,12 @@
       "av": "🎬",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 277000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCNMK68M-Al4hRUcew07TnUA",
       "uploadsPlaylist": "UUNMK68M-Al4hRUcew07TnUA",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63261,12 +63669,12 @@
       "av": "🧊",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 273000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCGKjGGjdl-GzEcFPf1EQwqw",
       "uploadsPlaylist": "UUGKjGGjdl-GzEcFPf1EQwqw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63281,12 +63689,12 @@
       "av": "🎵",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 442000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCzsd4-oyHhNbAXfceOQ5HTw",
       "uploadsPlaylist": "UUzsd4-oyHhNbAXfceOQ5HTw",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     },
     {
@@ -63301,57 +63709,57 @@
       "av": "🔧",
       "bg": "rgba(121,184,230,.14)",
       "sb": "",
-      "subscriberCount": null,
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "subscriberCount": 1850000,
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "scope": "Prioritera foto och film, därefter ljud och 3D. Bred AI-teknik bara med tydlig kreativ relevans.",
       "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg",
       "uploadsPlaylist": "UUbfYPyITQ-7l4upoX8nvctg",
-      "metadataCheckedAt": "2026-12-05T21:53:08.378Z",
+      "metadataCheckedAt": "2026-12-13T05:37:01.612Z",
       "lastError": null
     }
   ],
   "categoryChecks": {
     "foto": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
-      "found": 8
+      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "found": 7
     },
     "3d": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
-      "found": 4
+      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "found": 3
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-12T20:48:09.820Z",
+    "calculatedAt": "2026-12-13T05:37:01.612Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 0.9977049636879637,
-      "mai-image-2-6": 0.18357856778772352,
+      "chatgpt-images-2-0": 0.962073198777363,
+      "mai-image-2-6": 0.17702229252789353,
       "midjourney-v8-2": 0,
-      "runway-gen-4-5": 1.5326760720262156,
+      "runway-gen-4-5": 1.4779384938140443,
       "google-veo-3-1": 0,
-      "flux-2": 0.38225250220308293,
-      "elevenlabs": 2.6837693239506764,
+      "flux-2": 0.3686008398472675,
+      "elevenlabs": 2.5879219130369218,
       "elevenmusic": 0,
       "heygen": 0,
       "kling-3-0": 0,
@@ -63361,38 +63769,38 @@
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 9.597887181834368,
+      "higgsfield": 9.255110837976721,
       "krea-ai": 0,
       "spline-ai": 0,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.09355785608906472,
+      "meshy-ai": 0.09021655615067131,
       "magnific-ai": 0,
-      "seedance-2-5": 8.110835030215481,
-      "ideogram-v3": 1.2591873691646112,
+      "seedance-2-5": 7.821166864230801,
+      "ideogram-v3": 1.2142170924300717,
       "wan-2-7": 0,
-      "wan-3-0": 0.19885043022592808,
+      "wan-3-0": 0.19174873980635626,
       "nano-banana-pro": 0,
-      "nano-banana-2": 0.14947640903613713,
-      "seedream-4": 0.28054715412790016,
+      "nano-banana-2": 0.144138049039642,
+      "seedream-4": 0.21992421280229982,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.19285815679529394,
-      "hunyuan3d": 1.7679861245706276,
+      "tripo-3-1": 0.18597047280641194,
+      "hunyuan3d": 1.704844746860085,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
       "pixverse-v4-5": 0,
       "vidu-q3": 0,
-      "ltx-2": 0.7150378749993295,
+      "ltx-2": 0.6895012059524267,
       "luma-genie": 0,
-      "hitem3d": 0.5269244046846805,
+      "hitem3d": 0.5081059691784753,
       "stable-audio-3-0": 0,
-      "synthesia": 0,
+      "synthesia": 0.8048653900763124,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.7327329633722236,
+      "gemini-omni-flash": 0.7065643367307182,
       "luma-agents": 0
     }
   },
@@ -63430,8 +63838,8 @@
   },
   "newsUpdate": {
     "status": "success",
-    "attemptedAt": "2026-12-12T16:53:25.827Z",
-    "completedAt": "2026-12-12T16:54:39.775Z"
+    "attemptedAt": "2026-12-13T05:37:01.612Z",
+    "completedAt": "2026-12-13T05:38:03.435Z"
   },
   "profileAudit": {
     "completedAt": "2026-11-25T05:41:36.300Z",

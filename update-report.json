@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-12T16:53:25.827Z",
+  "startedAt": "2026-12-13T05:37:01.612Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
-      "found": 8
+      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "found": 7
     },
     "3d": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
+      "checkedAt": "2026-12-13T05:37:01.612Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-12T16:53:25.827Z",
-      "found": 4
+      "checkedAt": "2026-12-13T05:37:01.612Z",
+      "found": 3
     }
   },
   "apiCalls": 11,
-  "cacheHits": 132,
+  "cacheHits": 128,
   "rssChannels": 35,
   "selection": {
     "fetched": 143,
-    "relevant": 26,
-    "supported": 18
+    "relevant": 25,
+    "supported": 19
   },
   "rejected": [
     {
@@ -49,16 +49,6 @@
         0,
         11,
         15
-      ]
-    },
-    {
-      "video": "QiSvwja6nkA",
-      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        15,
-        16,
-        19
       ]
     },
     {
@@ -96,21 +86,13 @@
       ]
     },
     {
-      "video": "FBtm_tTtq2Y",
-      "title": "Epic Games brings AI asset generation into Unreal Engine 5.9 | Creative AI News",
+      "video": "8lfNEwiC9z0",
+      "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
       "stage": "classification-evidence",
       "evidenceIds": [
-        1
-      ]
-    },
-    {
-      "video": "Zv3iHlYsaMs",
-      "title": "Meet Google Nano Banana edit your images without regenerating the entire thing!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        2,
-        3,
-        6
+        4,
+        12,
+        17
       ]
     },
     {
@@ -119,24 +101,29 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "bvd3zDcQ3o4",
-      "title": "New Year 2027 Ai Photo Prompt 🔥😍 | Happy New Year 2027 Photo Editing #chatgpt #shorts #trending",
+      "video": "qmwOjaTssA0",
+      "title": "ChatGPT Photo Editing New Trend 🔥 | Viral AI Photo Editing Prompts | Photo Editing New Trend #shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "_XT8UqF-9dY",
+      "title": "Midjourney V9 قلبت الموازين! 😳",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 8,
-  "completedAt": "2026-12-12T16:54:39.775Z",
+  "accepted": 6,
+  "completedAt": "2026-12-13T05:38:03.435Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 11,
     "blockedBy": null,
     "day": {
-      "requests": 20,
-      "reservedMicrousd": 253484
+      "requests": 11,
+      "reservedMicrousd": 141631
     },
     "month": {
-      "requests": 260,
-      "reservedMicrousd": 3213478
+      "requests": 271,
+      "reservedMicrousd": 3355109
     },
     "limits": {
       "dayMicrousd": 500000,
