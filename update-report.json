@@ -1,62 +1,62 @@
 {
-  "startedAt": "2026-12-14T05:03:40.757Z",
+  "startedAt": "2026-12-14T17:23:54.727Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
-      "found": 6
+      "checkedAt": "2026-12-14T17:23:54.727Z",
+      "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-14T05:03:40.757Z",
+      "checkedAt": "2026-12-14T17:23:54.727Z",
       "found": 4
     }
   },
-  "apiCalls": 9,
-  "cacheHits": 133,
+  "apiCalls": 11,
+  "cacheHits": 143,
   "rssChannels": 35,
   "selection": {
-    "fetched": 147,
-    "relevant": 27,
-    "supported": 20
+    "fetched": 152,
+    "relevant": 33,
+    "supported": 26
   },
   "rejected": [
-    {
-      "video": "9-ac1OqC6ZA",
-      "title": "VIBE Coding ComfyUI - Livestream",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        11,
-        15
-      ]
-    },
     {
       "video": "sOMpe69Zq1Y",
       "title": "One Prompt Built This AAA Shooter",
       "stage": "classification-evidence",
       "evidenceIds": [
         0
+      ]
+    },
+    {
+      "video": "Fna1b6Dy9SM",
+      "title": "Dolby Vision Used to Need a Cinema Camera. Not Anymore.",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        5,
+        10
       ]
     },
     {
@@ -86,23 +86,23 @@
       ]
     },
     {
-      "video": "4jooDD4pC48",
-      "title": "Nano Banana 3: 3 Ways to Make Money With AI Images",
+      "video": "JUbZeVWvd6Y",
+      "title": "Nano Banana 3: Google's AI Image Model Now Edits Like Photoshop",
       "stage": "classification-evidence",
       "evidenceIds": [
-        2,
-        5,
-        9
+        1,
+        7,
+        18
       ]
     },
     {
-      "video": "Fna1b6Dy9SM",
-      "title": "Dolby Vision Used to Need a Cinema Camera. Not Anymore.",
+      "video": "3rR3qt7I0pw",
+      "title": "Nano Banana 3 Is Finally Here: Photoshop Is In Trouble! FULL Guide",
       "stage": "classification-evidence",
       "evidenceIds": [
-        4,
-        5,
-        10
+        1,
+        2,
+        3
       ]
     },
     {
@@ -116,8 +116,23 @@
       "stage": "insufficient-article-source"
     },
     {
+      "video": "LtxDbSiKTY4",
+      "title": "Nano Banana 3 is taking AI creativity to a whole new level!",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "-Weu4Y730Hs",
+      "title": "Hi3D V3.0 Flash: AI 3D Models in 18 Seconds for 3D Printing and Rapid Prototyping",
+      "stage": "insufficient-article-source"
+    },
+    {
       "video": "SD4Qqr1hkmM",
       "title": "Google Nano Banana NEW Features 😱 | Amazing AI Photo Editing Tricks 🔥",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "iOsEG5zqjOE",
+      "title": "AI Video Just Solved Character Consistency! #ai #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -126,42 +141,24 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "hZUHqgkPv-g",
-      "title": "Nano Banana 3 Is Best at Editing, Not Generating — Verdict",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1
-      ]
-    },
-    {
       "video": "vsswPfhnsb8",
       "title": "AI GENERATED CINEMATIC VIDEO | RONEXO STUDIOS | Next Generation AI Filmmaking",
       "stage": "insufficient-article-source"
-    },
-    {
-      "video": "siYCe-nT5Mo",
-      "title": "Google Nano Banana 3 🔥 BIG UPDATE! आता AI Image Editing होणार SUPERPOWERFUL! | Gemini Marathi",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        "1",
-        "3",
-        "6"
-      ]
     }
   ],
-  "accepted": 3,
-  "completedAt": "2026-12-14T05:04:41.687Z",
+  "accepted": 7,
+  "completedAt": "2026-12-14T17:25:20.010Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 9,
+    "runRequests": 11,
     "blockedBy": null,
     "day": {
-      "requests": 9,
-      "reservedMicrousd": 118282
+      "requests": 20,
+      "reservedMicrousd": 259679
     },
     "month": {
-      "requests": 292,
-      "reservedMicrousd": 3615434
+      "requests": 303,
+      "reservedMicrousd": 3756831
     },
     "limits": {
       "dayMicrousd": 500000,
