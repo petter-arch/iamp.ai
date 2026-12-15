@@ -1,46 +1,75 @@
 {
-  "startedAt": "2026-12-15T11:24:41.761Z",
+  "startedAt": "2026-12-15T21:39:30.127Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
+      "checkedAt": "2026-12-15T21:39:30.127Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-15T11:24:41.761Z",
-      "found": 4
+      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "found": 6
     }
   },
-  "apiCalls": 13,
-  "cacheHits": 133,
+  "apiCalls": 8,
+  "cacheHits": 140,
   "rssChannels": 35,
   "selection": {
-    "fetched": 151,
+    "fetched": 153,
     "relevant": 32,
-    "supported": 24
+    "supported": 22
   },
   "rejected": [
+    {
+      "video": "SNiOGPa752Q",
+      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        19,
+        32,
+        34
+      ]
+    },
+    {
+      "video": "26Tp2ACyhsw",
+      "title": "GPT 6.3 Astra just mogged everyone",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        8,
+        12,
+        14
+      ]
+    },
+    {
+      "video": "VC9cfs-8NJs",
+      "title": "Jitter: создать картинку, изменить фон и сразу добавить анимацию",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        4
+      ]
+    },
     {
       "video": "Fna1b6Dy9SM",
       "title": "Dolby Vision Used to Need a Cinema Camera. Not Anymore.",
@@ -69,36 +98,6 @@
       ]
     },
     {
-      "video": "26Tp2ACyhsw",
-      "title": "GPT 6.3 Astra just mogged everyone",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        8,
-        12,
-        14
-      ]
-    },
-    {
-      "video": "SNiOGPa752Q",
-      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        19,
-        32,
-        34
-      ]
-    },
-    {
-      "video": "X1iAoqBtCww",
-      "title": "終於有真・透明背景了！Google Nano Banana 3 實測：去背、生成 GIF 動圖、文字生成零變形！",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        35,
-        41
-      ]
-    },
-    {
       "video": "Q9rWPdaEiFc",
       "title": "[유료광고포함] 같은 사진 넣었는데 3D 메쉬 퀄리티 격차? Tripo Studio vs 일반 AI 3D 비교 #TripoAI #Shorts",
       "stage": "classification-evidence",
@@ -107,12 +106,32 @@
       ]
     },
     {
-      "video": "VC9cfs-8NJs",
-      "title": "Jitter: создать картинку, изменить фон и сразу добавить анимацию",
+      "video": "06e7mQSfPLQ",
+      "title": "Change One Detail in a Picture, Keep the Rest? #shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
-        3,
-        4
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "video": "M0A1o61j06E",
+      "title": "Photoshop is DONE? Google Nano Banana 3 #shorts #photoshop #ai",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "video": "X1iAoqBtCww",
+      "title": "Nano Banana 3 深度實測：竟然比 2.1 退步？去背、GIF、海量小字與人像真實對比",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        35,
+        43
       ]
     },
     {
@@ -121,8 +140,16 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "8lfNEwiC9z0",
-      "title": "GPT 6.3 Astra, HappyWan, Nano Banana 3, Vidu S3, ACE Music: AI NEWS",
+      "video": "inoVjNx8pCY",
+      "title": "Nano Banana 3: 5 Powerful New AI Image Features",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        1
+      ]
+    },
+    {
+      "video": "iOsEG5zqjOE",
+      "title": "AI Video Just Solved Character Consistency! #ai #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -136,49 +163,24 @@
       ]
     },
     {
-      "video": "zVNfdpoKMTE",
-      "title": "🔥 Meshy 7.1 vs Tripo AI – What's the BEST AI 3D Model Generator in 2026? (60% OFF)",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        "5",
-        "6",
-        "9"
-      ]
-    },
-    {
-      "video": "LtxDbSiKTY4",
-      "title": "Nano Banana 3 is taking AI creativity to a whole new level!",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "SD4Qqr1hkmM",
-      "title": "Google Nano Banana NEW Features 😱 | Amazing AI Photo Editing Tricks 🔥",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "iOsEG5zqjOE",
-      "title": "AI Video Just Solved Character Consistency! #ai #shorts",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "cEQJpPRPDqE",
       "title": "GPT-6.3 Astra vs Tripo: Which AI Makes Better 3D Models?",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-15T11:25:52.489Z",
+  "accepted": 3,
+  "completedAt": "2026-12-15T21:40:32.109Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 13,
+    "runRequests": 8,
     "blockedBy": null,
     "day": {
-      "requests": 13,
-      "reservedMicrousd": 156968
+      "requests": 21,
+      "reservedMicrousd": 262365
     },
     "month": {
-      "requests": 316,
-      "reservedMicrousd": 3913799
+      "requests": 324,
+      "reservedMicrousd": 4019196
     },
     "limits": {
       "dayMicrousd": 500000,
