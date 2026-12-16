@@ -1,44 +1,44 @@
 {
-  "startedAt": "2026-12-15T21:39:30.127Z",
+  "startedAt": "2026-12-16T06:58:02.877Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 5
     },
     "3d": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
+      "checkedAt": "2026-12-16T06:58:02.877Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-15T21:39:30.127Z",
-      "found": 6
+      "checkedAt": "2026-12-16T06:58:02.877Z",
+      "found": 5
     }
   },
-  "apiCalls": 8,
-  "cacheHits": 140,
-  "rssChannels": 35,
+  "apiCalls": 10,
+  "cacheHits": 137,
+  "rssChannels": 15,
   "selection": {
-    "fetched": 153,
-    "relevant": 32,
-    "supported": 22
+    "fetched": 141,
+    "relevant": 30,
+    "supported": 23
   },
   "rejected": [
     {
@@ -62,12 +62,22 @@
       ]
     },
     {
-      "video": "VC9cfs-8NJs",
-      "title": "Jitter: создать картинку, изменить фон и сразу добавить анимацию",
+      "video": "06e7mQSfPLQ",
+      "title": "Change One Detail in a Picture, Keep the Rest? #shorts",
       "stage": "classification-evidence",
       "evidenceIds": [
-        3,
-        4
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "video": "M0A1o61j06E",
+      "title": "Photoshop is DONE? Google Nano Banana 3 #shorts #photoshop #ai",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
       ]
     },
     {
@@ -98,45 +108,13 @@
       ]
     },
     {
-      "video": "Q9rWPdaEiFc",
-      "title": "[유료광고포함] 같은 사진 넣었는데 3D 메쉬 퀄리티 격차? Tripo Studio vs 일반 AI 3D 비교 #TripoAI #Shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        4
-      ]
-    },
-    {
-      "video": "06e7mQSfPLQ",
-      "title": "Change One Detail in a Picture, Keep the Rest? #shorts",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "video": "M0A1o61j06E",
-      "title": "Photoshop is DONE? Google Nano Banana 3 #shorts #photoshop #ai",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
-    },
-    {
-      "video": "X1iAoqBtCww",
-      "title": "Nano Banana 3 深度實測：竟然比 2.1 退步？去背、GIF、海量小字與人像真實對比",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        35,
-        43
-      ]
-    },
-    {
       "video": "OZNN85TWzeo",
       "title": "REVIVER | 15-Minute AI Film",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "ME22RPtLaqs",
+      "title": "New Year 2027 Ai Photo Prompt🔥🥰| Chatgpt Se Photo KaiseBanaye #viral #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -148,8 +126,8 @@
       ]
     },
     {
-      "video": "iOsEG5zqjOE",
-      "title": "AI Video Just Solved Character Consistency! #ai #shorts",
+      "video": "cEQJpPRPDqE",
+      "title": "GPT-6.3 Astra vs Tripo: Which AI Makes Better 3D Models?",
       "stage": "insufficient-article-source"
     },
     {
@@ -163,24 +141,29 @@
       ]
     },
     {
-      "video": "cEQJpPRPDqE",
-      "title": "GPT-6.3 Astra vs Tripo: Which AI Makes Better 3D Models?",
-      "stage": "insufficient-article-source"
+      "video": "Nu3XWHXsHAk",
+      "title": "GPT-6.3 Astra: Video & 3D Beast Mode Unleashed 🚀🤖 #pixelpulse #ai #chatgpt #techshorts #openai",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        3,
+        4,
+        5
+      ]
     }
   ],
-  "accepted": 3,
-  "completedAt": "2026-12-15T21:40:32.109Z",
+  "accepted": 4,
+  "completedAt": "2026-12-16T06:59:16.002Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 8,
+    "runRequests": 10,
     "blockedBy": null,
     "day": {
-      "requests": 21,
-      "reservedMicrousd": 262365
+      "requests": 10,
+      "reservedMicrousd": 121730
     },
     "month": {
-      "requests": 324,
-      "reservedMicrousd": 4019196
+      "requests": 334,
+      "reservedMicrousd": 4140926
     },
     "limits": {
       "dayMicrousd": 500000,
