@@ -1,46 +1,56 @@
 {
-  "startedAt": "2026-12-16T22:11:31.427Z",
+  "startedAt": "2026-12-17T08:25:56.183Z",
   "mode": "news",
   "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 7
     },
     "3d": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-16T22:11:31.427Z",
+      "checkedAt": "2026-12-17T08:25:56.183Z",
       "found": 5
     }
   },
-  "apiCalls": 19,
-  "cacheHits": 129,
+  "apiCalls": 8,
+  "cacheHits": 158,
   "rssChannels": 35,
   "selection": {
-    "fetched": 162,
-    "relevant": 36,
+    "fetched": 160,
+    "relevant": 37,
     "supported": 30
   },
   "rejected": [
+    {
+      "video": "LMPo_oh-T1U",
+      "title": "ChatGPT Just Changed How I Use My Computer",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        35,
+        36,
+        47
+      ]
+    },
     {
       "video": "SNiOGPa752Q",
       "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
@@ -62,6 +72,15 @@
       ]
     },
     {
+      "video": "XlSqkGveudw",
+      "title": "Nano Banana 3で商品広告を部分編集｜色・透過・書体の変更を実演",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2
+      ]
+    },
+    {
       "video": "6AOFMX-vEK4",
       "title": "ByteDance Seed Audio 1.5 Does Voice, SFX & Music in One 6-Minute Pass! #Shorts",
       "stage": "classification-evidence",
@@ -79,23 +98,24 @@
       ]
     },
     {
-      "video": "LMPo_oh-T1U",
-      "title": "ChatGPT Just Changed How I Use My Computer",
+      "video": "GYWHm5BYgas",
+      "title": "Did Meshy 7.5 Just Beat Tripo 3.5 at Image to 3D?",
       "stage": "classification-evidence",
       "evidenceIds": [
-        35,
-        36,
-        47
+        0,
+        1,
+        3
       ]
     },
     {
-      "video": "XlSqkGveudw",
-      "title": "Nano Banana 3で商品広告を部分編集｜色・透過・書体の変更を実演",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2
-      ]
+      "video": "VpUembrYrw4",
+      "title": "New style editing Chatgpt prompt |ai editing 🔥✨ photo editing #viral #shorts #chatgpt",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "xfFALCq1Wns",
+      "title": "New Year 2027 Ai Photo Edit 💫❣️| Chatgpt Se New Year Photo Banaye #viral #shorts",
+      "stage": "insufficient-article-source"
     },
     {
       "video": "q9dSkhutJ38",
@@ -118,16 +138,6 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "UAQsyKIem7w",
-      "title": "ChatGPT Skydive - Use Your Mac Just by Talking to It",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "cEQJpPRPDqE",
-      "title": "GPT-6.3 Astra vs Tripo: Which AI Makes Better 3D Models?",
-      "stage": "insufficient-article-source"
-    },
-    {
       "video": "-ioEI9dXyU0",
       "title": "How AI Creators Are Changing the Future of Video Production @HiggsfieldAI  @20VC",
       "stage": "insufficient-article-source"
@@ -136,21 +146,26 @@
       "video": "K6Zzz6XqJyE",
       "title": "【使ってみた】新しいAI音声生成モデル 「Seed Audio 1.5」 がCapCutに登場！",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "lwlylsvdtrg",
+      "title": "Tripo AI vs See3D Art: Which AI 3D Generator Is Better?",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 7,
-  "completedAt": "2026-12-16T22:12:46.439Z",
+  "accepted": 3,
+  "completedAt": "2026-12-17T08:26:54.075Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 19,
+    "runRequests": 8,
     "blockedBy": null,
     "day": {
-      "requests": 29,
-      "reservedMicrousd": 361145
+      "requests": 8,
+      "reservedMicrousd": 96021
     },
     "month": {
-      "requests": 353,
-      "reservedMicrousd": 4380341
+      "requests": 361,
+      "reservedMicrousd": 4476362
     },
     "limits": {
       "dayMicrousd": 500000,
