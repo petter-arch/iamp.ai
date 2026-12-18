@@ -1,44 +1,49 @@
 {
-  "startedAt": "2026-12-18T08:13:56.419Z",
+  "startedAt": "2026-12-18T18:52:19.574Z",
   "mode": "news",
-  "errors": [],
+  "errors": [
+    {
+      "video": "MAkBpsgcjeY",
+      "message": "Unknown platform ID"
+    }
+  ],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 7
     },
     "3d": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
+      "checkedAt": "2026-12-18T18:52:19.574Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-18T08:13:56.419Z",
-      "found": 5
+      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "found": 4
     }
   },
   "apiCalls": 9,
-  "cacheHits": 157,
+  "cacheHits": 151,
   "rssChannels": 35,
   "selection": {
-    "fetched": 165,
-    "relevant": 41,
-    "supported": 28
+    "fetched": 164,
+    "relevant": 39,
+    "supported": 24
   },
   "rejected": [
     {
@@ -62,6 +67,16 @@
       ]
     },
     {
+      "video": "1XM6xhu2R2I",
+      "title": "Deepseek did it again!",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
       "video": "26Tp2ACyhsw",
       "title": "GPT 6.3 Astra just mogged everyone",
       "stage": "classification-evidence",
@@ -69,6 +84,26 @@
         8,
         12,
         14
+      ]
+    },
+    {
+      "video": "VsXlS8TGEqk",
+      "title": "Meta's Muse 2 Changes AI Video FOREVER",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        9,
+        10,
+        16
+      ]
+    },
+    {
+      "video": "BIAmXmd8DBQ",
+      "title": "Muse Video 2: 30-Second AI Clips With Sound Are Here #AI #Meta",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        4,
+        7
       ]
     },
     {
@@ -109,56 +144,6 @@
       ]
     },
     {
-      "video": "R2YAM6dovWI",
-      "title": "What happens when you rotate cheap AI 3D models  #3danimation #3dart #3d #gameplay #cat #food",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        11
-      ]
-    },
-    {
-      "video": "GYWHm5BYgas",
-      "title": "Did Meshy 7.5 Just Beat Tripo 3.5 at Image to 3D?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        1,
-        3
-      ]
-    },
-    {
-      "video": "VsXlS8TGEqk",
-      "title": "Meta's Muse 2 Changes AI Video FOREVER",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        9,
-        10,
-        16
-      ]
-    },
-    {
-      "video": "1XM6xhu2R2I",
-      "title": "Deepseek did it again!",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        4,
-        5,
-        6
-      ]
-    },
-    {
-      "video": "BIAmXmd8DBQ",
-      "title": "Muse Video 2: 30-Second AI Clips With Sound Are Here #AI #Meta",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        3,
-        4,
-        7
-      ]
-    },
-    {
       "video": "4k0mNMGiKPo",
       "title": "Introducing 3D Generation in Ideogram: text and image to 3D models",
       "stage": "classification-evidence",
@@ -169,8 +154,50 @@
       ]
     },
     {
-      "video": "hqNAzfTl8Dw",
-      "title": "☁️ Create Dreamy New Year 2027 AI Photos #funny #comedy #love #whowillbemylifepartnerta",
+      "video": "R2YAM6dovWI",
+      "title": "What happens when you rotate cheap AI 3D models  #3danimation #3dart #3d #gameplay #cat #food",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "video": "e6lLPh6B7ek",
+      "title": "Meta Launched Muse Video 2 But what’s it good for?",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0
+      ]
+    },
+    {
+      "video": "zAfMCWQDFrw",
+      "title": "Free AI PBR materials. AI 3D #Shorts",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        3,
+        4
+      ]
+    },
+    {
+      "video": "4zzQEx6SPWg",
+      "title": "Meta's new video model is insane...",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "video": "NSfjJEpHMnM",
+      "title": "2027 New Beginning AI Photo Editing ✨🎆 #GeminiAI #NewYear2027 #Shorts",
+      "stage": "insufficient-article-source"
+    },
+    {
+      "video": "87ItrD7Tks4",
+      "title": "Alibaba Wan Platform: AI Image and Video Generation Launched",
       "stage": "insufficient-article-source"
     },
     {
@@ -179,39 +206,39 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "yAlQzcfhPt4",
-      "title": "VIRAL NEW YEAR 2027 AI PHOTO EDITING 🔥 | CHATGPT से ऐसी NEW YEAR की PHOTO कैसे बनाएं ",
+      "video": "B4f1LlAowf0",
+      "title": "Gemini Nano Banana 3 Full Tutorial | AI Image Generation & Editing Bangla",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "bFnL3C4O2jg",
-      "title": "How AI Is Creating a New Generation of Filmmakers @HiggsfieldAI  @20VC",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "-ioEI9dXyU0",
-      "title": "How AI Creators Are Changing the Future of Video Production @HiggsfieldAI  @20VC",
+      "video": "-4YZ7Hx63Uc",
+      "title": "AI Image Editing Gets More Precise #shorts",
       "stage": "insufficient-article-source"
     },
     {
       "video": "K6Zzz6XqJyE",
       "title": "【使ってみた】新しいAI音声生成モデル 「Seed Audio 1.5」 がCapCutに登場！",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "mw9VGqOO9bM",
+      "title": "Roblox Devs Need This AI 🤯#roblox #3dmodels #desksetup #rants",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-18T08:14:55.480Z",
+  "accepted": 2,
+  "completedAt": "2026-12-18T18:53:17.052Z",
   "budget": {
     "model": "gpt-5.6-luna",
     "runRequests": 9,
     "blockedBy": null,
     "day": {
-      "requests": 9,
-      "reservedMicrousd": 106167
+      "requests": 18,
+      "reservedMicrousd": 219390
     },
     "month": {
-      "requests": 384,
-      "reservedMicrousd": 4750251
+      "requests": 393,
+      "reservedMicrousd": 4863474
     },
     "limits": {
       "dayMicrousd": 500000,
