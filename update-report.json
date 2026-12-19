@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-18T18:52:19.574Z",
+  "startedAt": "2026-12-19T07:52:56.881Z",
   "mode": "news",
   "errors": [
     {
@@ -9,43 +9,51 @@
   ],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
-      "found": 7
+      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-18T18:52:19.574Z",
+      "checkedAt": "2026-12-19T07:52:56.881Z",
       "found": 4
     }
   },
-  "apiCalls": 9,
+  "apiCalls": 11,
   "cacheHits": 151,
-  "rssChannels": 35,
+  "rssChannels": 12,
   "selection": {
-    "fetched": 164,
-    "relevant": 39,
-    "supported": 24
+    "fetched": 160,
+    "relevant": 44,
+    "supported": 30
   },
   "rejected": [
+    {
+      "video": "e6lLPh6B7ek",
+      "title": "Meta Launched Muse Video 2 But what’s it good for?",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0
+      ]
+    },
     {
       "video": "LMPo_oh-T1U",
       "title": "ChatGPT Just Changed How I Use My Computer",
@@ -97,13 +105,13 @@
       ]
     },
     {
-      "video": "BIAmXmd8DBQ",
-      "title": "Muse Video 2: 30-Second AI Clips With Sound Are Here #AI #Meta",
+      "video": "4zzQEx6SPWg",
+      "title": "Meta's new video model is insane...",
       "stage": "classification-evidence",
       "evidenceIds": [
+        2,
         3,
-        4,
-        7
+        5
       ]
     },
     {
@@ -114,16 +122,6 @@
         2,
         3,
         7
-      ]
-    },
-    {
-      "video": "HaT2XJHJuJ4",
-      "title": "Is Meta Muse Video 2 Actually Good for Filmmaking?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
       ]
     },
     {
@@ -144,34 +142,6 @@
       ]
     },
     {
-      "video": "4k0mNMGiKPo",
-      "title": "Introducing 3D Generation in Ideogram: text and image to 3D models",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "video": "R2YAM6dovWI",
-      "title": "What happens when you rotate cheap AI 3D models  #3danimation #3dart #3d #gameplay #cat #food",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        1,
-        2,
-        11
-      ]
-    },
-    {
-      "video": "e6lLPh6B7ek",
-      "title": "Meta Launched Muse Video 2 But what’s it good for?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0
-      ]
-    },
-    {
       "video": "zAfMCWQDFrw",
       "title": "Free AI PBR materials. AI 3D #Shorts",
       "stage": "classification-evidence",
@@ -181,13 +151,30 @@
       ]
     },
     {
-      "video": "4zzQEx6SPWg",
-      "title": "Meta's new video model is insane...",
+      "video": "nrn4b-ZqILg",
+      "title": "Nano banana 3 has got many new updates for image generation",
       "stage": "classification-evidence",
       "evidenceIds": [
-        2,
-        3,
-        5
+        0
+      ]
+    },
+    {
+      "video": "UIp-bE7JKmY",
+      "title": "Meta Muse Video 2 & Muse Image 2 is INSANE! 🔥 #muse #aitools",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0,
+        1
+      ]
+    },
+    {
+      "video": "4k0mNMGiKPo",
+      "title": "Introducing 3D Generation in Ideogram: text and image to 3D models",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0,
+        1,
+        2
       ]
     },
     {
@@ -201,8 +188,8 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "M36j-BsNlUU",
-      "title": "New Year 2027 Ai Photo Edit 💫❣️| Chatgpt Se New Year Photo Banaye #viral #shorts",
+      "video": "-4YZ7Hx63Uc",
+      "title": "AI Image Editing Gets More Precise #shorts",
       "stage": "insufficient-article-source"
     },
     {
@@ -211,34 +198,55 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "-4YZ7Hx63Uc",
-      "title": "AI Image Editing Gets More Precise #shorts",
+      "video": "M36j-BsNlUU",
+      "title": "New Year 2027 Ai Photo Edit 💫❣️| Chatgpt Se New Year Photo Banaye #viral #shorts",
       "stage": "insufficient-article-source"
     },
     {
-      "video": "K6Zzz6XqJyE",
-      "title": "【使ってみた】新しいAI音声生成モデル 「Seed Audio 1.5」 がCapCutに登場！",
+      "video": "zIC7igKR9oA",
+      "title": "\"I Built an AI 3D Model Generator for Blender (Free Add-on)\"",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "sIwVNEO8KjM",
+      "title": "AI Roblox 3D Model Generator (Prompt to Roblox Studio)",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        1
+      ]
     },
     {
       "video": "mw9VGqOO9bM",
       "title": "Roblox Devs Need This AI 🤯#roblox #3dmodels #desksetup #rants",
       "stage": "insufficient-article-source"
+    },
+    {
+      "video": "eguBLpXoyxQ",
+      "title": "Same picture, two AI 3D sites #shorts #gamedev",
+      "stage": "article-evidence",
+      "evidenceIds": [
+        1
+      ]
+    },
+    {
+      "video": "K6Zzz6XqJyE",
+      "title": "【使ってみた】新しいAI音声生成モデル 「Seed Audio 1.5」 がCapCutに登場！",
+      "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 2,
-  "completedAt": "2026-12-18T18:53:17.052Z",
+  "accepted": 5,
+  "completedAt": "2026-12-19T07:54:47.270Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 9,
+    "runRequests": 11,
     "blockedBy": null,
     "day": {
-      "requests": 18,
-      "reservedMicrousd": 219390
+      "requests": 11,
+      "reservedMicrousd": 135890
     },
     "month": {
-      "requests": 393,
-      "reservedMicrousd": 4863474
+      "requests": 404,
+      "reservedMicrousd": 4999364
     },
     "limits": {
       "dayMicrousd": 500000,
