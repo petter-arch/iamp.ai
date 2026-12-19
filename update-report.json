@@ -1,49 +1,44 @@
 {
-  "startedAt": "2026-12-19T07:52:56.881Z",
+  "startedAt": "2026-12-19T18:23:18.768Z",
   "mode": "news",
-  "errors": [
-    {
-      "video": "MAkBpsgcjeY",
-      "message": "Unknown platform ID"
-    }
-  ],
+  "errors": [],
   "categories": {
     "foto": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 8
     },
     "film": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 8
     },
     "ljud": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 8
     },
     "3d": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 8
     },
     "mdl": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 0
     },
     "tech": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
+      "checkedAt": "2026-12-19T18:23:18.768Z",
       "found": 0
     },
     "robot": {
-      "checkedAt": "2026-12-19T07:52:56.881Z",
-      "found": 4
+      "checkedAt": "2026-12-19T18:23:18.768Z",
+      "found": 3
     }
   },
-  "apiCalls": 11,
-  "cacheHits": 151,
-  "rssChannels": 12,
+  "apiCalls": 1,
+  "cacheHits": 168,
+  "rssChannels": 35,
   "selection": {
-    "fetched": 160,
-    "relevant": 44,
-    "supported": 30
+    "fetched": 167,
+    "relevant": 36,
+    "supported": 24
   },
   "rejected": [
     {
@@ -105,6 +100,23 @@
       ]
     },
     {
+      "video": "nrn4b-ZqILg",
+      "title": "Nano banana 3 has got many new updates for image generation",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0
+      ]
+    },
+    {
+      "video": "UIp-bE7JKmY",
+      "title": "Meta Muse Video 2 & Muse Image 2 is INSANE! 🔥 #muse #aitools",
+      "stage": "classification-evidence",
+      "evidenceIds": [
+        0,
+        1
+      ]
+    },
+    {
       "video": "4zzQEx6SPWg",
       "title": "Meta's new video model is insane...",
       "stage": "classification-evidence",
@@ -112,16 +124,6 @@
         2,
         3,
         5
-      ]
-    },
-    {
-      "video": "uNt7lqwILzY",
-      "title": "Meta Muse 2: is this real cinema now?",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        2,
-        3,
-        7
       ]
     },
     {
@@ -148,33 +150,6 @@
       "evidenceIds": [
         3,
         4
-      ]
-    },
-    {
-      "video": "nrn4b-ZqILg",
-      "title": "Nano banana 3 has got many new updates for image generation",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0
-      ]
-    },
-    {
-      "video": "UIp-bE7JKmY",
-      "title": "Meta Muse Video 2 & Muse Image 2 is INSANE! 🔥 #muse #aitools",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        1
-      ]
-    },
-    {
-      "video": "4k0mNMGiKPo",
-      "title": "Introducing 3D Generation in Ideogram: text and image to 3D models",
-      "stage": "classification-evidence",
-      "evidenceIds": [
-        0,
-        1,
-        2
       ]
     },
     {
@@ -208,38 +183,23 @@
       "stage": "insufficient-article-source"
     },
     {
-      "video": "sIwVNEO8KjM",
-      "title": "AI Roblox 3D Model Generator (Prompt to Roblox Studio)",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1
-      ]
-    },
-    {
-      "video": "mw9VGqOO9bM",
-      "title": "Roblox Devs Need This AI 🤯#roblox #3dmodels #desksetup #rants",
-      "stage": "insufficient-article-source"
-    },
-    {
-      "video": "eguBLpXoyxQ",
-      "title": "Same picture, two AI 3D sites #shorts #gamedev",
-      "stage": "article-evidence",
-      "evidenceIds": [
-        1
-      ]
-    },
-    {
       "video": "K6Zzz6XqJyE",
       "title": "【使ってみた】新しいAI音声生成モデル 「Seed Audio 1.5」 がCapCutに登場！",
       "stage": "insufficient-article-source"
     }
   ],
-  "accepted": 5,
-  "completedAt": "2026-12-19T07:54:47.270Z",
+  "deferredSummaries": 3,
+  "accepted": 0,
+  "deferred": {
+    "reason": "budget",
+    "blockedBy": "month",
+    "unclassified": 10
+  },
+  "completedAt": "2026-12-19T18:23:22.988Z",
   "budget": {
     "model": "gpt-5.6-luna",
-    "runRequests": 11,
-    "blockedBy": null,
+    "runRequests": 0,
+    "blockedBy": "month",
     "day": {
       "requests": 11,
       "reservedMicrousd": 135890
