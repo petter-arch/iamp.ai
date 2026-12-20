@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-19T10:49:26.681Z",
+  "startedAt": "2026-12-20T10:52:46.631Z",
   "mode": "profiles",
   "total": 49,
   "attempted": 49,
@@ -78,14 +78,14 @@
     },
     {
       "platform": "luma-genie",
-      "message": "Official source changed; manual verification needed"
-    },
-    {
-      "platform": "stable-audio-3-0",
-      "message": "Official source changed; manual verification needed"
+      "message": "fetch failed"
     },
     {
       "platform": "hitem3d",
+      "message": "fetch failed"
+    },
+    {
+      "platform": "stable-audio-3-0",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -102,28 +102,28 @@
     }
   ],
   "monitor": {
-    "baseline": 12,
-    "fetch-failed": 5,
-    "unchanged-unverified": 14,
-    "changed": 18
+    "unchanged-unverified": 25,
+    "fetch-failed": 7,
+    "changed": 16,
+    "baseline": 1
   },
   "health": {
-    "stale": 44,
-    "failed": 5
+    "stale": 42,
+    "failed": 7
   },
   "scheduled": 49,
   "skipped": 0,
-  "completedAt": "2026-12-19T10:49:52.537Z",
+  "completedAt": "2026-12-20T10:53:28.579Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-19T10:49:52.545Z"
+      "checkedAt": "2026-12-20T10:53:28.580Z"
     },
     "video": {
       "status": "updated",
       "updated": 3,
-      "checkedAt": "2026-12-19T10:49:52.545Z"
+      "checkedAt": "2026-12-20T10:53:28.580Z"
     }
   }
 }
