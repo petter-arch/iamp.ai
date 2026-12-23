@@ -65,3 +65,10 @@ test('spending guard runs before each HTTP attempt and can stop a retry before s
  await assert.rejects(responseText({apiKey:'fixture-only',model:'gpt-5.6-luna',beforeRequest:async()=>{reserved++;if(reserved>1)throw Error('Budget exhausted');}}),/Budget exhausted/);
  assert.equal(reserved,2);assert.equal(sent,1);
 });
+
+test('API key spending limit is terminal and does not reserve retries',async t=>{
+ let sent=0,reserved=0;
+ t.mock.method(globalThis,'fetch',async()=>{sent++;return new Response(JSON.stringify({error:{code:'api_key_spend_limit_exceeded'}}),{status:429});});
+ await assert.rejects(responseText({apiKey:'fixture-only',beforeRequest:async()=>{reserved++;}}),/quota\/billing limit: api_key_spend_limit_exceeded/);
+ assert.equal(sent,1);assert.equal(reserved,1);
+});

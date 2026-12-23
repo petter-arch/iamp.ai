@@ -17,6 +17,17 @@ for(const model of data.platforms){
  delete model.editorialScores;
  if(Object.values(fields).some(x=>x!==null))model.editorialScores={model:model.n,...fields};
 }
+// Source links/briefs are an independent channel, never editorial history or trend inputs.
+try{
+ const sourceNews=JSON.parse(await readFile('source-news.json','utf8'));
+ if(sourceNews.version!==1||!Array.isArray(sourceNews.entries)||!Array.isArray(sourceNews.sources))throw Error('Invalid source news');
+ data.sourceNews=sourceNews;
+}catch(e){if(e.code!=='ENOENT')throw e;}
+try{
+ const briefs=JSON.parse(await readFile('source-briefs.json','utf8'));
+ if(!Array.isArray(briefs))throw Error('Invalid official briefs');
+ data.sourceNews={...data.sourceNews,briefs};
+}catch(e){if(e.code!=='ENOENT')throw e;}
 publicCatalogue(data);
 await writeFile('_site/site-data.json',JSON.stringify(data,null,2)+'\n');
 const html=await readFile('index.html','utf8');
