@@ -23,11 +23,58 @@ jobs:
           # A queued run must include data saved by the preceding run.
           ref: ${{ github.ref_name }}
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check free source freshness
+        id: source_freshness
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,appendFileSync} from 'node:fs';
+          let fresh=false;
+          try {
+            const previous=JSON.parse(readFileSync('source-news.json','utf8'));
+            const age=Date.now()-Date.parse(previous.checkedAt);
+            fresh=previous.status==='ok'&&Number.isFinite(age)&&age>=0&&age<8*3600000;
+          } catch {}
+          appendFileSync(process.env.GITHUB_OUTPUT,'run='+String(process.env.EVENT_NAME!=='schedule'||!fresh)+'\n');
+          JS
+
+      - name: Refresh free source links
+        if: steps.source_freshness.outputs.run == 'true'
+        run: node source-news.mjs
+        # No paid API keys are available to this step.
+        env:
+          OPENAI_API_KEY: ''
+          YOUTUBE_API_KEY: ''
+
+      - name: Save independent source links
+        if: steps.source_freshness.outputs.run == 'true'
+        run: |
+          git config user.name 'iamp.ai updater'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add source-news.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh free creative AI source links'
+            git pull --rebase
+            git push
+          fi
+
       - name: Decide whether a full update is needed
         id: freshness
         env:
           EVENT_NAME: ${{ github.event_name }}
+          ENABLE_AI_NEWS: ${{ vars.OPENAI_INCLUDED_CREDITS_VERIFIED }}
         run: |
+          # An operator must verify the linked promotional grant and paid-balance protection first.
+          if [ "$ENABLE_AI_NEWS" != "true" ]; then
+            echo "run_update=false" >> "$GITHUB_OUTPUT"
+            echo "AI enrichment paused until included-credit funding is verified; free sources refreshed."
+            exit 0
+          fi
           if [ "$EVENT_NAME" != "schedule" ]; then
             echo "run_update=true" >> "$GITHUB_OUTPUT"
             echo "Manual run: forcing update."
@@ -68,11 +115,6 @@ jobs:
             echo "run_update=true" >> "$GITHUB_OUTPUT"
             echo "News is due ($age seconds old)."
           fi
-
-      - uses: actions/setup-node@v4
-        if: steps.freshness.outputs.run_update == 'true'
-        with:
-          node-version: '22'
 
       - run: node --test *.test.mjs *.test.cjs
         if: steps.freshness.outputs.run_update == 'true'

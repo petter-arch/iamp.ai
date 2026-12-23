@@ -1,0 +1,82 @@
+import {readFile,writeFile,rename} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
+
+// Independent source links, not reviewed articles. No keys, no AI calls, no changes
+// to the editorial archive, news budget, channel registry, or Trendar scores.
+const DAY=86400000;
+const idPattern=/^UC[\w-]{22}$/;
+const videoPattern=/^[\w-]{11}$/;
+const creative=[
+ ['foto',/\b(?:nano banana|seedream|krea image|muse image|midjourney|firefly|ideogram|recraft|ai (?:photo|image|picture)|image (?:generation|editing|model)|text.to.image|image.to.image|flux(?:\s*\d|\b)|chatgpt images)\b/i],
+ ['film',/\b(?:muse video|pixverse|happywan|seedance|kling(?:\s*\d|\s*ai)|veo(?:\s*\d|\b)|runway(?:\s*gen|\s*ai)|higgsfield|sora(?:\s*\d|\b)|wan(?:\s*\d|\s*ai)|ai (?:video|film|animation|filmmaking)|video (?:generation|model|upscal)|image.to.video|text.to.video)\b/i],
+ ['3d',/\b(?:meshy|tripo|ai 3d|3d (?:ai|generation|model generation)|image.to.3d|text.to.3d|project genie)\b/i],
+ ['ljud',/\b(?:fish audio|elevenlabs|suno(?:\s*ai|\s*v\d|\b)|udio|seed audio|ai (?:music|audio|voice|sound)|text.to.speech|voice cloning)\b/i],
+];
+function decode(s){return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(m,k)=>{if(k[0]==='#'){const n=k[1].toLowerCase()==='x'?parseInt(k.slice(2),16):Number(k.slice(1));return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):'\ufffd';}return {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"}[k.toLowerCase()]??m;}).trim();}
+function element(xml,name){const m=xml.match(new RegExp('<'+name+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/'+name+'>'));return m?decode(m[1].replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/,'$1')):'';}
+export function topic(title){if(/\b(?:sale|discount code|giveaway|coupon|black friday|affiliate)\b/i.test(title))return null;return creative.find(([,p])=>p.test(title))?.[0]??null;}
+export function parseFeed(xml,source,now){
+ if(typeof xml!=='string'||xml.length>1000000||!/<feed(?:\s|>)/.test(xml)||!/\<\/feed\>\s*$/.test(xml))throw Error('Invalid Atom feed');
+ const header=xml.split(/<entry(?:\s|>)/)[0];
+ const feedId=element(header,'yt:channelId');
+ if(feedId!==source.youtubeId&&'UC'+feedId!==source.youtubeId)throw Error('Feed identity mismatch');
+ let items=[];
+ for(const m of xml.matchAll(/<entry(?:\s[^>]*)?>([\s\S]*?)<\/entry>/g)){
+  const entry=m[1],id=element(entry,'yt:videoId'),title=element(entry,'title'),published=Date.parse(element(entry,'published')),cat=topic(title);
+  if(!videoPattern.test(id)||!cat||!title||title.length>300||!Number.isFinite(published)||published>now||now-published>30*DAY)continue;
+  items.push({id,title,date:new Date(published).toISOString(),cat,sourceId:source.id,source:source.n,url:'https://www.youtube.com/watch?v='+id});
+ }
+ return items;
+}
+const officialFeed={id:'runway-dev',n:'Runway Dev',url:'https://docs.dev.runwayml.com/changelog.xml'};
+export function parseOfficialFeed(xml,now){
+ if(typeof xml!=='string'||xml.length>2000000||!/<rss(?:\s|>)/.test(xml)||!/\<\/rss\>\s*$/.test(xml)||element(xml,'title')!=='Runway Dev changelog')throw Error('Invalid official RSS');
+ const items=[];
+ for(const m of xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/g)){
+  const item=m[1],title=element(item,'title'),url=element(item,'link'),date=Date.parse(element(item,'pubDate')),cat=topic(title);
+  if(!cat||!title||title.length>300||!/^https:\/\/docs\.dev\.runwayml\.com\/changelog\/#[a-z0-9-]+$/.test(url)||!Number.isFinite(date)||date>now||now-date>30*DAY)continue;
+  items.push({id:'runway-'+createHash('sha256').update(url).digest('hex').slice(0,20),title,date:new Date(date).toISOString(),cat,sourceId:officialFeed.id,source:officialFeed.n,url,kind:'official'});
+ }
+ return items;
+}
+export async function collectSourceNews({registry,site,prior={},now=new Date(),fetcher=globalThis.fetch}){
+ const at=now.toISOString(),ts=+now,metadata=new Map((site.sources||[]).map(s=>[s.id,s]));
+ const sources=registry.channels.filter(s=>s.enabled).map(s=>({...s,youtubeId:metadata.get(s.id)?.handle===s.handle?metadata.get(s.id)?.youtubeId:null})).filter(s=>idPattern.test(s.youtubeId));
+ const known=new Set((site.news||[]).filter(n=>!n.editorialStatus||n.editorialStatus==='approved').map(n=>n.id));
+ const previous=(prior.entries||[]).filter(n=>(videoPattern.test(n.id)||/^runway-[a-f0-9]{20}$/.test(n.id))&&!known.has(n.id)&&Number.isFinite(Date.parse(n.date))&&ts-Date.parse(n.date)<=30*DAY);
+ const rows=[],items=new Map();let cursor=0;
+ async function worker(){
+  while(cursor<sources.length){const source=sources[cursor++];try{
+   const url='https://www.youtube.com/feeds/videos.xml?channel_id='+source.youtubeId;
+   const response=await fetcher(url,{signal:AbortSignal.timeout(18000),redirect:'error'});
+   if(!response.ok)throw Error('HTTP '+response.status);
+   const found=parseFeed(await response.text(),source,ts);
+   rows.push({id:source.id,status:'ok',checkedAt:at,found:found.length});
+   // Preserve an original published date rather than treating edits as new releases.
+   for(const entry of found){if(known.has(entry.id))continue;const old=previous.find(p=>p.id===entry.id);items.set(entry.id,{...entry,date:old?.date??entry.date,stale:false});}
+  }catch(e){rows.push({id:source.id,status:'failed',attemptedAt:at,error:e.message.slice(0,120)});}
+  }
+ }
+ await Promise.all([ ...Array.from({length:Math.min(6,sources.length)},worker), (async()=>{
+  try{
+   const r=await fetcher(officialFeed.url,{signal:AbortSignal.timeout(18000),redirect:'error'});
+   if(!r.ok)throw Error('HTTP '+r.status);
+   const found=parseOfficialFeed(await r.text(),ts);
+   rows.push({id:officialFeed.id,status:'ok',checkedAt:at,found:found.length});
+   for(const entry of found){const old=previous.find(p=>p.id===entry.id);items.set(entry.id,{...entry,date:old?.date??entry.date,stale:false});}
+  }catch(e){rows.push({id:officialFeed.id,status:'failed',attemptedAt:at,error:e.message.slice(0,120)});}
+ })()]);
+ const failed=new Set(rows.filter(r=>r.status==='failed').map(r=>r.id));
+ for(const entry of previous)if(failed.has(entry.sourceId)&&!items.has(entry.id))items.set(entry.id,{...entry,stale:true});
+ const ok=rows.filter(r=>r.status==='ok').length;
+ return {version:1,attemptedAt:at,checkedAt:ok?at:prior.checkedAt??null,status:!ok?'failed':failed.size?'partial':'ok',sources:rows.sort((a,b)=>a.id.localeCompare(b.id)),entries:[...items.values()].sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id)).slice(0,80)};
+}
+async function main(){
+ const read=async f=>JSON.parse(await readFile(f,'utf8'));
+ let prior={};try{prior=await read('source-news.json');}catch(e){if(e.code!=='ENOENT')throw e;}
+ const data=await collectSourceNews({registry:await read('sources.json'),site:await read('site-data.json'),prior});
+ await writeFile('source-news.json.tmp',JSON.stringify(data,null,2)+'\n');await rename('source-news.json.tmp','source-news.json');
+ console.log('Free source news:',data.entries.length,'links;',data.sources.filter(s=>s.status==='ok').length,'successful sources,',data.sources.filter(s=>s.status==='failed').length,'failed. No AI calls.');
+}
+if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await main();

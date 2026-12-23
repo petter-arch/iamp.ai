@@ -24,7 +24,7 @@ export async function responseText({apiKey = process.env.OPENAI_API_KEY, beforeR
     if (response.status === 429) {
       try { code = (await response.clone().json())?.error?.code || ''; } catch {}
     }
-    const quotaCodes = new Set(['insufficient_quota', 'credit_balance_exhausted', 'organization_usage_limit_exceeded', 'organization_spend_limit_exceeded', 'project_spend_limit_exceeded']);
+    const quotaCodes = new Set(['insufficient_quota', 'credit_balance_exhausted', 'organization_usage_limit_exceeded', 'organization_spend_limit_exceeded', 'project_spend_limit_exceeded','api_key_spend_limit_exceeded']);
     if (quotaCodes.has(code)) throw Error('OpenAI quota/billing limit: ' + code);
     if ((response.status === 429 || response.status >= 500) && attempt < 2) {
       await sleep(retryDelay(response.headers.get('retry-after'), attempt));
