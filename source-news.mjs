@@ -43,7 +43,7 @@ export function parseFeed(xml,source,now){
   if(!videoPattern.test(id)||!cat||!title||title.length>300||!Number.isFinite(published)||published>now||now-published>30*DAY)continue;
   const description=element(entry,'media:description').replace(/\r\n?/g,'\n');
   items.push({id,title,date:new Date(published).toISOString(),cat,sourceId:source.id,source:source.n,url:'https://www.youtube.com/watch?v='+id,
-   img:videoThumbnail(entry,id),description,parts:chapters(description,0)});
+   img:videoThumbnail(entry,id),description,parts:chapters(description,0),...(description?{metadataSource:'youtube-feed'}:{})});
  }
  return items;
 }
@@ -72,7 +72,19 @@ export async function collectSourceNews({registry,site,prior={},now=new Date(),f
    const found=parseFeed(await response.text(),source,ts);
    rows.push({id:source.id,status:'ok',checkedAt:at,found:found.length});
    // Preserve an original published date rather than treating edits as new releases.
-   for(const entry of found){if(known.has(entry.id))continue;const old=previous.find(p=>p.id===entry.id);items.set(entry.id,{...entry,date:old?.date??entry.date,stale:false});}
+   for(const entry of found){
+    if(known.has(entry.id))continue;
+    const old=previous.find(p=>p.id===entry.id&&p.sourceId===entry.sourceId);
+    if(old&&!entry.description){
+     if(old.metadataAttemptedAt)entry.metadataAttemptedAt=old.metadataAttemptedAt;
+     if(old.description){
+      entry.description=old.description;
+      entry.parts=old.parts??chapters(old.description,0);
+      entry.metadataSource=old.metadataSource??'youtube-feed';
+     }
+    }
+    items.set(entry.id,{...entry,date:old?.date??entry.date,stale:false});
+   }
   }catch(e){rows.push({id:source.id,status:'failed',attemptedAt:at,error:e.message.slice(0,120)});}
   }
  }
@@ -90,10 +102,87 @@ export async function collectSourceNews({registry,site,prior={},now=new Date(),f
  const ok=rows.filter(r=>r.status==='ok').length;
  return {version:1,attemptedAt:at,checkedAt:ok?at:prior.checkedAt??null,status:!ok?'failed':failed.size?'partial':'ok',sources:rows.sort((a,b)=>a.id.localeCompare(b.id)),entries:[...items.values()].sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id)).slice(0,80)};
 }
+// Stop reading as soon as the public page's player data script is complete.
+// The decoded page is temporary; the feed stores only the publisher metadata.
+async function playerData(response) {
+ const reader=response.body?.getReader();
+ if(!reader)return null;
+ const decoder=new TextDecoder(),limit=5*1024*1024;
+ let html='',bytes=0,start=-1,scanFrom=0;
+ try {
+  while(bytes<limit){
+   const {done,value}=await reader.read();
+   if(done)break;
+   const chunk=value.subarray(0,limit-bytes);
+   const priorLength=html.length;
+   html+=decoder.decode(chunk,{stream:true});
+   bytes+=chunk.byteLength;
+   if(start<0){
+    const assignment=/\bytInitialPlayerResponse\s*=\s*(?=\{)/.exec(html.slice(scanFrom));
+    if(assignment)start=scanFrom+assignment.index+assignment[0].length;
+    scanFrom=Math.max(0,html.length-128);
+   }
+   if(start>=0&&html.indexOf('</script>',Math.max(start,priorLength-8))!==-1)break;
+  }
+ } finally { await reader.cancel().catch(()=>{}); }
+ if(start<0)return null;
+ // A page may place other JavaScript after the JSON assignment. Read precisely
+ // one JSON object, respecting braces and escaped quotes inside string values.
+ let depth=0,quoted=false;
+ for(let i=start;i<html.length;i++){
+  const c=html[i];
+  if(quoted){
+   if(c==='\\')i++;
+   else if(c==='"')quoted=false;
+  }else if(c==='"')quoted=true;
+  else if(c==='{')depth++;
+  else if(c==='}'&&--depth===0)return JSON.parse(html.slice(start,i+1));
+ }
+ return null;
+}
+
+export async function enrichVideoMetadata(data,{site,now=new Date(),fetcher=globalThis.fetch}) {
+ const entries=[...data.entries],at=now.toISOString();
+ const channels=new Map((site.sources||[]).map(s=>[s.id,s.youtubeId]));
+ const pending=[];
+ for(const [index,entry] of entries.entries()){
+  if(!videoPattern.test(entry.id)||entry.url!=='https://www.youtube.com/watch?v='+entry.id||entry.description)continue;
+  const last=Date.parse(entry.metadataAttemptedAt)||0;
+  if(+now-last>=DAY)pending.push({index,last});
+ }
+ pending.sort((a,b)=>a.last-b.last);
+ const queue=pending.slice(0,12);
+ async function worker(){
+  while(queue.length){
+   const {index}=queue.shift(),entry=entries[index];
+   entries[index]={...entry,metadataAttemptedAt:at};
+   try {
+    const response=await fetcher(entry.url,{redirect:'error',signal:AbortSignal.timeout(12000),headers:{Accept:'text/html'}});
+    if(!response.ok){await response.body?.cancel();continue;}
+    const player=await playerData(response),details=player?.videoDetails;
+    const expectedChannel=channels.get(entry.sourceId);
+    if(player?.playabilityStatus?.status!=='OK'||details?.videoId!==entry.id||!idPattern.test(details.channelId)||
+     (expectedChannel&&details.channelId!==expectedChannel)||typeof details.shortDescription!=='string')continue;
+    const description=details.shortDescription.replace(/\r\n?/g,'\n').trim();
+    const duration=Number(details.lengthSeconds);
+    entries[index]={...entries[index],img:entry.img||videoThumbnail('',entry.id),description,
+     parts:chapters(description,Number.isFinite(duration)&&duration>0?duration:0),metadataSource:'youtube-watch'};
+   }catch{
+    // Unavailable pages, consent flows and unrecognized payloads can be retried
+    // on a later day. They do not change the channel feed's own health status.
+   }
+  }
+ }
+ await Promise.all([worker(),worker()]);
+ return {...data,entries};
+}
+
 async function main(){
  const read=async f=>JSON.parse(await readFile(f,'utf8'));
  let prior={};try{prior=await read('source-news.json');}catch(e){if(e.code!=='ENOENT')throw e;}
- const data=await collectSourceNews({registry:await read('sources.json'),site:await read('site-data.json'),prior});
+ const site=await read('site-data.json');
+ const links=await collectSourceNews({registry:await read('sources.json'),site,prior});
+ const data=await enrichVideoMetadata(links,{site});
  await writeFile('source-news.json.tmp',JSON.stringify(data,null,2)+'\n');await rename('source-news.json.tmp','source-news.json');
  console.log('Free source news:',data.entries.length,'links;',data.sources.filter(s=>s.status==='ok').length,'successful sources,',data.sources.filter(s=>s.status==='failed').length,'failed. No AI calls.');
 }
