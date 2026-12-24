@@ -6,7 +6,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
-import {collectSourceNews,parseFeed,parseOfficialFeed} from './source-news.mjs';
+import {collectSourceNews,enrichVideoMetadata,parseFeed,parseOfficialFeed} from './source-news.mjs';
 const require=createRequire(import.meta.url),ui=require('./profile-health.js');
 const run=promisify(execFile),now=new Date('2026-12-23T09:00:00Z'),channel='UC'+'x'.repeat(22),source={id:'curiousrefuge',n:'Curious Refuge',handle:'@curiousrefuge',enabled:true,youtubeId:channel};
 const feed=(body)=>'<feed><yt:channelId>'+channel.slice(2)+'</yt:channelId>'+body+'</feed>';
@@ -85,6 +85,91 @@ test('the free refresh enriches an existing link and keeps the original date and
  const offline = await collectSourceNews({...inputs,prior:fresh,fetcher:async () => new Response('',{status:503})});
  assert.equal(offline.status,'failed');
  assert.deepEqual(offline.entries.find(row => row.id === id),{...video,stale:true});
+});
+
+function sourceVideo(id) {
+ return {
+  id,title:'Seedance video',date:'2026-12-20T08:00:00.000Z',cat:'film',
+  sourceId:source.id,source:source.n,url:`https://www.youtube.com/watch?v=${id}`,stale:true
+ };
+}
+function watchPage(id, overrides = {}) {
+ const videoDetails = {
+  videoId:id,channelId:channel,lengthSeconds:'180',title:'Seedance video',
+  shortDescription:'Filmed by the creator\n0:00 Intro\n1:40 Render\n3:00 Outside the video',
+  ...overrides
+ };
+ return new Response(`<html><script>var ytInitialPlayerResponse = ${JSON.stringify({playabilityStatus:{status:'OK'},videoDetails})};</script></html>`);
+}
+
+test('a public watch page can restore chapters after an outage without changing feed freshness or publishing date', async () => {
+ const video = sourceVideo('video123456');
+ const data = {status:'failed',sources:[{id:source.id,status:'failed'}],checkedAt:null,entries:[video]};
+ const site = {sources:[source]};
+ const requested = [];
+ const enriched = await enrichVideoMetadata(data,{site,now,fetcher:async (url,options) => {
+  requested.push(url);
+  assert.equal(options?.headers?.authorization,undefined);
+  return watchPage(video.id);
+ }});
+ assert.deepEqual(requested,[video.url]);
+ const row = enriched.entries[0];
+ assert.deepEqual(row.parts,[{t:0,l:'Intro'},{t:100,l:'Render'}]);
+ assert.match(row.description,/Filmed by the creator/);
+ assert.equal(row.metadataSource,'youtube-watch');
+ assert.equal(row.stale,true);
+ assert.equal(row.date,video.date);
+ assert.equal(enriched.status,'failed');
+ assert.deepEqual(enriched.sources,data.sources);
+ assert.equal(enriched.checkedAt,null);
+
+ // A newer Atom entry can temporarily omit its media group. Retain the verified
+ // publisher text until the publisher supplies a new description.
+ const restored = await collectSourceNews({
+  registry:{channels:[source]},site,prior:enriched,now,fetcher:async url =>
+   url.startsWith('https://www.youtube.com/feeds/') ? new Response(feed(entry(video.id,'Seedance video'))) : new Response(rss)
+ });
+ const retained = restored.entries.find(item => item.id === video.id);
+ assert.equal(retained.description,row.description);
+ assert.deepEqual(retained.parts,row.parts);
+ assert.equal(retained.date,video.date);
+ const repeated = [];
+ await enrichVideoMetadata(restored,{site,now,fetcher:async url => { repeated.push(url); return watchPage(video.id); }});
+ assert.deepEqual(repeated,[]);
+});
+
+test('fallback verifies both video and channel, throttles failed attempts and ignores unrelated URLs and existing descriptions', async () => {
+ const wrongVideo = sourceVideo('video123450'), wrongChannel = sourceVideo('video123451'), unavailable = sourceVideo('video123452');
+ const feedOnly = {...sourceVideo('video123453'),description:'An original description without any chapter markers.',parts:[]};
+ const unrelated = {...sourceVideo('video123454'),url:'https://example.com/video123454'};
+ const [official] = parseOfficialFeed(rss,+now);
+ const site = {sources:[source]}, data = {entries:[wrongVideo,wrongChannel,unavailable,feedOnly,unrelated,official]};
+ const requested = [];
+ const fetcher = async url => {
+  requested.push(url);
+  if (url === wrongVideo.url) return watchPage('other123456');
+  if (url === wrongChannel.url) return watchPage(wrongChannel.id,{channelId:'UC'+'z'.repeat(22)});
+  return new Response('',{status:503});
+ };
+ const result = await enrichVideoMetadata(data,{site,now,fetcher});
+ assert.deepEqual(requested.slice().sort(),[wrongVideo.url,wrongChannel.url,unavailable.url].sort());
+ for (const original of [wrongVideo,wrongChannel,unavailable]) {
+  const updated = result.entries.find(item => item.id === original.id);
+  assert.equal(updated.description || '','');
+  assert.deepEqual(updated.parts || [],[]);
+  assert.equal(updated.metadataAttemptedAt,now.toISOString());
+ }
+ requested.length = 0;
+ await enrichVideoMetadata(result,{site,now:new Date(+now+3600000),fetcher});
+ assert.deepEqual(requested,[]);
+ const refreshed = await collectSourceNews({
+  registry:{channels:[source]},site,prior:result,now:new Date(+now+3600000),fetcher:async url =>
+   url.startsWith('https://www.youtube.com/feeds/') ? new Response(feed(entry(unavailable.id,'Seedance video'))) : new Response(rss)
+ });
+ await enrichVideoMetadata(refreshed,{site,now:new Date(+now+3600000),fetcher});
+ assert.deepEqual(requested,[]);
+ await enrichVideoMetadata(result,{site,now:new Date(+now+25*3600000),fetcher});
+ assert.deepEqual(requested.sort(),[wrongVideo.url,wrongChannel.url,unavailable.url].sort());
 });
 
 test('free ingestion accepts credential-free public sources, filters irrelevant, future and duplicates',async()=>{
