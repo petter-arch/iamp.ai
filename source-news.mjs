@@ -1,6 +1,7 @@
 import {readFile,writeFile,rename} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
+import {chapters} from './data-core.mjs';
 
 // Independent source links, not reviewed articles. No keys, no AI calls, no changes
 // to the editorial archive, news budget, channel registry, or Trendar scores.
@@ -15,9 +16,24 @@ const creative=[
 ];
 function decode(s){return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(m,k)=>{if(k[0]==='#'){const n=k[1].toLowerCase()==='x'?parseInt(k.slice(2),16):Number(k.slice(1));return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):'\ufffd';}return {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"}[k.toLowerCase()]??m;}).trim();}
 function element(xml,name){const m=xml.match(new RegExp('<'+name+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/'+name+'>'));return m?decode(m[1].replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/,'$1')):'';}
+// Preserve literal text inside CDATA, including entity spellings and tag-shaped
+// text in a publisher's description, before matching Atom entry boundaries.
+function normalizeAtomText(xml) {
+ return xml.replace(/<!--[^]*?-->|<!\[CDATA\[([^]*?)\]\]>/g, (_, literal) =>
+  literal === undefined ? '' : literal.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'));
+}
+function videoThumbnail(entry, id) {
+ const attributes = entry.match(/<media:thumbnail\b([^>]*)>/i)?.[1] || '';
+ const match = attributes.match(/\surl\s*=\s*(["'])([^"']+)\1/i);
+ const value = match && decode(match[2]);
+ const image = value && value.match(/^https:\/\/(?:i[1-4]?\.ytimg\.com|img\.youtube\.com)\/(vi|vi_webp)\/([\w-]{11})\/((?:default|(?:mq|hq|sd|maxres)default)\.(?:jpg|webp))$/);
+ if (image && image[2] === id) return value;
+ return 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+}
 export function topic(title){if(/\b(?:sale|discount code|giveaway|coupon|black friday|affiliate)\b/i.test(title))return null;return creative.find(([,p])=>p.test(title))?.[0]??null;}
 export function parseFeed(xml,source,now){
  if(typeof xml!=='string'||xml.length>1000000||!/<feed(?:\s|>)/.test(xml)||!/\<\/feed\>\s*$/.test(xml))throw Error('Invalid Atom feed');
+ xml=normalizeAtomText(xml);
  const header=xml.split(/<entry(?:\s|>)/)[0];
  const feedId=element(header,'yt:channelId');
  if(feedId!==source.youtubeId&&'UC'+feedId!==source.youtubeId)throw Error('Feed identity mismatch');
@@ -25,7 +41,9 @@ export function parseFeed(xml,source,now){
  for(const m of xml.matchAll(/<entry(?:\s[^>]*)?>([\s\S]*?)<\/entry>/g)){
   const entry=m[1],id=element(entry,'yt:videoId'),title=element(entry,'title'),published=Date.parse(element(entry,'published')),cat=topic(title);
   if(!videoPattern.test(id)||!cat||!title||title.length>300||!Number.isFinite(published)||published>now||now-published>30*DAY)continue;
-  items.push({id,title,date:new Date(published).toISOString(),cat,sourceId:source.id,source:source.n,url:'https://www.youtube.com/watch?v='+id});
+  const description=element(entry,'media:description').replace(/\r\n?/g,'\n');
+  items.push({id,title,date:new Date(published).toISOString(),cat,sourceId:source.id,source:source.n,url:'https://www.youtube.com/watch?v='+id,
+   img:videoThumbnail(entry,id),description,parts:chapters(description,0)});
  }
  return items;
 }

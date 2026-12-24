@@ -1,5 +1,9 @@
 name: Update news feed
 on:
+  # Apply parser changes to the current source cards as soon as they ship.
+  push:
+    branches: [main]
+    paths: [source-news.mjs]
   schedule:
     # Two attempts per window. The freshness gate below makes the backup
     # attempt cheap when the primary attempt has already succeeded.
@@ -65,6 +69,7 @@ jobs:
 
       - name: Decide whether a full update is needed
         id: freshness
+        if: github.event_name != 'push'
         env:
           EVENT_NAME: ${{ github.event_name }}
           ENABLE_AI_NEWS: ${{ vars.OPENAI_INCLUDED_CREDITS_VERIFIED }}
