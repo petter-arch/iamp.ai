@@ -12,6 +12,81 @@ const run=promisify(execFile),now=new Date('2026-12-23T09:00:00Z'),channel='UC'+
 const feed=(body)=>'<feed><yt:channelId>'+channel.slice(2)+'</yt:channelId>'+body+'</feed>';
 const entry=(id,title,date='2026-12-22T13:00:00Z')=>'<entry><yt:videoId>'+id+'</yt:videoId><title>'+title+'</title><published>'+date+'</published></entry>';
 const rss='<rss><channel><title>Runway Dev changelog</title><item><title>Tripo H3.5 on Runway Dev</title><link>https://docs.dev.runwayml.com/changelog/#2026-12-21-tripo-h3-5-on-runway-dev</link><pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>';
+function mediaEntry(id, {description, thumbnail} = {}) {
+ const media = [
+  thumbnail && `<media:thumbnail url="${thumbnail}"/>`,
+  description && `<media:description>${description}</media:description>`
+ ].filter(Boolean).join('');
+ return entry(id,'AI video editing').replace('</entry>',`<media:group>${media}</media:group></entry>`);
+}
+
+test('a video links to the publisher’s chapter times and shows its thumbnail in the news feed', () => {
+ const id = 'video123456';
+ const thumbnail = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+ const description = [
+  'An interview about AI video &amp; film.',
+  '0:00 Introduktion',
+  '1:45 Ljus &amp; färg',
+  '1:45 Upprepad tidskod',
+  '02:78 Ogiltig tidskod',
+  '1:02:03 Efterbearbetning'
+ ].join('\n');
+ const entries = parseFeed(feed(mediaEntry(id,{description,thumbnail})),source,+now);
+ assert.equal(entries.length,1);
+ const video = entries[0];
+ assert.equal(video.img,thumbnail);
+ assert.match(video.description,/AI video & film/);
+ assert.deepEqual(video.parts,[
+  {t:0,l:'Introduktion'},
+  {t:105,l:'Ljus & färg'},
+  {t:3723,l:'Efterbearbetning'}
+ ]);
+
+ const html = ui.sourceNewsMarkup({news:[],sourceNews:{entries}},+now,'sv','film');
+ assert.match(html,/<img\b[^>]*\bsrc="https:\/\/i\.ytimg\.com\/vi\/video123456\/mqdefault\.jpg"/);
+ assert.ok(html.includes('href="https://www.youtube.com/watch?v=video123456"'));
+ assert.ok(html.includes('href="https://www.youtube.com/watch?v=video123456&amp;t=105s"'));
+ assert.ok(html.includes('href="https://www.youtube.com/watch?v=video123456&amp;t=3723s"'));
+ assert.ok(html.includes('Ljus &amp; färg'));
+});
+
+test('missing chapter metadata stays empty and untrusted or unrelated thumbnail URLs cannot replace the video image', () => {
+ const id = 'video123456';
+ const fallback = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+ for (const thumbnail of [undefined,'https://example.com/cover.jpg','https://i.ytimg.com/vi/other123456/hqdefault.jpg']) {
+  const description = '<![CDATA[Source text says we filmed for 2:30 in one take.]]>';
+  const [video] = parseFeed(feed(mediaEntry(id,{description,thumbnail})),source,+now);
+  assert.equal(video.img,fallback);
+  assert.deepEqual(video.parts,[]);
+  assert.ok(video.description.includes('filmed for 2:30'));
+ }
+ const [withoutMetadata] = parseFeed(feed(entry(id,'Seedance 2.6')),source,+now);
+ assert.equal(withoutMetadata.description,'');
+ assert.deepEqual(withoutMetadata.parts,[]);
+ const [official] = parseOfficialFeed(rss,+now);
+ assert.equal(official.img,undefined);
+ assert.equal(official.parts,undefined);
+});
+
+test('the free refresh enriches an existing link and keeps the original date and metadata through an outage', async () => {
+ const id = 'video123456';
+ const originalDate = '2026-12-20T08:00:00.000Z';
+ const old = {id,sourceId:source.id,source:source.n,url:`https://www.youtube.com/watch?v=${id}`,title:'Seedance video',date:originalDate,cat:'film'};
+ const inputs = {registry:{channels:[source]},site:{sources:[source],news:[]},now};
+ const fresh = await collectSourceNews({...inputs, prior:{entries:[old]}, fetcher:async url => {
+  if (url === 'https://docs.dev.runwayml.com/changelog.xml') return new Response(rss);
+  assert.equal(url,`https://www.youtube.com/feeds/videos.xml?channel_id=${channel}`);
+  return new Response(feed(mediaEntry(id,{description:'<![CDATA[Chapter list\n0:00 Intro\n0:30 Final render]]>'})));
+ }});
+ const video = fresh.entries.find(row => row.id === id);
+ assert.equal(video.date,originalDate);
+ assert.deepEqual(video.parts,[{t:0,l:'Intro'},{t:30,l:'Final render'}]);
+ assert.ok(video.img);
+ const offline = await collectSourceNews({...inputs,prior:fresh,fetcher:async () => new Response('',{status:503})});
+ assert.equal(offline.status,'failed');
+ assert.deepEqual(offline.entries.find(row => row.id === id),{...video,stale:true});
+});
+
 test('free ingestion accepts credential-free public sources, filters irrelevant, future and duplicates',async()=>{
  const requested=[];
  const site={sources:[source],news:[{id:'abcdefghijk',editorialStatus:'approved'}],platforms:[{rating:97}],trends:{scores:{x:1}}};
