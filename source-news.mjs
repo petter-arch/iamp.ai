@@ -30,7 +30,22 @@ function videoThumbnail(entry, id) {
  if (image && image[2] === id) return value;
  return 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
 }
-export function topic(title){if(/\b(?:sale|discount code|giveaway|coupon|black friday|affiliate)\b/i.test(title))return null;return creative.find(([,p])=>p.test(title))?.[0]??null;}
+export function topic(title,description=''){
+ if(/\b(?:sale|discount code|giveaway|coupon|black friday|affiliate)\b/i.test(title))return null;
+ const direct=creative.find(([,p])=>p.test(title))?.[0];
+ if(direct)return direct;
+ // Creative videos sometimes use a story title or talk about what a general AI model builds.
+ if(/\bai[\s-]+(?:short[\s-]+films?|micro[\s-]*dramas?|dramas?|movies?|cinema)\b/i.test(title))return 'film';
+ const ai=/\b(?:AI|ChatGPT|GPT[\s-]?\d|Claude|Opus\s+\d|Sonnet\s+\d|Gemini)\b/i.test(title);
+ if(!ai)return null;
+ if(/\b(?:game\s+dev(?:elopment)?|(?:build|built|make|makes|making|create|creates|creating|develop|design)\b.{0,50}\bgames?)\b/i.test(title))return '3d';
+ if(/\b(?:make|makes|making|build|built|create|creates|creating|generate|generates|generating)\b.{0,45}\b(?:videos?|films?|animations?)\b/i.test(title))return 'film';
+ // For a broad AI-news title, require multiple substantive creative chapters,
+ // not a sponsor name or a generic AI hashtag in the publisher description.
+ const relevant=chapters(description,0).map(c=>creative.find(([,p])=>p.test(c.l))?.[0]).filter(Boolean);
+ if(new Set(relevant).size>=2)return 'tech';
+ return null;
+}
 export function parseFeed(xml,source,now){
  if(typeof xml!=='string'||xml.length>1000000||!/<feed(?:\s|>)/.test(xml)||!/\<\/feed\>\s*$/.test(xml))throw Error('Invalid Atom feed');
  xml=normalizeAtomText(xml);
@@ -39,9 +54,9 @@ export function parseFeed(xml,source,now){
  if(feedId!==source.youtubeId&&'UC'+feedId!==source.youtubeId)throw Error('Feed identity mismatch');
  let items=[];
  for(const m of xml.matchAll(/<entry(?:\s[^>]*)?>([\s\S]*?)<\/entry>/g)){
-  const entry=m[1],id=element(entry,'yt:videoId'),title=element(entry,'title'),published=Date.parse(element(entry,'published')),cat=topic(title);
+  const entry=m[1],id=element(entry,'yt:videoId'),title=element(entry,'title'),published=Date.parse(element(entry,'published'));
+  const description=element(entry,'media:description').replace(/\r\n?/g,'\n'),cat=topic(title,description);
   if(!videoPattern.test(id)||!cat||!title||title.length>300||!Number.isFinite(published)||published>now||now-published>30*DAY)continue;
-  const description=element(entry,'media:description').replace(/\r\n?/g,'\n');
   items.push({id,title,date:new Date(published).toISOString(),cat,sourceId:source.id,source:source.n,url:'https://www.youtube.com/watch?v='+id,
    img:videoThumbnail(entry,id),description,parts:chapters(description,0),...(description?{metadataSource:'youtube-feed'}:{})});
  }
