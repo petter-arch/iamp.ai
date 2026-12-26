@@ -216,3 +216,21 @@ test('free title filter retains creative short films, AI drama and game developm
  const entries=parseFeed(feed(mediaEntry('video123456',{description:'An AI short film made with Muse Video 2.'}).replace('AI video editing','The Goldfish | An AI Short Film')),source,+now);
  assert.equal(entries.length,1);
 });
+
+test('general creative AI news includes substantial publisher chapters while keeping the scope narrow', () => {
+ const demo = ['0:00 Intro','1:45 Pricing, Availability and Claude 3D Builds','12:31 Letting Claude Control Blender','23:32 Chip to City and an Opus Music Video'].join('\n');
+ const roundup = ['0:00 Intro','13:03 Meta Muse Video','25:06 Lyria 4 in Flow Music','25:28 Google Flow’s Video Agent'].join('\n');
+ assert.equal(topic('I Asked Claude Opus 5.6 to Impress Me...',demo),'tech');
+ assert.equal(topic('AI News: We Got A Flood of New AI This Week!',roundup),'tech');
+ assert.equal(topic('I Tried an AI Travel Agent','0:00 Intro\n1:23 My itinerary\n5:00 Sponsor: Claude 3D Builds\n8:00 Sponsor: Lyria 4'),null);
+ assert.equal(topic('AI News','0:00 Intro\n1:00 Claude 3D Builds\n2:00 Letting Claude Control Blender'),null);
+ assert.equal(topic('AI News','Thanks to Claude 3D Builds and Lyria 4'),null);
+ assert.equal(topic('AI News giveaway',demo),null);
+ assert.equal(topic('New camera lens',demo),null);
+ assert.equal(topic('Music video editing'),null,'chapter-only vocabulary does not broaden titles');
+ const [video]=parseFeed(feed(mediaEntry('video123456',{description:demo}).replace('AI video editing','I Asked Claude Opus 5.6 to Impress Me...')),source,+now);
+ assert.equal(video.cat,'tech');
+ assert.equal(video.parts.length,4);
+ assert.equal(video.parts[2].t,751);
+ assert.equal(video.img,'https://i.ytimg.com/vi/video123456/hqdefault.jpg');
+});
