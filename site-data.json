@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:52:56.881Z",
+  "updatedAt": "2026-12-26T08:30:10.138Z",
   "newsCheckedAt": "2026-12-19T07:52:56.881Z",
   "news": [
     {
@@ -382,7 +382,9 @@
       "url": "https://www.youtube.com/watch?v=8KFXoaVDGZo",
       "img": "https://i.ytimg.com/vi/8KFXoaVDGZo/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "seedance-2-6"
+      ],
       "chans": [
         "Suru"
       ],
@@ -694,7 +696,9 @@
       "url": "https://www.youtube.com/watch?v=H0F9m_5tFPE",
       "img": "https://i.ytimg.com/vi/H0F9m_5tFPE/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "pixverse-v4-5"
+      ],
       "chans": [
         "Marin Method"
       ],
@@ -1459,7 +1463,9 @@
       "url": "https://www.youtube.com/watch?v=xTiiGRAtOqU",
       "img": "https://i.ytimg.com/vi/xTiiGRAtOqU/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "kling-3-0"
+      ],
       "chans": [
         "TechUnhidden"
       ],
@@ -4132,7 +4138,9 @@
       "url": "https://www.youtube.com/watch?v=LTcHXdNneqQ",
       "img": "https://i.ytimg.com/vi/LTcHXdNneqQ/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "midjourney-v8-2"
+      ],
       "chans": [
         "Theoretically Media"
       ],
@@ -4538,7 +4546,9 @@
       "url": "https://www.youtube.com/watch?v=m05eDRI9KVI",
       "img": "https://i.ytimg.com/vi/m05eDRI9KVI/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "midjourney-v8-2"
+      ],
       "chans": [
         "AI for Real Life: Redefining Filmmaking"
       ],
@@ -5462,7 +5472,9 @@
       "url": "https://www.youtube.com/watch?v=PWMknTsNRxg",
       "img": "https://i.ytimg.com/vi/PWMknTsNRxg/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "midjourney-v8-2"
+      ],
       "chans": [
         "AI Money Lab"
       ],
@@ -5789,7 +5801,9 @@
       "url": "https://www.youtube.com/watch?v=-dS69uTjAbI",
       "img": "https://i.ytimg.com/vi/-dS69uTjAbI/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "midjourney-v8-2"
+      ],
       "chans": [
         "ABV | AI, Technology & Creativity"
       ],
@@ -9173,7 +9187,9 @@
       "url": "https://www.youtube.com/watch?v=gXFUx-Phs_M",
       "img": "https://i.ytimg.com/vi/gXFUx-Phs_M/hqdefault.jpg",
       "plat": "",
-      "platformIds": [],
+      "platformIds": [
+        "tripo-3-1"
+      ],
       "chans": [
         "Building Aeon"
       ],
@@ -54013,7 +54029,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54048,14 +54064,14 @@
         "checkedAt": "2026-11-24T07:51:00.000Z"
       },
       "releaseWatch": {
-        "checkedAt": "2026-12-25T12:17:41.414Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "current",
         "version": "2.6",
         "url": "https://openai.com/research/index/release/"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
-        "status": "baseline",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "unchanged-unverified",
         "sources": [
           {
             "url": "https://openai.com/index/introducing-images-2-6/",
@@ -54091,7 +54107,7 @@
         "model": "ChatGPT Images 2.6",
         "elo": 1265,
         "ci": 13,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54137,7 +54153,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "fetch failed",
       "verification": {
         "status": "failed",
@@ -54169,7 +54185,7 @@
         "checkedAt": "2026-11-25T07:08:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54187,108 +54203,113 @@
         "model": "MAI-Image-2.7",
         "elo": 1206,
         "ci": 12,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
     {
-      "n": "Midjourney V8.2",
+      "n": "Midjourney V9",
       "ico": "🎨",
       "bg": "rgba(168,85,247,.14)",
       "tier": "paid",
       "cats": "image",
-      "bdg": "hot",
-      "pct": 91,
-      "price": "Abonnemang: 10, 30, 60 eller 120 USD/mån. Årsbetalning ger rabatt.",
-      "sub": "Konstnärlig kung — nu med starkare Personalization",
-      "long": "Den obestridde kungen av konstnärlig estetik. V8.2 blev standardversion 24 juli 2026 och fokuserar på estetik och Personalization — resultaten beskrivs som mer kreativa, djärva och sofistikerade, och Personalization-profiler tränas nu på ett betydligt större bildunderlag. Bygger vidare på V8.1:s native 2K HD och Omni Reference för karaktärskonsistens. Förstahandsvalet för konceptkonstnärer, illustratörer och alla som vill ha en distinkt, cinematisk look snarare än fotorealism.",
+      "bdg": "new",
+      "pct": null,
+      "price": "Abonnemang 10, 30, 60 eller 120 USD/mån; årsbetalning 20 % rabatt.",
+      "sub": "Bildgenerering med Thinking-läge och 4K-uppskalning",
+      "long": "V9 blev standardmodell den 9 december. Midjourney beskriver bättre promptföljning, textåtergivning och små detaljer. Thinking är ett valbart läge.",
       "pros": [
-        "Mest distinkta stilen",
-        "Starkare Personalization i V8.2",
-        "Enormt community + stilbibliotek"
+        "Längre prompter",
+        "4K-uppskalning"
       ],
       "cons": [
-        "Ingen gratisnivå",
-        "Svårare att få exakt text",
-        "Mindre bra på strikt fotorealism"
+        "Abonnemang krävs",
+        "Nya versionsbetyg saknas"
       ],
       "tags": [
         "Bildgen",
-        "Artistisk",
-        "2K HD",
-        "Personalization"
+        "Thinking",
+        "4K-uppskalning"
       ],
-      "url": "https://www.midjourney.com",
-      "tech": 95,
-      "speed": 82,
-      "pricev": 55,
-      "rating": 92,
-      "deep": "Style Reference (--sref), Omni Reference och det uppdaterade Personalization-systemet i V8.2 låter dig låsa en konsekvent stil eller karaktär över många bilder. Tänk på den som ett estetik-verktyg snarare än ett exakthetsverktyg.",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "tech": null,
+      "speed": null,
+      "pricev": null,
+      "rating": null,
+      "deep": "Den nya uppskalaren ger 4096 pixlar. Redigering av V9-bilder använder den uppdaterade V8.2-redigeringsmodellen. Leverantörens kvalitetsuppgifter är inte oberoende tester.",
       "caps": [
         "Text-till-bild",
-        "Stilreferens",
-        "Karaktärskonsistens",
-        "2K",
-        "Personalization"
+        "Thinking",
+        "4K-uppskalning",
+        "Tiling"
       ],
       "free": false,
       "id": "midjourney-v8-2",
       "ratingBasis": {
-        "type": "original-editorial",
+        "type": "unrated",
         "checkedAt": null
       },
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
+      "historicalRating": {
+        "model": "Midjourney V8.2",
+        "rating": 92,
+        "tech": 95,
+        "speed": 82,
+        "pricev": 55,
+        "basis": {
+          "type": "original-editorial",
+          "checkedAt": null
+        }
+      },
+      "aliases": [
+        "Midjourney V9",
+        "Midjourney 9"
+      ],
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
-      "lastCheckError": "Official source HTTP 403",
+      "catalogueFacts": {
+        "checkedAt": "2026-12-26T08:10:00.000Z",
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps",
+          "price"
+        ],
+        "sources": [
+          "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+          "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+        ]
+      },
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "fields": [
           "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps",
           "price"
         ],
         "requiredFields": 12,
         "method": "editorial-specific-fields",
         "sources": []
       },
-      "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
-        "status": "fetch-failed"
+      "lastCheckError": "Official source HTTP 403",
+      "releaseSource": {
+        "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+        "releasedAt": "2026-12-09",
+        "checkedAt": "2026-12-26T08:10:00.000Z"
       },
-      "catalogueFacts": {
-        "checkedAt": "2026-11-25T06:10:00.000Z",
-        "fields": [
-          "n",
-          "price"
-        ],
-        "sources": [
-          "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
-          "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
-        ],
-        "markers": [
-          {
-            "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
-            "all": [
-              "default",
-              "V8.2"
-            ]
-          },
-          {
-            "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
-            "all": [
-              "Monthly Price",
-              "$10",
-              "$30",
-              "$60",
-              "$120"
-            ]
-          }
-        ],
-        "monitor": {
-          "status": "source-unavailable",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
-        }
+      "sourceMonitor": {
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "fetch-failed"
       }
     },
     {
@@ -54358,7 +54379,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54374,12 +54395,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://runwayml.com",
-            "hash": "61c8ccd07537c414f51864271883cca1e52c51ba688d2defdc97072bbe2852a4"
+            "hash": "d983aa6930557fea692c76305960dfd66a9d9f0036a95e615b337a7f15c1f0ec"
           }
         ]
       },
@@ -54406,7 +54427,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -54456,7 +54477,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54471,7 +54492,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54505,7 +54526,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -54554,7 +54575,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54586,7 +54607,7 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -54620,7 +54641,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -54632,7 +54653,7 @@
         "model": "FLUX 3 Image Klein",
         "elo": 1037,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54778,7 +54799,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54793,12 +54814,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://elevenlabs.io",
-            "hash": "c5489c7729e8f92c1ab14e809094b5b09a9dd38e42f4720e8edd0a37ab137e6a"
+            "hash": "4a5705d90b2f4d6a6c98e1fea521d3016dd7e7a3e494d34f693bd5ce1f7625d6"
           }
         ]
       },
@@ -54822,7 +54843,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -54908,7 +54929,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -54923,12 +54944,12 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://elevenlabs.io/music",
-            "hash": "88ea86b7d370e1d462d530561ae46b1df5ed17ac9045f41330939b7f2abac9aa"
+            "hash": "4da76c35fad5463058c9dbf6fc1fc08448d06ccef24e24218a0c3e46bc648a36"
           }
         ]
       },
@@ -54953,7 +54974,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -55068,7 +55089,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -55084,7 +55105,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55116,125 +55137,115 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
     {
-      "n": "Kling 3.0",
+      "n": "Kling 4.5 Preview",
       "ico": "🎭",
       "bg": "rgba(255,107,107,.14)",
-      "tier": "free",
+      "tier": "unknown",
       "cats": "video",
-      "bdg": "",
-      "pct": 70,
-      "price": "Gratisnivå + betal",
-      "sub": "Native 4K (30 credits/sek), upp till 15 s, Native Audio, Multi-Shot",
-      "long": "Kling 3.0 producerar native 4K i 60fps för klipp upp till 15 sekunder, med flerspråkig lip-sync på sju språk. Ljud och bild genereras gemensamt så dialog hålls i synk. Kuaishou rapporterar 60 miljoner creators och 600 miljoner genererade videos globalt. Har en riktig gratisnivå.",
+      "bdg": "new",
+      "pct": null,
+      "price": "Aktuellt ordinarie generationspris ej verifierat; tidigare kampanj har löpt ut.",
+      "sub": "Förhandsversion för animation och videoproduktion",
+      "long": "Kling presenterade 4.5 Preview den 14 december och meddelade den 16 december bredare tillgång för kreatörer. Tillgång finns på webb och desktop.",
       "pros": [
-        "Native 4K 60fps",
-        "Bra längd (15 s)",
-        "Gratisnivå finns"
+        "Tillgång på webb och desktop",
+        "Integration via MCP och CLI"
       ],
       "cons": [
-        "Kötider på gratisnivån",
-        "4K kostar 30 credits/sek — kräver planering",
-        "Kommersiell användning kräver betald plan"
+        "Förhandsversion",
+        "Ordinarie pris ej verifierat"
       ],
       "tags": [
-        "Videogen",
-        "4K",
-        "Native Audio",
-        "Lip Sync",
-        "Multi-Shot",
-        "Gratisnivå"
+        "Video",
+        "Animation",
+        "Preview"
       ],
-      "url": "https://klingai.com",
-      "tech": 89,
-      "speed": 75,
-      "pricev": 68,
-      "rating": 84,
-      "deep": "Mycket stark på referensmaterial: mata in en driving-video så följer den rörelser och timing exakt — perfekt när du vill ha precis samma kamerarörelse eller koreografi. Hanterar bild- och videoreferenser bättre än många konkurrenter, vilket ger ovanligt mycket kontroll.",
+      "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "tech": null,
+      "speed": null,
+      "pricev": null,
+      "rating": null,
+      "deep": "Kling anger stöd för MCP och CLI samt API-åtkomst för utvalda företagskunder och utvecklare. Det tidigare lanseringserbjudandet löpte ut den 21 december och används inte som dagens pris.",
       "caps": [
-        "Text-till-video",
-        "Bild-till-video",
-        "Referensvideo",
-        "Native ljud",
-        "4K",
-        "Lip-sync"
+        "Videogenerering",
+        "Animation",
+        "MCP",
+        "CLI"
       ],
-      "free": "tier",
+      "free": null,
       "id": "kling-3-0",
       "ratingBasis": {
-        "type": "original-editorial",
+        "type": "unrated",
         "checkedAt": null
       },
-      "fieldChecks": {
-        "sub": {
-          "checkedAt": "2026-09-09T09:46:52.894Z",
-          "sources": [
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "The 4K release introduced cinema-grade native 4K video output for the Kling VIDEO 3.0 series at 30 credits per second."
-            },
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "Kling VIDEO 3.0 series supports up to 15 seconds of generation, with flexible duration from 3 to 15 seconds."
-            }
-          ]
-        },
-        "tags": {
-          "checkedAt": "2026-09-09T09:46:52.894Z",
-          "sources": [
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "Native Audio supports dialogue, ambience, sound effects, and lip movement"
-            },
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "Multi-Shot helps creators build scenes with more shots and coverage in one generation."
-            }
-          ]
-        },
-        "cons": {
-          "checkedAt": "2026-09-09T09:46:52.894Z",
-          "sources": [
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "The 4K release introduced cinema-grade native 4K video output for the Kling VIDEO 3.0 series at 30 credits per second."
-            },
-            {
-              "url": "https://klingai.com/blog/kling-video-3-0-credit-cost-guide",
-              "quote": "Element Creation Quantity: 30; generated content is not for commercial use"
-            }
-          ]
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
+      "historicalRating": {
+        "model": "Kling 3.0",
+        "rating": 84,
+        "tech": 89,
+        "speed": 75,
+        "pricev": 68,
+        "basis": {
+          "type": "original-editorial",
+          "checkedAt": null
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
-      "verification": {
-        "status": "failed",
-        "attemptedAt": "2026-11-13T09:32:53.744Z",
-        "checkedAt": null,
-        "lastSearchedAt": "2026-11-11T22:00:59.332Z",
-        "fields": [],
-        "requiredFields": 12,
-        "method": "official-sources-and-independent-audit",
-        "sources": [
-          {
-            "url": "https://app.klingai.com/llms.txt",
-            "hash": "96535f98221a0c84748ac3a92280b216dfbe93acb833e18ba0784f6cb6e993fa"
-          }
+      "aliases": [
+        "Kling 4.5 Preview",
+        "Kling 4.5"
+      ],
+      "fieldChecks": {},
+      "catalogueFacts": {
+        "checkedAt": "2026-12-26T08:10:00.000Z",
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps"
         ],
-        "factHash": "65d7aaa2d61f0415b416b7527e9b50ac4fe7821656bdd9f46313159e893e79be"
+        "sources": [
+          "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "https://www.youtube.com/watch?v=PsKCdnXH3zY"
+        ]
       },
-      "lastCheckError": "OpenAI HTTP 429",
+      "verification": {
+        "status": "partial",
+        "attemptedAt": "2026-12-26T08:10:00.000Z",
+        "checkedAt": null,
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps"
+        ],
+        "requiredFields": 12,
+        "method": "editorial-specific-fields",
+        "sources": []
+      },
+      "lastCheckError": "Fullständig faktagranskning återstår",
+      "releaseSource": {
+        "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "releasedAt": "2026-12-14",
+        "checkedAt": "2026-12-26T08:10:00.000Z"
+      },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
-        "status": "unchanged-unverified",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "baseline",
         "sources": [
           {
-            "url": "https://app.klingai.com/llms.txt",
-            "hash": "96535f98221a0c84748ac3a92280b216dfbe93acb833e18ba0784f6cb6e993fa"
+            "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+            "hash": "b2dd3c2233e06b9fdf931eb5410c1d5a42b86b9d0a5e49d025dd69217b74897d"
           }
         ]
       }
@@ -55284,11 +55295,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55298,7 +55309,7 @@
         "factHash": "a57ac21a197ed761a4e82dbfd71c67fc62221dda7e0f5ea57711d2aed3a14566"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "fetch-failed"
       }
     },
@@ -55377,7 +55388,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:10:00.000Z",
@@ -55392,7 +55403,7 @@
       },
       "lastCheckError": "Fullständig faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55423,7 +55434,7 @@
         ],
         "monitor": {
           "status": "needs-review",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -55487,7 +55498,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
@@ -55501,7 +55512,7 @@
         "factHash": "1f83e5918b34c5c18c6f6fe15ca3271707d1fe36bde87bc465aee75a7303c520"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -55620,11 +55631,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55651,7 +55662,7 @@
         "factHash": "41118d45920aa48e4440e22da3209695affd2969087e941f1ddb70d8698a34cb"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -55734,10 +55745,10 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55757,7 +55768,7 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -55891,11 +55902,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -55926,7 +55937,7 @@
         "factHash": "82add3d310c78c2bc256286c3dd70f2f239701c66a0cd24d93705f4c6f4a763e"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -55943,7 +55954,7 @@
           },
           {
             "url": "https://docs.stability.ai/pricing",
-            "hash": "5f32bd62604fd92e4558ea366c782f792fcab60d4fce12719877d7451651f858"
+            "hash": "32add54695e53a1c8462a8c80e3d5e1be250f0242cd86492b1469b7afb432ecd"
           },
           {
             "url": "https://stability.ai/news-updates/sd3-5-large-controlnets",
@@ -55994,7 +56005,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:02:00.000Z",
@@ -56016,12 +56027,12 @@
       },
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://higgsfield.ai",
-            "hash": "85bef901dc7e97253e092cf92228248d69d9c24b096c9787d0681f96a17fd8f2"
+            "hash": "e4349f7bbe7dd010050afa12024112d570a765b1a3c1172a5c2e353d75056eac"
           }
         ]
       },
@@ -56100,11 +56111,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56131,20 +56142,20 @@
         "factHash": "ca16daa26e448c95ad13fe2e4b7651fce29d2db0593ac9faf2a6a22287f264c7"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
             "url": "https://www.krea.ai/",
-            "hash": "96cf35e51e4bce89fc0b5d86b5f48f768eca3f9cae042effc85919f29000a843"
+            "hash": "f3741942421f54b48628f728999adf54d0295cc159b4b839318aecce3acfec2d"
           },
           {
             "url": "https://www.krea.ai/pricing",
-            "hash": "7258385947a170c4c1ca77bbec2f038252c3f1e874e68ca456b582e2ff75469c"
+            "hash": "b9e697c98a242669fabde6f9fdd78bc1bd35589257cdfbd12d3a87f0a2cf21a8"
           },
           {
             "url": "https://www.krea.ai/features/nodes",
-            "hash": "085c8ecc4e06f5763eb65681e6480ef4f0c2ad0d8821c10a1126d1f28ef0dafc"
+            "hash": "345a77b9fcd1c0cdd22dc46ce00517730287017a07b6a8cdeb2344e294c0744d"
           },
           {
             "url": "https://www.krea.ai/blog/introducing-krea-3",
@@ -56249,11 +56260,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56284,7 +56295,7 @@
         "factHash": "78c0a79a28925d829d7d0e1c3c68cf8282dd78eadf465bd7b0eb18e471daf9c9"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -56368,11 +56379,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56395,20 +56406,20 @@
         "factHash": "c71bbb6a0216d3cb898cf9b7ce59f67d005319bf1b55618d1123f394928a54ec"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
             "url": "https://creation.pika.art/apps/pika-2-5",
-            "hash": "22c436b204d9f9bdf0a52947f75a63ed8a0ef5df290391bf85cf38476bafb2b7"
+            "hash": "7cbb9d1901f1e2d03d4235de7956c972b72f17c133cd9ffe1cb0f74225351ea6"
           },
           {
             "url": "https://pika.art/pricing?interval=month",
-            "hash": "b798a6a4e46714405cc7bebac3df635ca3062678883ea16f5d04339a6941444f"
+            "hash": "65a5b5659f4be68a06b110ab859effdafb89684d0bdcbd7e0dc461814d6b9e2e"
           },
           {
             "url": "https://pika.art/learn/pika-2-5-tutorial",
-            "hash": "059401532abf643674a02e7b1925bb28173d22c3d456ae6a47718945d32f6e9a"
+            "hash": "367c11d406d97c86b24ae559a9bbd10d3f55a54bb3df4970a00422b50b754883"
           }
         ]
       }
@@ -56559,7 +56570,7 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -56574,7 +56585,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -56607,7 +56618,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -56619,7 +56630,7 @@
         "model": "Recraft V4.1",
         "elo": 1020,
         "ci": 9,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -56667,7 +56678,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -56698,7 +56709,7 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -56738,7 +56749,7 @@
         ],
         "monitor": {
           "status": "needs-review",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       }
     },
@@ -56785,10 +56796,10 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -56799,7 +56810,7 @@
       },
       "lastCheckError": "Official source HTTP 403",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "fetch-failed"
       }
     },
@@ -56811,7 +56822,7 @@
       "cats": "video",
       "bdg": "hot",
       "pct": null,
-      "price": "Officiellt Seedance API: 7,68–14,04 USD/miljon token, beroende på upplösning och videoindata. Partnerpriser varierar.",
+      "price": "Officiellt Seedance API: 7,68–14,04 USD/miljon token, beroende på upplösning och videoindata. Partnerpriser varierar. Exempel 5 s, 16:9, 24 fps utan videoindata: ca 1,39 USD (720p), 3,41 USD (1080p).",
       "sub": "Video och ljud i upp till 30 sekunder med referensstyrning",
       "long": "ByteDance lanserade Seedance 2.5 den 31 juli 2026. Modellen skapar synkroniserat ljud och video i klipp på upp till 30 sekunder och stöder upprepad förlängning. Upp till 30 bilder, tio videoklipp och tio ljudklipp kan användas som referenser. Redigering kan styras tidsmässigt i klippet.",
       "pros": [
@@ -56819,8 +56830,7 @@
         "Flera typer av referensmaterial"
       ],
       "cons": [
-        "Kostnad varierar med upplösning och längd",
-        "Oberoende jämförelsebetyg saknas"
+        "Kostnad varierar med upplösning och längd"
       ],
       "tags": [
         "Video",
@@ -56828,10 +56838,10 @@
         "Referenser"
       ],
       "url": "https://seed.bytedance.com/",
-      "tech": null,
-      "speed": null,
-      "pricev": null,
-      "rating": null,
+      "tech": 97,
+      "speed": 80,
+      "pricev": 65,
+      "rating": 92,
       "deep": "Den officiella Seedance API-prislistan anger 12,84 USD per miljon token i 480p/720p utan videoindata, och 7,68 USD med videoindata. Motsvarande priser i 1080p är 14,04 respektive 8,40 USD. Kostnaden påverkas av längd, upplösning och bildfrekvens. BytePlus och andra leverantörer har egna priser och tillgänglighet.",
       "caps": [
         "Text-till-video",
@@ -56842,11 +56852,11 @@
       "free": false,
       "id": "seedance-2-5",
       "ratingBasis": {
-        "type": "unrated",
+        "type": "original-editorial",
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig oberoende faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -56868,7 +56878,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -56915,7 +56925,7 @@
         "model": "Seedance 2.5",
         "elo": 1152,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -56964,7 +56974,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -56995,12 +57005,12 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "baseline",
         "sources": [
           {
             "url": "https://ideogram.ai/models/4.6/",
-            "hash": "82a39176e3d9124d5a1476fe3adae35559582e5f06103f3a502305d01251d488"
+            "hash": "d5249fb379fa7dc01267410106b09762febed8a3ef20e3f1dff464f1a1db0307"
           }
         ]
       },
@@ -57027,7 +57037,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -57039,7 +57049,7 @@
         "model": "Ideogram 4.6",
         "elo": 985,
         "ci": 12,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57087,7 +57097,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -57106,7 +57116,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57164,7 +57174,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -57178,7 +57188,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57196,7 +57206,7 @@
         "model": "Wan 3.0",
         "elo": 1168,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57245,7 +57255,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T06:10:00.000Z",
@@ -57260,7 +57270,7 @@
       },
       "lastCheckError": "Fullständig faktagranskning återstår",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57290,7 +57300,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -57302,7 +57312,7 @@
         "model": "Nano Banana Pro",
         "elo": 1118,
         "ci": 10,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57348,7 +57358,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -57368,7 +57378,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57427,7 +57437,7 @@
         ],
         "monitor": {
           "status": "source-unavailable",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -57439,7 +57449,7 @@
         "model": "Nano Banana 2.1",
         "elo": 1169,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57485,7 +57495,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "partial",
         "attemptedAt": "2026-11-25T05:35:00.000Z",
@@ -57517,7 +57527,7 @@
         "checkedAt": "2026-11-25T05:35:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57535,7 +57545,7 @@
         "model": "Seedream 5.5",
         "elo": 1134,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57587,7 +57597,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "OpenAI HTTP 429",
       "verification": {
         "status": "failed",
@@ -57610,7 +57620,7 @@
         "factHash": "5c0150dd20cf90c989c0eb0479f957909633f0e48868b5f047461c6df9a10745"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -57690,11 +57700,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -57717,7 +57727,7 @@
         "factHash": "c281c01a5b9dc916ce11fdb03556778ba07e80e489f427b1f89aa3c7fd917c78"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -57726,11 +57736,11 @@
           },
           {
             "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-            "hash": "5fd25f2079f74143d55e0729109da15a796a25b65b284421ab9f489a85e7ac7e"
+            "hash": "0e00b923c297c854956bf66a32e9123762f0b380b8c46868c86c077a5d3162da"
           },
           {
             "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
-            "hash": "1f42dbd309776d9b6bb725b09fd34a330e9e3967a084af5a515cfe3ae07a0007"
+            "hash": "9f2498c2c4a3a1356fce5186926c1e34989ee0c1a941129396549781c94d1fdd"
           }
         ]
       }
@@ -57820,11 +57830,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Source outside official domain",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -57851,7 +57861,7 @@
         "factHash": "d1a2d8f0ffb3e983ea07f7ffbf91cb4836d2fc6217c8957850944273b8bd12e5"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "fetch-failed"
       }
     },
@@ -57927,11 +57937,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -57958,7 +57968,7 @@
         "factHash": "c0cdb400191d4344ca96105234fde8fd897bbd00452f824f7741cb2bf30c3369"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -57981,35 +57991,35 @@
       }
     },
     {
-      "n": "Tripo H3.1",
+      "n": "Tripo H3.5",
       "ico": "🔺",
       "bg": "rgba(121,184,230,.14)",
       "tier": "paid",
       "cats": "3d",
       "bdg": "new",
       "pct": null,
-      "price": "API: text till 3D 0,10–0,40 USD; bild/multiview 0,20–0,50 USD beroende på textur. Extra funktioner tillkommer.",
-      "sub": "Detaljrik 3D-geometri med PBR-texturer",
-      "long": "Tripo H3.1 är en högdetaljerad modell för 3D-tillgångar. Den tar emot text, en bild eller flera vyer och kan skapa mesh med PBR-material. Den dokumenterade modellversionen är v3.1-20260211. Upp till två miljoner polygoner kan användas med inställningen för detaljerad geometri.",
+      "price": "API 0,30–0,75 USD per generering beroende på textur och geometri; delar +0,30 USD.",
+      "sub": "3D-mesh med PBR-textur och upp till fem miljoner trianglar",
+      "long": "Tripo beskriver H3.5 som nuvarande H-seriens flaggskepp. Text, bild och flera vyer kan generera högdetaljerad geometri.",
       "pros": [
-        "Hög detaljnivå i geometri",
+        "Upp till fem miljoner trianglar",
         "Flera inmatningssätt"
       ],
       "cons": [
-        "Extra kostnad för detalj och textur",
-        "Oberoende jämförelsebetyg saknas"
+        "Detaljläge och textur kostar extra",
+        "Nya versionsbetyg saknas"
       ],
       "tags": [
         "3D",
-        "PBR",
-        "Geometri"
+        "Geometri",
+        "PBR"
       ],
-      "url": "https://developers.tripo3d.ai/en/models/v3-1",
+      "url": "https://developers.tripo3d.ai/en/models/v3-5",
       "tech": null,
       "speed": null,
       "pricev": null,
       "rating": null,
-      "deep": "API:ets grundpris utan textur är 0,10 USD från text och 0,20 USD från bild eller flera vyer. Med 8K-textur blir motsvarande priser 0,40 och 0,50 USD. Detaljerad geometri kostar ytterligare 0,20 USD. Tillverkarens angivna tider varierar med textur och inställning; faktiska mått och topologi behöver kontrolleras.",
+      "deep": "API-modellen v3.5-20261108 har upp till två miljoner trianglar i standardläge eller fem miljoner i detaljläge. Lågupplöst indata kan skalas upp utan extra avgift.",
       "caps": [
         "Text-till-3D",
         "Bild-till-3D",
@@ -58022,36 +58032,7 @@
         "type": "unrated",
         "checkedAt": null
       },
-      "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
-      "lastCheckError": "Fullständig faktagranskning återstår",
-      "verification": {
-        "status": "partial",
-        "attemptedAt": "2026-11-25T06:10:00.000Z",
-        "checkedAt": null,
-        "fields": [
-          "n",
-          "price",
-          "sub",
-          "long",
-          "deep",
-          "tags",
-          "caps"
-        ],
-        "requiredFields": 12,
-        "method": "editorial-specific-fields",
-        "sources": []
-      },
-      "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
-        "status": "unchanged-unverified",
-        "sources": [
-          {
-            "url": "https://developers.tripo3d.ai/en/models/v3-1",
-            "hash": "97bcfe2ef3ec7095a64255c01a00ad107f22f54fffadb5c74666583c623b4bdf"
-          }
-        ]
-      },
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "historicalRating": {
         "rating": 87,
         "tech": 87,
@@ -58063,40 +58044,62 @@
         }
       },
       "aliases": [
-        "Tripo H3.1",
-        "Tripo 3.1",
-        "Tripo v3.1"
+        "Tripo H3.5",
+        "Tripo 3.5",
+        "Tripo v3.5"
       ],
+      "fieldChecks": {},
       "catalogueFacts": {
-        "checkedAt": "2026-11-25T06:10:00.000Z",
+        "checkedAt": "2026-12-26T08:10:00.000Z",
         "fields": [
           "n",
-          "price",
+          "cats",
           "sub",
           "long",
           "deep",
           "tags",
-          "caps"
+          "caps",
+          "price"
         ],
         "sources": [
-          "https://developers.tripo3d.ai/en/models/v3-1",
-          "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1"
+          "https://developers.tripo3d.ai/en/models/v3-5",
+          "https://developers.tripo3d.ai/en/docs/generation-image-to-model/standard",
+          "https://www.tripo3d.ai/blog/tripo-h3-5"
+        ]
+      },
+      "verification": {
+        "status": "partial",
+        "attemptedAt": "2026-12-26T08:10:00.000Z",
+        "checkedAt": null,
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps",
+          "price"
         ],
-        "markers": [
+        "requiredFields": 12,
+        "method": "editorial-specific-fields",
+        "sources": []
+      },
+      "lastCheckError": "Fullständig faktagranskning återstår",
+      "releaseSource": {
+        "url": "https://developers.tripo3d.ai/en/models/v3-5",
+        "releasedAt": "2026-12-23",
+        "checkedAt": "2026-12-26T08:10:00.000Z"
+      },
+      "sourceMonitor": {
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "baseline",
+        "sources": [
           {
-            "url": "https://developers.tripo3d.ai/en/models/v3-1",
-            "all": [
-              "Tripo H3.1",
-              "$0.10",
-              "$0.50",
-              "v3.1-20260211"
-            ]
+            "url": "https://developers.tripo3d.ai/en/models/v3-5",
+            "hash": "97bcfe2ef3ec7095a64255c01a00ad107f22f54fffadb5c74666583c623b4bdf"
           }
-        ],
-        "monitor": {
-          "status": "needs-review",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
-        }
+        ]
       }
     },
     {
@@ -58144,10 +58147,10 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58171,12 +58174,12 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
             "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
-            "hash": "37459ad408370117633ec729fae85fa7f4ee3a086b8a2426160804a7d0f704f7"
+            "hash": "2c2de040ea20fb2c68343173807db7b48185fd9f9c1d4c1a1db9d0f5d38e7e61"
           },
           {
             "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE",
@@ -58232,11 +58235,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source HTTP 403",
       "verification": {
         "status": "failed",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58251,7 +58254,7 @@
         "factHash": "efc91b6b587d6f8683568ce686060a4f39b697f51fa32c6d513f0526e38292d0"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "fetch-failed"
       }
     },
@@ -58310,11 +58313,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58357,7 +58360,7 @@
         "factHash": "79dd80ffb148c3a070356d69f823517e5f390c44839cf49c1fa76e01a2f2c954"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -58440,7 +58443,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Source outside official domain",
       "verification": {
         "status": "failed",
@@ -58454,7 +58457,7 @@
         "factHash": "7a06aff4c1127250d7e254bd0caa2737e1aaf4aea549952c9751ee81b5a8326a"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -58465,85 +58468,113 @@
       }
     },
     {
-      "n": "PixVerse V4.5",
+      "n": "PixVerse V7",
       "ico": "🎞️",
       "bg": "rgba(168,85,247,.13)",
       "tier": "lim",
       "cats": "video",
-      "bdg": "",
-      "pct": 74,
-      "price": "Gratis / från $8 mån",
-      "sub": "Specialist på anime och stiliserad video",
-      "long": "PixVerse V4.5 är specialisten för anime och stiliserat innehåll, med effekter och snabb iteration. Populär för socialt innehåll och stildriven video.",
+      "bdg": "new",
+      "pct": null,
+      "price": "Standard 10 USD/mån (7,20 USD/mån vid årsbetalning); V7-krediter varierar med inställning.",
+      "sub": "Video med synkroniserat ljud, redigering och flera tagningar",
+      "long": "PixVerse lanserade V7 den 15 december. Modellen erbjuder multimodala referenser och flerbildssekvenser samt ett betaflöde för sammanhängande klipp upp till 60 sekunder.",
       "pros": [
-        "Stark på anime/stiliserat",
-        "Roliga effekter",
-        "Prisvärd"
+        "Längre sekvenser i beta",
+        "Stöd för referenser"
       ],
       "cons": [
-        "Mindre fotorealistisk",
-        "Kortare klipp"
+        "60 sekunder är beta",
+        "Exakt generationspris varierar"
       ],
       "tags": [
-        "Videogen",
-        "Anime",
-        "Effekter"
+        "Video",
+        "Ljud",
+        "Redigering",
+        "Referenser"
       ],
-      "url": "https://pixverse.ai",
-      "tech": 80,
-      "speed": 84,
-      "pricev": 74,
-      "rating": 78,
-      "deep": "Förstahandsvalet när du vill ha anime eller tydligt stiliserad look snarare än fotorealism.",
+      "url": "https://pixverse.ai/en/model/pixverse-v7",
+      "tech": null,
+      "speed": null,
+      "pricev": null,
+      "rating": null,
+      "deep": "Leverantören beskriver styrning av kameran, tid och ljud. Längd, upplösning och tillgängliga lägen kan bero på konto och inställningar.",
       "caps": [
         "Text-till-video",
         "Bild-till-video",
-        "Effekter",
-        "Övergång (första/sista bild)",
-        "Förlängning"
+        "Video-redigering",
+        "Multi-shot"
       ],
       "free": "tier",
       "id": "pixverse-v4-5",
       "ratingBasis": {
-        "type": "original-editorial",
+        "type": "unrated",
         "checkedAt": null
       },
-      "fieldChecks": {
-        "caps": {
-          "checkedAt": "2026-09-13T10:20:02.015Z",
-          "sources": [
-            {
-              "url": "https://docs.platform.pixverse.ai/pricing-796039m0",
-              "quote": "Text-to-video / Image-to-video / Effects / Transition(First-last frame) / Extend"
-            }
-          ]
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
+      "historicalRating": {
+        "model": "PixVerse V4.5",
+        "rating": 78,
+        "tech": 80,
+        "speed": 84,
+        "pricev": 74,
+        "basis": {
+          "type": "original-editorial",
+          "checkedAt": null
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
-      "lastCheckError": "Official source changed; manual verification needed",
-      "verification": {
-        "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
-        "checkedAt": null,
-        "lastSearchedAt": "2026-11-11T22:00:59.332Z",
-        "fields": [],
-        "requiredFields": 12,
-        "method": "official-sources-and-independent-audit",
-        "sources": [
-          {
-            "url": "https://pixverse.ai/en/ai-info-page",
-            "hash": "957d846739a280298cd4724f1ac88731baf9219585be3710890fe5b178fc977e"
-          }
+      "aliases": [
+        "PixVerse V7",
+        "PixVerse 7"
+      ],
+      "fieldChecks": {},
+      "catalogueFacts": {
+        "checkedAt": "2026-12-26T08:10:00.000Z",
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps",
+          "price"
         ],
-        "factHash": "e37b6800e1959770d2fef5b7f6233d0736da5ee9a612e5a07c82c98dbd80d2ca"
+        "sources": [
+          "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "https://app.pixverse.ai/subscribe"
+        ]
+      },
+      "verification": {
+        "status": "partial",
+        "attemptedAt": "2026-12-26T08:10:00.000Z",
+        "checkedAt": null,
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps",
+          "price"
+        ],
+        "requiredFields": 12,
+        "method": "editorial-specific-fields",
+        "sources": []
+      },
+      "lastCheckError": "Fullständig faktagranskning återstår",
+      "releaseSource": {
+        "url": "https://pixverse.ai/en/model/pixverse-v7",
+        "releasedAt": "2026-12-15",
+        "checkedAt": "2026-12-26T08:10:00.000Z"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
-        "status": "changed",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "baseline",
         "sources": [
           {
-            "url": "https://pixverse.ai/en/ai-info-page",
-            "hash": "83a645a1127b913e06a6ade6b0634e48f1c5e8bb06a22193bc6e733c5c1fef7e"
+            "url": "https://pixverse.ai/en/model/pixverse-v7",
+            "hash": "fa68f8dd7c723ef29c3ef2d9e2b2f9e6a0d0301ac7be2fb13ed035ae0309326c"
           }
         ]
       }
@@ -58642,11 +58673,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58669,7 +58700,7 @@
         "factHash": "7f1d6e96c35a157b6c38cbe7b2546bb15ab921a929aead2af752ab6066ac3017"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -58731,7 +58762,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "failed",
         "attemptedAt": "2026-11-13T09:32:53.744Z",
@@ -58745,7 +58776,7 @@
       },
       "lastCheckError": "OpenAI HTTP 429",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -58834,10 +58865,10 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58857,7 +58888,7 @@
       },
       "lastCheckError": "Official source changed; manual verification needed",
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -58913,11 +58944,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -58948,7 +58979,7 @@
         "factHash": "81a3ce3d81f5a6f76358fd3f3ffaf120984fc29bd9a6f2fe1728dc6fa06c87c4"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -58957,19 +58988,19 @@
           },
           {
             "url": "https://www.hitem3d.ai/pricing",
-            "hash": "f55197ae1da2606f80d3dbc08ee3c24b3a5ec8dabc07f19f67cc58f8d1a1cebb"
+            "hash": "f7d7cc00645fa5c13d13b6ef5ed288adc89c4bae9a85167e6e0b60a141d47ae2"
           },
           {
             "url": "https://prenotofficial.hitem3d.ai/learn/tutorials",
-            "hash": "86879c045fbac5e2cb414113d0a3e73202047de498e036cb5f5c1ed52d690c76"
+            "hash": "fe4ddb2e4b9a5c99cef70a569a691665e9e6493ef25a7ffb2e7bfbee51f810c4"
           },
           {
             "url": "https://prenotofficial.hitem3d.ai/explore",
-            "hash": "035f6689627ce3048d9442864a8c1445a537811b1549490afd846e2beb0af56f"
+            "hash": "43d59926bfa1354294994691d73a398e937516ffb4126eeeca479c3176524fc4"
           },
           {
             "url": "https://www.hitem3d.ai/hi3d-3-0",
-            "hash": "03ef8671b91f935fc58e0fa832c6f53e8d13e4bdc2c95d6d88e6cc27e9c4fe39"
+            "hash": "c7739d84791ee325f832935528ef4e35cbf243468a76ac504c126c4381371071"
           }
         ]
       }
@@ -59018,11 +59049,11 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -59041,7 +59072,7 @@
         "factHash": "e0336478256282d43cb3d84703dae7eaace36b6be89a7a450228f19e19728cef"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -59145,11 +59176,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -59168,7 +59199,7 @@
         "factHash": "4d00c2d71e5de15a8cdf824783f5cca131b6f9617202f7a33a3c8e120d07331f"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -59256,11 +59287,11 @@
           ]
         }
       },
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Official source changed; manual verification needed",
       "verification": {
         "status": "stale",
-        "attemptedAt": "2026-12-24T12:31:55.791Z",
+        "attemptedAt": "2026-12-26T08:30:10.138Z",
         "checkedAt": null,
         "lastSearchedAt": "2026-11-11T22:00:59.332Z",
         "fields": [],
@@ -59291,7 +59322,7 @@
         "factHash": "8e6c856e164e5cc8f4c6ae4be272921b6235c4bc7ebcc12f2f9ecf40ae677834"
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "changed",
         "sources": [
           {
@@ -59358,7 +59389,7 @@
         "checkedAt": null
       },
       "fieldChecks": {},
-      "lastAttemptAt": "2026-12-24T12:31:55.791Z",
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
       "lastCheckError": "Fullständig faktagranskning återstår",
       "verification": {
         "status": "partial",
@@ -59377,7 +59408,7 @@
         "sources": []
       },
       "sourceMonitor": {
-        "checkedAt": "2026-12-24T12:31:55.791Z",
+        "checkedAt": "2026-12-26T08:30:10.138Z",
         "status": "unchanged-unverified",
         "sources": [
           {
@@ -59425,7 +59456,7 @@
         ],
         "monitor": {
           "status": "unchanged",
-          "checkedAt": "2026-12-24T12:31:55.791Z"
+          "checkedAt": "2026-12-26T08:30:10.138Z"
         }
       },
       "benchmark": {
@@ -59437,7 +59468,7 @@
         "model": "Gemini Omni 1.2 Flash",
         "elo": 1149,
         "ci": 11,
-        "checkedAt": "2026-12-25T12:17:41.684Z",
+        "checkedAt": "2026-12-26T08:30:37.578Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -59678,6 +59709,99 @@
           }
         ]
       }
+    },
+    {
+      "id": "seedance-2-6",
+      "cats": "video",
+      "ico": "🎬",
+      "bg": "rgba(99,102,241,.14)",
+      "n": "Seedance 2.6",
+      "aliases": [
+        "Seedance 2.6",
+        "Dreamina Seedance 2.6"
+      ],
+      "url": "https://dreamina.capcut.com/seedance/seedance-2-6",
+      "sub": "Video med ljud, tidsstyrning och 4K för behöriga konton",
+      "long": "Dreaminas officiella modellguide beskriver Seedance 2.6 med klipp på 4–30 sekunder, synkroniserat ljud och text-, bild- och multimodala referenser.",
+      "deep": "720p och 1080p stöds; native 4K är begränsad till behöriga konton. Flash är en separat snabbare variant. Priset för version 2.6 måste kontrolleras för respektive konto och leverantör.",
+      "price": "Aktuellt ordinarie API-pris för 2.6 ej verifierat.",
+      "tier": "unknown",
+      "free": null,
+      "tags": [
+        "Video",
+        "Ljud",
+        "Referenser",
+        "4K"
+      ],
+      "caps": [
+        "Text-till-video",
+        "Bild-till-video",
+        "Referens-till-video",
+        "Tidsstyrd redigering"
+      ],
+      "pros": [
+        "4–30 sekunder",
+        "Multimodala referenser"
+      ],
+      "cons": [
+        "4K kräver behörighet",
+        "Pris och oberoende betyg ej verifierade"
+      ],
+      "rating": null,
+      "tech": null,
+      "speed": null,
+      "pricev": null,
+      "pct": null,
+      "bdg": "new",
+      "ratingBasis": {
+        "type": "unrated",
+        "checkedAt": null
+      },
+      "fieldChecks": {},
+      "catalogueFacts": {
+        "checkedAt": "2026-12-26T08:10:00.000Z",
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps"
+        ],
+        "sources": [
+          "https://dreamina.capcut.com/seedance/seedance-2-6"
+        ]
+      },
+      "verification": {
+        "status": "partial",
+        "attemptedAt": "2026-12-26T08:10:00.000Z",
+        "checkedAt": null,
+        "fields": [
+          "n",
+          "cats",
+          "sub",
+          "long",
+          "deep",
+          "tags",
+          "caps"
+        ],
+        "requiredFields": 12,
+        "method": "editorial-specific-fields",
+        "sources": []
+      },
+      "lastAttemptAt": "2026-12-26T08:30:10.138Z",
+      "lastCheckError": "Fullständig faktagranskning återstår",
+      "sourceMonitor": {
+        "checkedAt": "2026-12-26T08:30:10.138Z",
+        "status": "baseline",
+        "sources": [
+          {
+            "url": "https://dreamina.capcut.com/seedance/seedance-2-6",
+            "hash": "68a064464befaec20c757e9fe0ec7bb0b87f1a8bbcdb3e1238d2dee611d9c87a"
+          }
+        ]
+      }
     }
   ],
   "candidates": [
@@ -59760,14 +59884,6 @@
       ]
     },
     {
-      "name": "Seedance 2.6",
-      "firstSeen": "2026-12-19T10:49:26.681Z",
-      "lastSeenAt": "2026-12-17T17:35:34Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=8KFXoaVDGZo"
-      ]
-    },
-    {
       "name": "GPT-6.3 Astra",
       "firstSeen": "2026-12-13T19:58:39.486Z",
       "lastSeenAt": "2026-12-17T16:44:32Z",
@@ -59834,14 +59950,6 @@
       "lastSeenAt": "2026-12-17T15:15:02Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=UjgHGu-r4Ug"
-      ]
-    },
-    {
-      "name": "PixVerse V7",
-      "firstSeen": "2026-12-19T10:49:26.681Z",
-      "lastSeenAt": "2026-12-17T14:07:20Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=H0F9m_5tFPE"
       ]
     },
     {
@@ -60074,14 +60182,6 @@
       "lastSeenAt": "2026-12-16T11:55:34Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=BQkclvzK3w4"
-      ]
-    },
-    {
-      "name": "Kling 4.5 Preview",
-      "firstSeen": "2026-12-16T16:01:09.935Z",
-      "lastSeenAt": "2026-12-16T06:51:49Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=xTiiGRAtOqU"
       ]
     },
     {
@@ -60499,17 +60599,6 @@
       "lastSeenAt": "2026-12-11T19:00:18Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=0wUeVu4lM3c"
-      ]
-    },
-    {
-      "name": "Midjourney V9",
-      "firstSeen": "2026-12-11T22:00:37.883Z",
-      "lastSeenAt": "2026-12-11T18:31:18Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=PWMknTsNRxg",
-        "https://www.youtube.com/watch?v=-dS69uTjAbI",
-        "https://www.youtube.com/watch?v=LTcHXdNneqQ",
-        "https://www.youtube.com/watch?v=m05eDRI9KVI"
       ]
     },
     {
@@ -61096,14 +61185,6 @@
       "lastSeenAt": "2026-12-08T02:00:35Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=9XuIAVaIAQw"
-      ]
-    },
-    {
-      "name": "Tripo H3.5",
-      "firstSeen": "2026-12-08T16:47:44.256Z",
-      "lastSeenAt": "2026-12-07T14:12:30Z",
-      "sourceVideos": [
-        "https://www.youtube.com/watch?v=gXFUx-Phs_M"
       ]
     },
     {
@@ -63770,6 +63851,15 @@
       "lastSeenAt": "2026-11-03T16:21:35Z",
       "sourceVideos": [
         "https://www.youtube.com/watch?v=TdajRRsSe7c"
+      ]
+    },
+    {
+      "name": "Tripo H3.1",
+      "firstSeen": "2026-12-26T08:30:10.138Z",
+      "lastSeenAt": "2026-11-03T15:27:48Z",
+      "sourceVideos": [
+        "https://www.youtube.com/watch?v=upCNMKh7vGk",
+        "https://www.youtube.com/watch?v=Amov9GJIJnw"
       ]
     },
     {
@@ -67254,90 +67344,92 @@
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-25T12:17:41.414Z",
+    "calculatedAt": "2026-12-26T08:30:10.138Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 0.6782868744814586,
-      "mai-image-2-6": 0.052482086663004024,
-      "midjourney-v8-2": 0,
-      "runway-gen-4-5": 0.43816682637705795,
+      "chatgpt-images-2-0": 0.575743854825265,
+      "mai-image-2-6": 0,
+      "midjourney-v8-2": 0.9051720443531039,
+      "runway-gen-4-5": 0.4031158958599464,
       "google-veo-3-1": 0,
-      "flux-2": 0.10927968983269244,
-      "elevenlabs": 1.5728346269014988,
+      "flux-2": 0.10053791709985425,
+      "elevenlabs": 1.398581079140535,
       "elevenmusic": 0,
       "heygen": 0,
-      "kling-3-0": 0,
+      "kling-3-0": 0.36899454633384365,
       "freepik-ai": 0,
       "adobe-firefly": 0,
       "leonardo-ai": 0,
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 2.468783519947864,
+      "higgsfield": 2.2238049799636945,
       "krea-ai": 0,
       "spline-ai": 0,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.9093625751643479,
+      "meshy-ai": 0.836618582424198,
       "magnific-ai": 0,
-      "seedance-2-5": 3.281763567775101,
-      "ideogram-v3": 0.2407762266349868,
+      "seedance-2-5": 3.0192405745608974,
+      "ideogram-v3": 0.22151545589217211,
       "wan-2-7": 0,
-      "wan-3-0": 0.056848060412805365,
-      "nano-banana-pro": 0.3993901555891158,
-      "nano-banana-2": 0.7983274137300995,
-      "seedream-4": 0.43511030502915654,
+      "wan-3-0": 0.05230052898045745,
+      "nano-banana-pro": 0.3674411449610819,
+      "nano-banana-2": 0.7344656217730801,
+      "seedream-4": 0.400303879369419,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.05513496820773594,
-      "hunyuan3d": 0.5054380918582877,
+      "tripo-3-1": 0.15600624615329267,
+      "hunyuan3d": 0.4650058309659922,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
-      "pixverse-v4-5": 0,
+      "pixverse-v4-5": 0.41978850295853065,
       "vidu-q3": 0,
-      "ltx-2": 0.20441754271902846,
+      "ltx-2": 0.1880652662457804,
       "luma-genie": 0,
-      "hitem3d": 0.12484832088975524,
+      "hitem3d": 0.11486114350148091,
       "stable-audio-3-0": 0,
-      "synthesia": 0.23861974981134992,
+      "synthesia": 0.21953148532587108,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.20947627682229042,
-      "luma-agents": 0
+      "gemini-omni-flash": 0.19271932950934398,
+      "luma-agents": 0,
+      "seedance-2-6": 0.4258427310612618
     }
   },
   "profileChecks": {
-    "startedAt": "2026-12-25T12:17:41.414Z",
+    "startedAt": "2026-12-26T08:30:10.138Z",
     "newsCheckedAt": "2026-12-19T07:52:56.881Z",
-    "total": 49,
-    "attempted": 0,
+    "total": 50,
+    "attempted": 49,
     "cached": 0,
     "health": {
-      "stale": 44,
-      "failed": 5
+      "stale": 41,
+      "failed": 5,
+      "partial": 4
     },
     "monitor": {
-      "baseline": 6,
-      "unchanged-unverified": 20,
+      "unchanged-unverified": 19,
       "fetch-failed": 5,
-      "changed": 18
+      "baseline": 9,
+      "changed": 17
     },
-    "candidatesPending": 665,
-    "completedAt": "2026-12-25T12:17:41.673Z",
+    "candidatesPending": 661,
+    "completedAt": "2026-12-26T08:30:37.573Z",
     "skipped": 0,
     "benchmarks": {
       "image": {
         "status": "updated",
         "updated": 8,
-        "checkedAt": "2026-12-25T12:17:41.684Z"
+        "checkedAt": "2026-12-26T08:30:37.578Z"
       },
       "video": {
         "status": "updated",
         "updated": 3,
-        "checkedAt": "2026-12-25T12:17:41.684Z"
+        "checkedAt": "2026-12-26T08:30:37.578Z"
       }
     }
   },
