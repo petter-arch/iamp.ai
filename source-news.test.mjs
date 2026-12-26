@@ -6,7 +6,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
-import {collectSourceNews,enrichVideoMetadata,parseFeed,parseOfficialFeed} from './source-news.mjs';
+import {collectSourceNews,enrichVideoMetadata,parseFeed,parseOfficialFeed,topic} from './source-news.mjs';
 const require=createRequire(import.meta.url),ui=require('./profile-health.js');
 const run=promisify(execFile),now=new Date('2026-12-23T09:00:00Z'),channel='UC'+'x'.repeat(22),source={id:'curiousrefuge',n:'Curious Refuge',handle:'@curiousrefuge',enabled:true,youtubeId:channel};
 const feed=(body)=>'<feed><yt:channelId>'+channel.slice(2)+'</yt:channelId>'+body+'</feed>';
@@ -206,4 +206,13 @@ test('publish retains editorial content, composes trends from source videos and 
   const withoutLinks=n=>{const {platformIds,...rest}=n;return rest;};assert.deepEqual(pub.news.map(withoutLinks),JSON.parse(before).news.map(withoutLinks));assert.equal(await readFile(join(dir,'site-data.json'),'utf8'),before);assert.equal(await readFile(join(dir,'_site/news.json'),'utf8'),archive);assert(pub.sourceNews.briefs.length);assert(pub.sourceNews.entries.length);assert.equal(pub.trends.sourceCheckedAt,pub.sourceNews.checkedAt);assert.equal(pub.platforms.find(p=>p.id==='seedance-2-5').editorialScores.overall,92);assert(pub.platforms.some(p=>p.n==='Seedance 2.6'&&!p.editorialScores));
   assert.equal(await readFile(join(dir,'_site/profile-health.js'),'utf8'),await readFile('profile-health.js','utf8'));
  }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('free title filter retains creative short films, AI drama and game development without broad irrelevant news',()=>{
+ for(const title of ['The Goldfish | An AI Short Film','How to Make Addictive AI Dramas (Full Course)',"Opus 5.6 Makes INSANE Videos Now (It’s Over)"])assert.equal(topic(title),'film',title);
+ for(const title of ['ChatGPT Built an Underwater Game in 12 Hours','ChatGPT 6.3 Astra Makes Insane Games (Full Tutorial)','Claude Opus 5.6 Is a 3D Game Dev Genius'])assert.equal(topic(title),'3d',title);
+ assert.equal(topic('The insane progress of AI','00:36 Video generation\n03:38 Image generation\n05:53 Math'),'tech');
+ for(const title of ['I Tested An AI Travel Agent On My Business Trip','Fine, Amazon. I’m Impressed.','AI video sale','Blender 3D Holiday Cookies Animation Tutorial'])assert.equal(topic(title,'Thanks to sponsor Higgsfield'),null,title);
+ const entries=parseFeed(feed(mediaEntry('video123456',{description:'An AI short film made with Muse Video 2.'}).replace('AI video editing','The Goldfish | An AI Short Film')),source,+now);
+ assert.equal(entries.length,1);
 });
