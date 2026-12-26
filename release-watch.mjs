@@ -202,7 +202,7 @@ export function applyOfficialReleases(state){
   for(const c of state.candidates||[]){if(names.has(key(c.name))){c.status='published';delete c.error;delete c.nextAttemptAt;}}
   changed=true;
  }
- const editorial=applyEditorialReviews(state);const catalogue=applyCatalogueFacts(state);return catalogue||editorial||changed;
+ const editorial=applyEditorialReviews(state);const catalogue=applyCatalogueFacts(state);const december=applyDecemberReleases(state);return december||catalogue||editorial||changed;
 }
 
 // Source-based editorial corrections; independent benchmark scores remain unverified.
@@ -809,5 +809,238 @@ export function applyCatalogueFacts(state){
   if(renamed)p.fieldChecks={};
   p.lastAttemptAt=FACT_DATE;p.lastCheckError='Fullständig faktagranskning återstår';changed=true;
  }
+ return changed;
+}
+
+// December source-backed corrections: no score inheritance across versions.
+const DECEMBER_CHECKED="2026-12-26T08:10:00.000Z";
+const DECEMBER_RELEASES=[
+  {
+    "id": "midjourney-v8-2",
+    "old": "Midjourney V8.2",
+    "n": "Midjourney V9",
+    "aliases": [
+      "Midjourney V9",
+      "Midjourney 9"
+    ],
+    "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+    "date": "2026-12-09",
+    "sub": "Bildgenerering med Thinking-läge och 4K-uppskalning",
+    "long": "V9 blev standardmodell den 9 december. Midjourney beskriver bättre promptföljning, textåtergivning och små detaljer. Thinking är ett valbart läge.",
+    "deep": "Den nya uppskalaren ger 4096 pixlar. Redigering av V9-bilder använder den uppdaterade V8.2-redigeringsmodellen. Leverantörens kvalitetsuppgifter är inte oberoende tester.",
+    "price": "Abonnemang 10, 30, 60 eller 120 USD/mån; årsbetalning 20 % rabatt.",
+    "tier": "paid",
+    "free": false,
+    "tags": [
+      "Bildgen",
+      "Thinking",
+      "4K-uppskalning"
+    ],
+    "caps": [
+      "Text-till-bild",
+      "Thinking",
+      "4K-uppskalning",
+      "Tiling"
+    ],
+    "pros": [
+      "Längre prompter",
+      "4K-uppskalning"
+    ],
+    "cons": [
+      "Abonnemang krävs",
+      "Nya versionsbetyg saknas"
+    ],
+    "sources": [
+      "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+    ]
+  },
+  {
+    "id": "pixverse-v4-5",
+    "old": "PixVerse V4.5",
+    "n": "PixVerse V7",
+    "aliases": [
+      "PixVerse V7",
+      "PixVerse 7"
+    ],
+    "url": "https://pixverse.ai/en/model/pixverse-v7",
+    "date": "2026-12-15",
+    "sub": "Video med synkroniserat ljud, redigering och flera tagningar",
+    "long": "PixVerse lanserade V7 den 15 december. Modellen erbjuder multimodala referenser och flerbildssekvenser samt ett betaflöde för sammanhängande klipp upp till 60 sekunder.",
+    "deep": "Leverantören beskriver styrning av kameran, tid och ljud. Längd, upplösning och tillgängliga lägen kan bero på konto och inställningar.",
+    "price": "Standard 10 USD/mån (7,20 USD/mån vid årsbetalning); V7-krediter varierar med inställning.",
+    "tier": "lim",
+    "free": "tier",
+    "tags": [
+      "Video",
+      "Ljud",
+      "Redigering",
+      "Referenser"
+    ],
+    "caps": [
+      "Text-till-video",
+      "Bild-till-video",
+      "Video-redigering",
+      "Multi-shot"
+    ],
+    "pros": [
+      "Längre sekvenser i beta",
+      "Stöd för referenser"
+    ],
+    "cons": [
+      "60 sekunder är beta",
+      "Exakt generationspris varierar"
+    ],
+    "sources": [
+      "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "https://app.pixverse.ai/subscribe"
+    ]
+  },
+  {
+    "id": "kling-3-0",
+    "old": "Kling 3.0",
+    "n": "Kling 4.5 Preview",
+    "aliases": [
+      "Kling 4.5 Preview",
+      "Kling 4.5"
+    ],
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "date": "2026-12-14",
+    "sub": "Förhandsversion för animation och videoproduktion",
+    "long": "Kling presenterade 4.5 Preview den 14 december och meddelade den 16 december bredare tillgång för kreatörer. Tillgång finns på webb och desktop.",
+    "deep": "Kling anger stöd för MCP och CLI samt API-åtkomst för utvalda företagskunder och utvecklare. Det tidigare lanseringserbjudandet löpte ut den 21 december och används inte som dagens pris.",
+    "price": "Aktuellt ordinarie generationspris ej verifierat; tidigare kampanj har löpt ut.",
+    "tier": "unknown",
+    "free": null,
+    "tags": [
+      "Video",
+      "Animation",
+      "Preview"
+    ],
+    "caps": [
+      "Videogenerering",
+      "Animation",
+      "MCP",
+      "CLI"
+    ],
+    "pros": [
+      "Tillgång på webb och desktop",
+      "Integration via MCP och CLI"
+    ],
+    "cons": [
+      "Förhandsversion",
+      "Ordinarie pris ej verifierat"
+    ],
+    "sources": [
+      "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "https://www.youtube.com/watch?v=PsKCdnXH3zY"
+    ]
+  },
+  {
+    "id": "tripo-3-1",
+    "old": "Tripo H3.1",
+    "n": "Tripo H3.5",
+    "aliases": [
+      "Tripo H3.5",
+      "Tripo 3.5",
+      "Tripo v3.5"
+    ],
+    "url": "https://developers.tripo3d.ai/en/models/v3-5",
+    "date": "2026-12-23",
+    "sub": "3D-mesh med PBR-textur och upp till fem miljoner trianglar",
+    "long": "Tripo beskriver H3.5 som nuvarande H-seriens flaggskepp. Text, bild och flera vyer kan generera högdetaljerad geometri.",
+    "deep": "API-modellen v3.5-20261108 har upp till två miljoner trianglar i standardläge eller fem miljoner i detaljläge. Lågupplöst indata kan skalas upp utan extra avgift.",
+    "price": "API 0,30–0,75 USD per generering beroende på textur och geometri; delar +0,30 USD.",
+    "tier": "paid",
+    "free": false,
+    "tags": [
+      "3D",
+      "Geometri",
+      "PBR"
+    ],
+    "caps": [
+      "Text-till-3D",
+      "Bild-till-3D",
+      "Multi-view",
+      "PBR"
+    ],
+    "pros": [
+      "Upp till fem miljoner trianglar",
+      "Flera inmatningssätt"
+    ],
+    "cons": [
+      "Detaljläge och textur kostar extra",
+      "Nya versionsbetyg saknas"
+    ],
+    "sources": [
+      "https://developers.tripo3d.ai/en/models/v3-5",
+      "https://developers.tripo3d.ai/en/docs/generation-image-to-model/standard",
+      "https://www.tripo3d.ai/blog/tripo-h3-5"
+    ]
+  },
+  {
+    "id": "seedance-2-6",
+    "old": null,
+    "n": "Seedance 2.6",
+    "aliases": [
+      "Seedance 2.6",
+      "Dreamina Seedance 2.6"
+    ],
+    "url": "https://dreamina.capcut.com/seedance/seedance-2-6",
+    "date": "2026-12-26",
+    "sub": "Video med ljud, tidsstyrning och 4K för behöriga konton",
+    "long": "Dreaminas officiella modellguide beskriver Seedance 2.6 med klipp på 4–30 sekunder, synkroniserat ljud och text-, bild- och multimodala referenser.",
+    "deep": "720p och 1080p stöds; native 4K är begränsad till behöriga konton. Flash är en separat snabbare variant. Priset för version 2.6 måste kontrolleras för respektive konto och leverantör.",
+    "price": "Aktuellt ordinarie API-pris för 2.6 ej verifierat.",
+    "tier": "unknown",
+    "free": null,
+    "tags": [
+      "Video",
+      "Ljud",
+      "Referenser",
+      "4K"
+    ],
+    "caps": [
+      "Text-till-video",
+      "Bild-till-video",
+      "Referens-till-video",
+      "Tidsstyrd redigering"
+    ],
+    "pros": [
+      "4–30 sekunder",
+      "Multimodala referenser"
+    ],
+    "cons": [
+      "4K kräver behörighet",
+      "Pris och oberoende betyg ej verifierade"
+    ],
+    "sources": [
+      "https://dreamina.capcut.com/seedance/seedance-2-6"
+    ]
+  }
+];
+export function applyDecemberReleases(state){
+ let changed=false;
+ for(const row of DECEMBER_RELEASES){
+  const {id,old,date,sources,...patch}=row;
+  let p=state.platforms.find(x=>x.id===id);
+  if(old===null){if(p||!state.platforms.some(x=>x.id==='seedance-2-5'&&x.n==='Seedance 2.5'))continue;p={id,cats:'video',ico:'🎬',bg:'rgba(99,102,241,.14)'};state.platforms.push(p);}
+  else if(!p||p.n!==old)continue;
+  if(old!==null&&p.rating!=null)p.historicalRating={model:old,rating:p.rating??null,tech:p.tech??null,speed:p.speed??null,pricev:p.pricev??null,basis:p.ratingBasis||null};
+  for(const field of ['benchmark','editorialScores','sourceMonitor','catalogueFacts','editorialReview','releaseWatch','verification','fieldChecks','auditAttemptAt','lastCheckError'])delete p[field];
+  const fields=['n','cats','sub','long','deep','tags','caps',...(patch.price.includes('ej verifierat')?[]:['price'])];
+  Object.assign(p,patch,{rating:null,tech:null,speed:null,pricev:null,pct:null,bdg:'new',ratingBasis:{type:'unrated',checkedAt:null},fieldChecks:{},catalogueFacts:{checkedAt:DECEMBER_CHECKED,fields,sources},verification:{status:'partial',attemptedAt:DECEMBER_CHECKED,checkedAt:null,fields,requiredFields:12,method:'editorial-specific-fields',sources:[]},lastAttemptAt:DECEMBER_CHECKED,lastCheckError:'Fullständig faktagranskning återstår'});
+  if(old!==null)p.releaseSource={url:patch.url,releasedAt:date,checkedAt:DECEMBER_CHECKED};
+  const names=new Set(p.aliases.map(key));
+  for(const n of state.news||[])if((n.newPlatforms||[]).some(x=>names.has(key(x)))||names.has(key(n.plat)))n.platformIds=[...new Set([...(n.platformIds||[]),id])];
+  for(const c of state.candidates||[])if(names.has(key(c.name))){c.status='published';delete c.error;delete c.nextAttemptAt;}
+  changed=true;
+ }
+ const seed=state.platforms.find(p=>p.id==='seedance-2-5'&&p.n==='Seedance 2.5');
+ if(seed&&seed.ratingBasis?.type!=='independent-benchmark'&&(seed.rating!==92||seed.tech!==97||seed.speed!==80||seed.pricev!==65)){
+  Object.assign(seed,{rating:92,tech:97,speed:80,pricev:65,ratingBasis:{type:'original-editorial',checkedAt:null}});changed=true;
+ }
+ if(seed&&seed.price?.includes('7,68–14,04 USD/miljon token')&&!seed.price.includes('1,39 USD')){seed.price+=' Exempel 5 s, 16:9, 24 fps utan videoindata: ca 1,39 USD (720p), 3,41 USD (1080p).';changed=true;}
+ if(seed&&seed.benchmark?.model===seed.n&&seed.cons?.includes('Oberoende jämförelsebetyg saknas')){seed.cons=seed.cons.filter(x=>x!=='Oberoende jämförelsebetyg saknas');changed=true;}
  return changed;
 }
