@@ -87,7 +87,7 @@
    '<a class="ncover" '+link+' tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" width="480" height="270" alt="" src="'+escape(thumbnail)+'"></a>'+
    '<div class="nhead" style="overflow-wrap:anywhere"><h4 class="ntit" style="margin:0"><a style="color:inherit" '+link+'>'+escape(entry.title)+'</a></h4><div class="nmeta">'+meta+'</div></div>'+
    '<div style="grid-column:1/-1;min-width:0">';
-  if(excerpt)html+='<p style="font-size:14px;line-height:1.55;overflow-wrap:anywhere;margin:12px 0 0">'+escape(excerpt)+'</p>';
+  if(excerpt)html+='<p style="font-size:14px;line-height:1.55;overflow-wrap:anywhere;margin:12px 0 0"><span class="nmeta">'+(en?'Publisher description: ':'Utgivarens beskrivning: ')+'</span>'+escape(excerpt)+'</p>';
   return html+sourceChapters(entry,en)+'</div></article>';
  }
  function sourceNewsMarkup(data,now,lang,cat){
@@ -96,7 +96,7 @@
   var known=new Set(existing.map(n=>n.id));
   var seenURLs=new Set(existing.map(n=>n.url));
   var youtube=/^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/;
-  var goodURL=u=>typeof u==='string'&&(youtube.test(u)||/^https:\/\/docs\.dev\.runwayml\.com\/changelog\/#[a-z0-9-]+$/.test(u)||u==='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'||u==='https://helpx.adobe.com/firefly/web/whats-new/new-features/whats-new.html');
+  var goodURL=u=>typeof u==='string'&&(youtube.test(u)||/^https:\/\/docs\.dev\.runwayml\.com\/changelog\/#[a-z0-9-]+$/.test(u)||u==='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'||u==='https://helpx.adobe.com/firefly/web/whats-new/new-features/whats-new.html'||['https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version','https://pixverse.ai/en/blog/pixverse-unveils-v7','https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access','https://www.tripo3d.ai/blog/tripo-h3-5'].includes(u));
   var valid=n=>n&&typeof n.title==='string'&&typeof n.source==='string'&&goodURL(n.url)&&Number.isFinite(Date.parse(n.date))&&now>=Date.parse(n.date)&&now-Date.parse(n.date)<30*86400000&&(!cat||cat==='alla'||n.cat===cat)&&!known.has(n.id);
   function freshEntries(entries){
    return (entries||[]).filter(valid).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).filter(n=>{
@@ -117,8 +117,8 @@
   var item=(n,brief)=>{var title=en&&n.en?.title?n.en.title:n.title,summary=brief?(en&&n.en?.summary?n.en.summary:n.summary):'',date=sourceDate(n,en);return '<article style="border-top:1px solid var(--line);padding:11px 0"><div class="nmeta">'+escape(n.source)+' · '+(n.dateKind==='updated'?(en?'Documentation updated ':'Dokumentation uppdaterad '):'')+escape(date)+(n.stale?(en?' · previous source link':' · tidigare källänk'):'')+'</div><a style="color:var(--txt);font-weight:600;display:block;margin:4px 0;text-decoration:none" target="_blank" rel="noopener noreferrer" href="'+escape(n.url)+'">'+escape(title)+' ↗</a>'+(summary?'<p style="font-size:13px;color:var(--mut);margin:5px 0 0;line-height:1.55">'+escape(summary)+'</p>':'')+'</article>';};
   var html='<section style="margin:15px 0 20px"><h2 style="font-size:17px;margin:0 0 6px">'+(en?'Latest from sources':'Nytt från källorna')+'</h2><p class="nmeta" role="status">'+escape(status)+'</p>';
   if(videos.length){
-   html+='<h3 style="font-size:14px;margin:12px 0 8px">'+(en?'Latest videos':'Senaste videorna')+'</h3><div class="nlist">'+videos.slice(0,3).map(n=>sourceVideoCard(n,en)).join('')+'</div>';
-   if(videos.length>3)html+='<details><summary style="cursor:pointer;padding:10px 0">'+(en?'More videos':'Fler videor')+' ('+(videos.length-3)+')</summary><div class="nlist">'+videos.slice(3).map(n=>sourceVideoCard(n,en)).join('')+'</div></details>';
+   html+='<h3 style="font-size:14px;margin:12px 0 8px">'+(en?'Latest videos':'Senaste videorna')+'</h3><div class="nlist">'+videos.slice(0,7).map(n=>sourceVideoCard(n,en)).join('')+'</div>';
+   if(videos.length>7)html+='<details><summary style="cursor:pointer;padding:10px 0">'+(en?'More videos':'Fler videor')+' ('+(videos.length-7)+')</summary><div class="nlist">'+videos.slice(7).map(n=>sourceVideoCard(n,en)).join('')+'</div></details>';
   }
   if(briefs.length)html+='<h3 style="font-size:14px;margin:14px 0 0">'+(en?'Reviewed official updates':'Granskade leverantörsnyheter')+'</h3>'+briefs.map(n=>item(n,true)).join('');
   if(links.length)html+='<details'+(!briefs.length&&!videos.length?' open':'')+' style="margin:12px 0 0"><summary style="cursor:pointer;font-size:13px;font-weight:600">'+(en?'Direct source links':'Direkta källänkar')+' ('+links.length+')</summary>'+links.map(n=>item(n,false)).join('')+'</details>';
@@ -129,12 +129,12 @@
  if(!root||!root.document||typeof root.platCard!=='function')return;
  var original=root.platCard;
  root.platCard=function(p,pi){return original({...p,rating:null,tech:null,speed:null,pricev:null,pct:null},pi).replace('<div class="nsum">',markup(p,Date.now(),root.LANG)+'<div class="nsum">');};
- function summary(){var data=root.siteState||{},now=Date.now(),en=root.LANG==='en';var text=en?'Trending is based on recent mentions in creative AI news.':'Trendar bygger på aktuella omnämnanden i kreativa AI-nyheter.';var stamp=data.trends?.calculatedAt;if(Number.isFinite(Date.parse(stamp)))text+=(en?' Updated: ':' Uppdaterad: ')+new Date(stamp).toLocaleString(en?'en-GB':'sv-SE',{dateStyle:'short',timeStyle:'short'})+'.';if(now-Date.parse(stamp)>26*3600000)text+=en?' Trend data needs refreshing.':' Trendunderlaget behöver uppdateras.';text+=en?' Trend position is not a quality rating. Independent Elo is compared within the same test; missing results are unranked.':' Trendplacering är inte ett kvalitetsbetyg. Oberoende Elo jämförs inom samma test; saknade resultat är obetygsatta.';return text;}
+ function summary(){var data=root.siteState||{},now=Date.now(),en=root.LANG==='en';var text=en?'Trending is based on recent mentions in archived articles and source video titles/chapters.':'Trendar bygger på aktuella omnämnanden i artiklar och källvideornas titlar/kapitel.';var stamp=data.trends?.calculatedAt;if(Number.isFinite(Date.parse(stamp)))text+=(en?' Updated: ':' Uppdaterad: ')+new Date(stamp).toLocaleString(en?'en-GB':'sv-SE',{dateStyle:'short',timeStyle:'short'})+'.';if(now-Date.parse(stamp)>26*3600000)text+=en?' Trend data needs refreshing.':' Trendunderlaget behöver uppdateras.';text+=en?' Trend position is not a quality rating. Independent Elo is compared within the same test; missing results are unranked.':' Trendplacering är inte ett kvalitetsbetyg. Oberoende Elo jämförs inom samma test; saknade resultat är obetygsatta.';return text;}
  if(typeof root.buildPlatforms==='function'){var build=root.buildPlatforms;root.buildPlatforms=function(){var result=build.apply(this,arguments),el=root.document.getElementById('plist');if(el){var note=root.document.createElement('div');note.className='nmeta model-health-summary';note.setAttribute('role','status');note.style.gridColumn='1 / -1';note.textContent=summary();el.prepend(note);}return result;};root.buildPlatforms();}
  function newsFailure(){
   var data=root.siteState||{},u=data.newsUpdate,en=root.LANG==='en',text='';
   if(u&&u.status==='failed')text=en?'Update failed — showing last saved news':'Uppdatering misslyckades — senast sparade nyheter visas';
-  else if(u&&u.status==='deferred')text=en?'News partly checked — remaining review deferred by budget':'Nyheter delvis kontrollerade — återstående granskning väntar på budget';
+  else if(u&&u.status==='deferred')text=en?'Free source feed updates automatically; AI-written articles are paused by the cost limit':'Gratisbevakningen uppdateras automatiskt; AI-skrivna artiklar pausas av kostnadsspärren';
   else if(Number.isFinite(Date.parse(data.newsCheckedAt)))text=(en?'News last checked: ':'Nyheter senast kontrollerade: ')+new Date(data.newsCheckedAt).toLocaleString(en?'en-GB':'sv-SE',{dateStyle:'short',timeStyle:'short'});
   var legacy=root.document.getElementById('news-stamp');if(legacy&&text)legacy.textContent=text;
   var host=root.document.getElementById('home-news'),notice=root.document.getElementById('news-health');
