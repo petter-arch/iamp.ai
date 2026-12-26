@@ -1,12 +1,12 @@
 import {mkdir,copyFile,writeFile,readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {applyOfficialReleases} from './release-watch.mjs';
-import {trends} from './data-core.mjs';
+import {trends,articleKey} from './data-core.mjs';
 import {publicCatalogue} from './benchmarks.mjs';
 await mkdir('_site',{recursive:true});
 for(const file of ['news.json','CNAME','profile-health.js'])await copyFile(file,'_site/'+file);
 const data=JSON.parse(await readFile('site-data.json','utf8'));
-if(applyOfficialReleases(data))data.trends={calculatedAt:new Date().toISOString(),windowDays:30,halfLifeDays:7,scores:trends(data.news,data.platforms,new Date().toISOString())};
+applyOfficialReleases(data);
 // Restore only the original editorial scores still attached to this exact record.
 // Never republish archived scores after a model version changes.
 for(const model of data.platforms){
@@ -17,7 +17,7 @@ for(const model of data.platforms){
  delete model.editorialScores;
  if(Object.values(fields).some(x=>x!==null))model.editorialScores={model:model.n,...fields};
 }
-// Source links/briefs are an independent channel, never editorial history or trend inputs.
+// Source links/briefs remain separate from editorial history. Exact current-model mentions in dated video titles and publisher chapters also inform trend popularity.
 try{
  const sourceNews=JSON.parse(await readFile('source-news.json','utf8'));
  if(sourceNews.version!==1||!Array.isArray(sourceNews.entries)||!Array.isArray(sourceNews.sources))throw Error('Invalid source news');
@@ -28,6 +28,21 @@ try{
  if(!Array.isArray(briefs))throw Error('Invalid official briefs');
  data.sourceNews={...data.sourceNews,briefs};
 }catch(e){if(e.code!=='ENOENT')throw e;}
+// Count source videos once, using exact version-name matches, not quality claims.
+const known=new Set(data.news.filter(n=>!n.editorialStatus||n.editorialStatus==='approved').map(articleKey));
+const mentions=(data.sourceNews?.entries||[]).filter(n=>!n.stale&&/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(n.url)&&!known.has(n.id)).map(n=>{
+ const words=[n.title,...(n.parts||[]).map(c=>c.l)].join(' ').normalize('NFKC').toLowerCase();
+ const platformIds=data.platforms.filter(p=>[p.n,...(p.aliases||[])].some(name=>{
+  const nameKey=String(name).normalize('NFKC').toLowerCase();
+  if(nameKey.length<5)return false;
+  let start=0,i;
+  while((i=words.indexOf(nameKey,start))!==-1){const before=words[i-1]||'',after=words[i+nameKey.length]||'';if(!/[\p{L}\p{N}.]/u.test(before)&&!/[\p{L}\p{N}.]/u.test(after))return true;start=i+1;}
+  return false;
+ })).map(p=>p.id);
+ return {id:n.id,url:n.url,date:n.date,chans:[n.source],platformIds};
+});
+const now=new Date().toISOString();
+data.trends={calculatedAt:now,windowDays:30,halfLifeDays:7,scores:trends([...data.news,...mentions],data.platforms,now),sourceCheckedAt:data.sourceNews?.checkedAt||null};
 publicCatalogue(data);
 await writeFile('_site/site-data.json',JSON.stringify(data,null,2)+'\n');
 const html=await readFile('index.html','utf8');

@@ -196,14 +196,14 @@ test('source UI safely separates reviewed updates from links, filters category a
  const data={news:[],sourceNews:{status:'ok',checkedAt:now.toISOString(),sources:[{status:'ok'}],entries:[{id:'abc12345678',title:'<script>Unsafe</script>',url:'https://www.youtube.com/watch?v=abc12345678',source:'Creator',date:'2026-12-22',cat:'film'},{id:'bad',title:'Malicious',url:'javascript:alert(1)',source:'bad',date:'2026-12-22',cat:'film'}],briefs:[]}};
  const html=ui.sourceNewsMarkup(data,+now,'sv','film');assert(html.includes('Nytt från källorna'));assert(html.includes('&lt;script&gt;Unsafe&lt;/script&gt;'));assert(!html.includes('javascript:'));assert(!html.includes('Malicious'));assert(!ui.sourceNewsMarkup(data,+now,'en','foto').includes('Unsafe'));
 });
-test('publish composes source data without mutating editorial news, ratings or trends and works with no API keys',async()=>{
+test('publish retains editorial content, composes trends from source videos and works with no API keys',async()=>{
  const dir=await mkdtemp(join(tmpdir(),'iamp-free-publish-'));
  try{
   for(const file of ['index.html','site-data.json','news.json','CNAME','profile-health.js','publish-data.mjs','release-watch.mjs','data-core.mjs','benchmarks.mjs','source-news.json','source-briefs.json'])await copyFile(file,join(dir,file));
   const before=await readFile(join(dir,'site-data.json'),'utf8'),archive=await readFile(join(dir,'news.json'),'utf8');
   await run(process.execPath,['publish-data.mjs'],{cwd:dir,env:{...process.env,OPENAI_API_KEY:'',YOUTUBE_API_KEY:''}});
   const pub=JSON.parse(await readFile(join(dir,'_site/site-data.json'),'utf8'));
-  assert.deepEqual(pub.news,JSON.parse(before).news);assert.equal(await readFile(join(dir,'site-data.json'),'utf8'),before);assert.equal(await readFile(join(dir,'_site/news.json'),'utf8'),archive);assert(pub.sourceNews.briefs.length);assert(pub.sourceNews.entries.length);
+  const withoutLinks=n=>{const {platformIds,...rest}=n;return rest;};assert.deepEqual(pub.news.map(withoutLinks),JSON.parse(before).news.map(withoutLinks));assert.equal(await readFile(join(dir,'site-data.json'),'utf8'),before);assert.equal(await readFile(join(dir,'_site/news.json'),'utf8'),archive);assert(pub.sourceNews.briefs.length);assert(pub.sourceNews.entries.length);assert.equal(pub.trends.sourceCheckedAt,pub.sourceNews.checkedAt);assert.equal(pub.platforms.find(p=>p.id==='seedance-2-5').editorialScores.overall,92);assert(pub.platforms.some(p=>p.n==='Seedance 2.6'&&!p.editorialScores));
   assert.equal(await readFile(join(dir,'_site/profile-health.js'),'utf8'),await readFile('profile-health.js','utf8'));
  }finally{await rm(dir,{recursive:true,force:true});}
 });
