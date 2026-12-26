@@ -14,6 +14,18 @@ const creative=[
  ['3d',/\b(?:meshy|tripo|ai 3d|3d (?:ai|generation|model generation)|image.to.3d|text.to.3d|project genie)\b/i],
  ['ljud',/\b(?:fish audio|elevenlabs|suno(?:\s*ai|\s*v\d|\b)|udio|seed audio|ai (?:music|audio|voice|sound)|text.to.speech|voice cloning)\b/i],
 ];
+// A general AI roundup can hide creative demonstrations under chapter names
+// rather than literal model titles. Keep this vocabulary chapter-only: it
+// requires actual timecodes and still needs two different creative categories.
+const creativeChapters=[
+ ['3d',/\b(?:claude 3d builds|(?:control(?:s|led|ling)?|use|using)\s+blender|(?:creat(?:e|ing)|build(?:ing)?|generat(?:e|ing))\b.{0,30}\b3d (?:humans?|characters?|models?|scenes?|objects?|worlds?))\b/i],
+ ['film',/\b(?:music videos?|(?:edit|editing) (?:the same |a |an )?short (?:film|video)|(?:google )?flow(?:['’]s)? video agent)\b/i],
+ ['ljud',/\b(?:lyria\s*\d+(?:\.\d+)?|immersive audio overviews?)\b/i],
+];
+function chapterTopic(label){
+ if(/\b(?:sponsor(?:ed|ship)?|ad break|affiliate|discount code|coupon|giveaway)\b/i.test(label))return null;
+ return creative.find(([,p])=>p.test(label))?.[0]??creativeChapters.find(([,p])=>p.test(label))?.[0]??null;
+}
 function decode(s){return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(m,k)=>{if(k[0]==='#'){const n=k[1].toLowerCase()==='x'?parseInt(k.slice(2),16):Number(k.slice(1));return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):'\ufffd';}return {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"}[k.toLowerCase()]??m;}).trim();}
 function element(xml,name){const m=xml.match(new RegExp('<'+name+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/'+name+'>'));return m?decode(m[1].replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/,'$1')):'';}
 // Preserve literal text inside CDATA, including entity spellings and tag-shaped
@@ -42,7 +54,7 @@ export function topic(title,description=''){
  if(/\b(?:make|makes|making|build|built|create|creates|creating|generate|generates|generating)\b.{0,45}\b(?:videos?|films?|animations?)\b/i.test(title))return 'film';
  // For a broad AI-news title, require multiple substantive creative chapters,
  // not a sponsor name or a generic AI hashtag in the publisher description.
- const relevant=chapters(description,0).map(c=>creative.find(([,p])=>p.test(c.l))?.[0]).filter(Boolean);
+ const relevant=chapters(description,0).map(c=>chapterTopic(c.l)).filter(Boolean);
  if(new Set(relevant).size>=2)return 'tech';
  return null;
 }
