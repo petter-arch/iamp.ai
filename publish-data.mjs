@@ -44,6 +44,11 @@ const mentions=(data.sourceNews?.entries||[]).filter(n=>!n.stale&&/^https:\/\/ww
 const now=new Date().toISOString();
 data.trends={calculatedAt:now,windowDays:30,halfLifeDays:7,scores:trends([...data.news,...mentions],data.platforms,now),sourceCheckedAt:data.sourceNews?.checkedAt||null};
 publicCatalogue(data);
+// The older editorial profile predates the independent benchmark. Do not publish
+// its contradictory claim for this exact version; freshness remains a UI check.
+for(const model of data.platforms){
+ if(model.id==='seedance-2-5'&&model.n==='Seedance 2.5'&&model.benchmark?.model===model.n)model.cons=model.cons.filter(x=>x!=='Oberoende jämförelsebetyg saknas');
+}
 await writeFile('_site/site-data.json',JSON.stringify(data,null,2)+'\n');
 const html=await readFile('index.html','utf8');
 if(!html.includes('</body>'))throw Error('Missing body terminator; refusing an incomplete publication');
