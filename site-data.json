@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:30:10.138Z",
+  "updatedAt": "2026-12-27T17:16:02.631Z",
   "newsCheckedAt": "2026-12-19T07:52:56.881Z",
   "news": [
     {
@@ -54064,7 +54064,7 @@
         "checkedAt": "2026-11-24T07:51:00.000Z"
       },
       "releaseWatch": {
-        "checkedAt": "2026-12-27T11:51:03.043Z",
+        "checkedAt": "2026-12-27T17:16:02.631Z",
         "status": "current",
         "version": "2.6",
         "url": "https://openai.com/research/index/release/"
@@ -54107,7 +54107,7 @@
         "model": "ChatGPT Images 2.6",
         "elo": 1265,
         "ci": 13,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54203,7 +54203,7 @@
         "model": "MAI-Image-2.7",
         "elo": 1206,
         "ci": 12,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -54653,7 +54653,7 @@
         "model": "FLUX 3 Image Klein",
         "elo": 1037,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -56630,7 +56630,7 @@
         "model": "Recraft V4.1",
         "elo": 1020,
         "ci": 9,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -56925,7 +56925,7 @@
         "model": "Seedance 2.5",
         "elo": 1152,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57049,7 +57049,7 @@
         "model": "Ideogram 4.6",
         "elo": 985,
         "ci": 12,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57206,7 +57206,7 @@
         "model": "Wan 3.0",
         "elo": 1168,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57312,7 +57312,7 @@
         "model": "Nano Banana Pro",
         "elo": 1118,
         "ci": 10,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57449,7 +57449,7 @@
         "model": "Nano Banana 2.1",
         "elo": 1169,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -57545,7 +57545,7 @@
         "model": "Seedream 5.5",
         "elo": 1134,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -59468,7 +59468,7 @@
         "model": "Gemini Omni 1.2 Flash",
         "elo": 1149,
         "ci": 11,
-        "checkedAt": "2026-12-27T11:51:31.923Z",
+        "checkedAt": "2026-12-27T17:16:02.905Z",
         "provider": "Artificial Analysis"
       }
     },
@@ -59724,7 +59724,7 @@
       "sub": "Video med ljud, tidsstyrning och 4K för behöriga konton",
       "long": "Dreaminas officiella modellguide beskriver Seedance 2.6 med klipp på 4–30 sekunder, synkroniserat ljud och text-, bild- och multimodala referenser.",
       "deep": "720p och 1080p stöds; native 4K är begränsad till behöriga konton. Flash är en separat snabbare variant. Priset för version 2.6 måste kontrolleras för respektive konto och leverantör.",
-      "price": "Aktuellt ordinarie API-pris för 2.6 ej verifierat.",
+      "price": "BytePlus (ap-southeast-1), 5 s, 16:9 utan videoindata: 1,264 USD (720p), 3,110 USD (1080p), 5,054 USD (4K). EU-pris ej verifierat.",
       "tier": "unknown",
       "free": null,
       "tags": [
@@ -59745,7 +59745,7 @@
       ],
       "cons": [
         "4K kräver behörighet",
-        "Pris och oberoende betyg ej verifierade"
+        "Kontopris och EU-tillgång behöver kontrolleras"
       ],
       "rating": null,
       "tech": null,
@@ -59757,7 +59757,16 @@
         "type": "unrated",
         "checkedAt": null
       },
-      "fieldChecks": {},
+      "fieldChecks": {
+        "price": {
+          "checkedAt": "2026-12-27T17:07:45.000Z",
+          "sources": [
+            {
+              "url": "https://docs.byteplus.com/en/docs/ModelArk/model-pricing?redirect=1"
+            }
+          ]
+        }
+      },
       "catalogueFacts": {
         "checkedAt": "2026-12-26T08:10:00.000Z",
         "fields": [
@@ -59801,6 +59810,45 @@
             "hash": "5888662c760e94a89ef7b68502326057d17b038ecb30c40e15e7bd1766d685dc"
           }
         ]
+      },
+      "priceReview": {
+        "model": "Seedance 2.6",
+        "value": "BytePlus (ap-southeast-1), 5 s, 16:9 utan videoindata: 1,264 USD (720p), 3,110 USD (1080p), 5,054 USD (4K). EU-pris ej verifierat.",
+        "checkedAt": "2026-12-27T17:07:45.000Z",
+        "fields": [
+          "price"
+        ],
+        "sources": [
+          "https://docs.byteplus.com/en/docs/ModelArk/model-pricing?redirect=1"
+        ],
+        "region": "ap-southeast-1",
+        "apiModel": "dreamina-seedance-2-6-261215"
+      },
+      "benchmark": {
+        "url": "https://artificialanalysis.ai/embed/text-to-video-leaderboard/leaderboard/text-to-video",
+        "label": "AA-Video-T2V v2.1",
+        "task": "Text-to-video with audio",
+        "board": "video",
+        "variant": "Dreamina Seedance 2.6",
+        "model": "Seedance 2.6",
+        "elo": 1238,
+        "ci": 14,
+        "checkedAt": "2026-12-27T17:16:02.905Z",
+        "provider": "Artificial Analysis",
+        "rank": 3
+      },
+      "benchmarkI2V": {
+        "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+        "label": "AA-Video-I2V v2.1",
+        "task": "Image-to-video with audio",
+        "board": "video-i2v",
+        "variant": "Dreamina Seedance 2.6",
+        "model": "Seedance 2.6",
+        "elo": 1217,
+        "ci": 15,
+        "checkedAt": "2026-12-27T17:16:02.905Z",
+        "provider": "Artificial Analysis",
+        "rank": 2
       }
     }
   ],
@@ -67344,67 +67392,67 @@
     }
   },
   "trends": {
-    "calculatedAt": "2026-12-27T11:51:03.043Z",
+    "calculatedAt": "2026-12-27T17:16:02.631Z",
     "windowDays": 30,
     "halfLifeDays": 7,
     "scores": {
-      "chatgpt-images-2-0": 0.5143110746921709,
+      "chatgpt-images-2-0": 0.5029447196928878,
       "mai-image-2-6": 0,
-      "midjourney-v8-2": 0.8085887552440191,
-      "runway-gen-4-5": 0.36010279204482154,
+      "midjourney-v8-2": 0.7907188175880335,
+      "runway-gen-4-5": 0.35214446415335166,
       "google-veo-3-1": 0,
-      "flux-2": 0.08981036229493311,
-      "elevenlabs": 1.249350265449572,
+      "flux-2": 0.08782553927499438,
+      "elevenlabs": 1.221739429645486,
       "elevenmusic": 0,
       "heygen": 0,
-      "kling-3-0": 0.32962224449291905,
+      "kling-3-0": 0.32233754145826343,
       "freepik-ai": 0,
       "adobe-firefly": 0,
       "leonardo-ai": 0,
       "luma-ray3": 0,
       "suno-v5-5": 0,
       "stable-diffusion-3-5": 0,
-      "higgsfield": 1.891145324434786,
+      "higgsfield": 1.849350717687058,
       "krea-ai": 0,
       "spline-ai": 0,
       "pika-2-5": 0,
       "recraft-v4-1": 0,
-      "meshy-ai": 0.7473500561540827,
+      "meshy-ai": 0.7308335033031339,
       "magnific-ai": 0,
-      "seedance-2-5": 2.6503628490360978,
-      "ideogram-v3": 0.19787940631238812,
+      "seedance-2-5": 2.591789416533042,
+      "ideogram-v3": 0.19350624055751842,
       "wan-2-7": 0,
       "wan-3-0": 0,
-      "nano-banana-pro": 0.32823459350410245,
-      "nano-banana-2": 0.6560969780097947,
-      "seedream-4": 0.3575908221624261,
+      "nano-banana-pro": 0.32098055777281653,
+      "nano-banana-2": 0.641597132424164,
+      "seedream-4": 0.34968800919730303,
       "hailuo-3-0": 0,
       "happy-horse-1-0": 0,
       "grok-imagine": 0,
       "rodin-hyper3d": 0,
-      "tripo-3-1": 0.13936013288781415,
-      "hunyuan3d": 0.36813501587703285,
+      "tripo-3-1": 0.13628025220646145,
+      "hunyuan3d": 0.3599991745855935,
       "trellis-2": 0,
       "udio": 0,
       "reve-2-1": 0,
-      "pixverse-v4-5": 0.3749964055900248,
+      "pixverse-v4-5": 0.3667089265153373,
       "vidu-q3": 0,
-      "ltx-2": 0.16799840481926076,
+      "ltx-2": 0.16428561385975837,
       "luma-genie": 0,
-      "hitem3d": 0.10260527778025011,
+      "hitem3d": 0.10033768513167958,
       "stable-audio-3-0": 0,
-      "synthesia": 0.19610712854414059,
+      "synthesia": 0.1917731304044799,
       "topaz-labs": 0,
-      "gemini-omni-flash": 0.1721558721699026,
+      "gemini-omni-flash": 0.16835120053325642,
       "luma-agents": 0,
-      "seedance-2-6": 0.38040463797644297
+      "seedance-2-6": 0.3719976361221625
     }
   },
   "profileChecks": {
-    "startedAt": "2026-12-27T11:51:03.043Z",
+    "startedAt": "2026-12-27T17:16:02.631Z",
     "newsCheckedAt": "2026-12-19T07:52:56.881Z",
     "total": 50,
-    "attempted": 50,
+    "attempted": 0,
     "cached": 0,
     "health": {
       "stale": 45,
@@ -67417,18 +67465,23 @@
       "changed": 17
     },
     "candidatesPending": 661,
-    "completedAt": "2026-12-27T11:51:31.920Z",
+    "completedAt": "2026-12-27T17:16:02.889Z",
     "skipped": 0,
     "benchmarks": {
       "image": {
         "status": "updated",
         "updated": 8,
-        "checkedAt": "2026-12-27T11:51:31.923Z"
+        "checkedAt": "2026-12-27T17:16:02.905Z"
       },
       "video": {
         "status": "updated",
-        "updated": 3,
-        "checkedAt": "2026-12-27T11:51:31.923Z"
+        "updated": 4,
+        "checkedAt": "2026-12-27T17:16:02.905Z"
+      },
+      "video-i2v": {
+        "status": "updated",
+        "updated": 1,
+        "checkedAt": "2026-12-27T17:16:02.905Z"
       }
     }
   },
