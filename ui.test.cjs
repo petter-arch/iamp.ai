@@ -88,3 +88,15 @@ console.log('PASS: Images 2.6 Auto scores, exact model guard, separate Max test 
 context.LANG='sv';
 assert(context.scoreContent(image26,'compact').includes('Testpoäng'));
 assert(!context.platDetail(image26,0).includes('kvalitetsbetyg saknas'));
+
+const seed26=state.platforms.find(p=>p.id==='seedance-2-6');
+const price26='BytePlus (ap-southeast-1), 5 s, 16:9 utan videoindata: 1,264 USD (720p), 3,110 USD (1080p), 5,054 USD (4K). EU-pris ej verifierat.';
+const seed26Fixture={...seed26,price:price26,priceReview:{model:seed26.n,value:price26,checkedAt:anchorDate},benchmark:{model:seed26.n,variant:'Dreamina Seedance 2.6',board:'video',task:'Text-to-video with audio',label:'AA-Video-T2V v2.1',elo:1238,ci:14,rank:3,provider:'Artificial Analysis',url:'https://artificialanalysis.ai/embed/text-to-video-leaderboard/leaderboard/text-to-video',checkedAt:anchorDate},benchmarkI2V:{model:seed26.n,variant:'Dreamina Seedance 2.6',board:'video-i2v',task:'Image-to-video with audio',label:'AA-Video-I2V v2.1',elo:1217,ci:15,rank:2,provider:'Artificial Analysis',url:'https://artificialanalysis.ai/video/leaderboard/image-to-video',checkedAt:anchorDate}};
+context.LANG='sv';let shown26=context.scoreContent(seed26Fixture,'full',Date.parse(anchorDate));
+for(const v of ['#2 · 1217 Elo ± 15','#3 · 1238 Elo ± 14','Bild till video','Text till video','1,264','3,110','5,054','ap-southeast-1','EU-pris ej verifierat','BytePlus ModelArk','inte redaktionella betyg'])assert(shown26.includes(v),v);
+assert(!shown26.includes('rating-classic-disc'));assert.equal(context.editorialScore(seed26Fixture,'overall'),null);
+let stale26=context.scoreContent({...seed26Fixture,benchmarkI2V:{...seed26Fixture.benchmarkI2V,checkedAt:'2000-01-01'}},'full',Date.parse(anchorDate));assert(stale26.includes('1238 Elo')&&!stale26.includes('1217 Elo'));
+assert(!context.scoreContent({...seed26Fixture,benchmarkI2V:{...seed26Fixture.benchmarkI2V,task:'Image-to-video without audio'}},'full').includes('1217 Elo'));
+context.LANG='en';assert(context.scoreContent(seed26Fixture,'full',Date.parse(anchorDate)).includes('EU price not verified'));
+assert(context.scoreContent(seed26Fixture,'full',Date.parse(anchorDate)).includes('Image-to-video'));
+console.log('PASS: Seedance 2.6 independent mode/rank, exact pricing region, stale rejection and bilingual display.');
