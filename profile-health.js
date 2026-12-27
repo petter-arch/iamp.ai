@@ -7,7 +7,7 @@
  function ratingLabel(p,lang){return '';}
  // Public copy describes what has actually been checked, rather than internal audit counters.
  function reviewedFields(p,now){
-  var records=[p.editorialReview,p.catalogueFacts,p.releaseSource&&p.verification?.method==='editorial-official-release'?{checkedAt:p.releaseSource.checkedAt,fields:p.verification.fields}:null];
+  var records=[p.editorialReview,p.catalogueFacts,p.priceReview?.model===p.n&&p.priceReview.value===p.price?p.priceReview:null,p.releaseSource&&p.verification?.method==='editorial-official-release'?{checkedAt:p.releaseSource.checkedAt,fields:p.verification.fields}:null];
   var v=p.verification;
   if(v&&['verified','partial'].includes(v.status)&&v.method==='official-sources-and-independent-audit')records.push({checkedAt:v.status==='verified'?v.checkedAt:v.attemptedAt,fields:v.fields});
   if(v?.status==='verified'&&v.checkedAt)records.push({checkedAt:v.checkedAt,fields:v.fields});

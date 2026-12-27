@@ -1027,7 +1027,7 @@ export function applyDecemberReleases(state){
   if(old===null){if(p||!state.platforms.some(x=>x.id==='seedance-2-5'&&x.n==='Seedance 2.5'))continue;p={id,cats:'video',ico:'🎬',bg:'rgba(99,102,241,.14)'};state.platforms.push(p);}
   else if(!p||p.n!==old)continue;
   if(old!==null&&p.rating!=null)p.historicalRating={model:old,rating:p.rating??null,tech:p.tech??null,speed:p.speed??null,pricev:p.pricev??null,basis:p.ratingBasis||null};
-  for(const field of ['benchmark','editorialScores','sourceMonitor','catalogueFacts','editorialReview','releaseWatch','verification','fieldChecks','auditAttemptAt','lastCheckError'])delete p[field];
+  for(const field of ['benchmark','benchmarkI2V','priceReview','editorialScores','sourceMonitor','catalogueFacts','editorialReview','releaseWatch','verification','fieldChecks','auditAttemptAt','lastCheckError'])delete p[field];
   const fields=['n','cats','sub','long','deep','tags','caps',...(patch.price.includes('ej verifierat')?[]:['price'])];
   Object.assign(p,patch,{rating:null,tech:null,speed:null,pricev:null,pct:null,bdg:'new',ratingBasis:{type:'unrated',checkedAt:null},fieldChecks:{},catalogueFacts:{checkedAt:DECEMBER_CHECKED,fields,sources},verification:{status:'partial',attemptedAt:DECEMBER_CHECKED,checkedAt:null,fields,requiredFields:12,method:'editorial-specific-fields',sources:[]},lastAttemptAt:DECEMBER_CHECKED,lastCheckError:'Fullständig faktagranskning återstår'});
   if(old!==null)p.releaseSource={url:patch.url,releasedAt:date,checkedAt:DECEMBER_CHECKED};
@@ -1042,5 +1042,16 @@ export function applyDecemberReleases(state){
  }
  if(seed&&seed.price?.includes('7,68–14,04 USD/miljon token')&&!seed.price.includes('1,39 USD')){seed.price+=' Exempel 5 s, 16:9, 24 fps utan videoindata: ca 1,39 USD (720p), 3,41 USD (1080p).';changed=true;}
  if(seed&&seed.benchmark?.model===seed.n&&seed.cons?.includes('Oberoende jämförelsebetyg saknas')){seed.cons=seed.cons.filter(x=>x!=='Oberoende jämförelsebetyg saknas');changed=true;}
+ // A dated provider estimate, not a local-account quote or a full profile audit.
+ const seed26=state.platforms.find(p=>p.id==='seedance-2-6'&&p.n==='Seedance 2.6');
+ if(seed26&&seed26.price==='Aktuellt ordinarie API-pris för 2.6 ej verifierat.'){
+  const url='https://docs.byteplus.com/en/docs/ModelArk/model-pricing?redirect=1';
+  const checkedAt='2026-12-27T17:07:45.000Z';
+  seed26.price='BytePlus (ap-southeast-1), 5 s, 16:9 utan videoindata: 1,264 USD (720p), 3,110 USD (1080p), 5,054 USD (4K). EU-pris ej verifierat.';
+  seed26.priceReview={model:seed26.n,value:seed26.price,checkedAt,fields:['price'],sources:[url],region:'ap-southeast-1',apiModel:'dreamina-seedance-2-6-261215'};
+  seed26.fieldChecks={...seed26.fieldChecks,price:{checkedAt,sources:[{url}]}};
+  seed26.cons=(seed26.cons||[]).map(x=>x==='Pris och oberoende betyg ej verifierade'?'Kontopris och EU-tillgång behöver kontrolleras':x);
+  changed=true;
+ }
  return changed;
 }
