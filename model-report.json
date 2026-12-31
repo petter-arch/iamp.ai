@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-30T12:53:41.402Z",
+  "startedAt": "2026-12-31T13:11:23.572Z",
   "mode": "profiles",
   "total": 50,
   "attempted": 50,
@@ -17,11 +17,11 @@
       "message": "Official source HTTP 403"
     },
     {
-      "platform": "luma-ray3",
+      "platform": "suno-v5-5",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "suno-v5-5",
+      "platform": "luma-ray3",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -53,11 +53,11 @@
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "rodin-hyper3d",
+      "platform": "hunyuan3d",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "hunyuan3d",
+      "platform": "rodin-hyper3d",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -98,9 +98,9 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 22,
+    "unchanged-unverified": 25,
     "fetch-failed": 5,
-    "baseline": 6,
+    "baseline": 3,
     "changed": 17
   },
   "health": {
@@ -109,22 +109,22 @@
   },
   "scheduled": 50,
   "skipped": 0,
-  "completedAt": "2026-12-30T12:54:06.061Z",
+  "completedAt": "2026-12-31T13:11:46.544Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-30T12:54:06.066Z"
+      "checkedAt": "2026-12-31T13:11:46.546Z"
     },
     "video": {
       "status": "updated",
       "updated": 4,
-      "checkedAt": "2026-12-30T12:54:06.066Z"
+      "checkedAt": "2026-12-31T13:11:46.546Z"
     },
     "video-i2v": {
       "status": "updated",
       "updated": 1,
-      "checkedAt": "2026-12-30T12:54:06.066Z"
+      "checkedAt": "2026-12-31T13:11:46.546Z"
     }
   }
 }
