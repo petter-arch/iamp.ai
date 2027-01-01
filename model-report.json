@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-31T13:11:23.572Z",
+  "startedAt": "2027-01-01T13:43:39.049Z",
   "mode": "profiles",
   "total": 50,
   "attempted": 50,
@@ -53,11 +53,15 @@
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "hunyuan3d",
-      "message": "Official source changed; manual verification needed"
+      "platform": "hailuo-3-0",
+      "message": "The operation was aborted due to timeout"
     },
     {
       "platform": "rodin-hyper3d",
+      "message": "Official source changed; manual verification needed"
+    },
+    {
+      "platform": "hunyuan3d",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -73,11 +77,11 @@
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "luma-genie",
+      "platform": "stable-audio-3-0",
       "message": "Official source changed; manual verification needed"
     },
     {
-      "platform": "stable-audio-3-0",
+      "platform": "luma-genie",
       "message": "Official source changed; manual verification needed"
     },
     {
@@ -98,33 +102,33 @@
     }
   ],
   "monitor": {
-    "unchanged-unverified": 25,
-    "fetch-failed": 5,
-    "baseline": 3,
+    "unchanged-unverified": 19,
+    "baseline": 8,
+    "fetch-failed": 6,
     "changed": 17
   },
   "health": {
-    "stale": 45,
-    "failed": 5
+    "stale": 44,
+    "failed": 6
   },
   "scheduled": 50,
   "skipped": 0,
-  "completedAt": "2026-12-31T13:11:46.544Z",
+  "completedAt": "2027-01-01T13:44:14.715Z",
   "benchmarks": {
     "image": {
       "status": "updated",
       "updated": 8,
-      "checkedAt": "2026-12-31T13:11:46.546Z"
+      "checkedAt": "2027-01-01T13:44:14.717Z"
     },
     "video": {
       "status": "updated",
       "updated": 4,
-      "checkedAt": "2026-12-31T13:11:46.546Z"
+      "checkedAt": "2027-01-01T13:44:14.717Z"
     },
     "video-i2v": {
       "status": "updated",
       "updated": 1,
-      "checkedAt": "2026-12-31T13:11:46.546Z"
+      "checkedAt": "2027-01-01T13:44:14.717Z"
     }
   }
 }
