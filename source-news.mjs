@@ -9,7 +9,7 @@ const DAY=86400000;
 const idPattern=/^UC[\w-]{22}$/;
 const videoPattern=/^[\w-]{11}$/;
 const creative=[
- ['foto',/\b(?:nano banana|seedream|krea image|muse image|midjourney|firefly|ideogram|recraft|ai (?:photo|image|picture)|image (?:generation|editing|model)|text.to.image|image.to.image|flux(?:\s*\d|\b)|chatgpt images)\b/i],
+ ['foto',/\b(?:nano banana|seedream|krea image|muse image|qwen image(?:[ -]\d+(?:\.\d+)*)?|midjourney|firefly|ideogram|recraft|ai (?:photo|image|picture)|image (?:generation|editing|model)|text.to.image|image.to.image|flux(?:\s*\d|\b)|chatgpt images)\b/i],
  ['film',/\b(?:muse video|pixverse|happywan|seedance|kling(?:\s*\d|\s*ai)|veo(?:\s*\d|\b)|runway(?:\s*gen|\s*ai)|higgsfield|sora(?:\s*\d|\b)|wan(?:\s*\d|\s*ai)|ai (?:video|film|animation|filmmaking)|video (?:generation|model|upscal)|image.to.video|text.to.video)\b/i],
  ['3d',/\b(?:meshy|tripo|ai 3d|3d (?:ai|generation|model generation)|image.to.3d|text.to.3d|project genie)\b/i],
  ['ljud',/\b(?:fish audio|elevenlabs|suno(?:\s*ai|\s*v\d|\b)|udio|seed audio|ai (?:music|audio|voice|sound)|text.to.speech|voice cloning)\b/i],
@@ -20,7 +20,7 @@ const creative=[
 const creativeChapters=[
  ['3d',/\b(?:claude 3d builds|(?:control(?:s|led|ling)?|use|using)\s+blender|(?:creat(?:e|ing)|build(?:ing)?|generat(?:e|ing))\b.{0,30}\b3d (?:humans?|characters?|models?|scenes?|objects?|worlds?))\b/i],
  ['film',/\b(?:music videos?|(?:edit|editing) (?:the same |a |an )?short (?:film|video)|(?:google )?flow(?:['’]s)? video agent)\b/i],
- ['ljud',/\b(?:lyria\s*\d+(?:\.\d+)?|immersive audio overviews?)\b/i],
+ ['ljud',/\b(?:lyria\s*\d+(?:\.\d+)?|immersive audio overviews?|(?:chatgpt|codex)(?:\s+and\s+(?:chatgpt|codex))?\s+(?:gets?|adds?|introduces?)\s+stereo sound)\b/i],
 ];
 function chapterTopic(label){
  if(/\b(?:sponsor(?:ed|ship)?|ad break|affiliate|discount code|coupon|giveaway)\b/i.test(label))return null;
@@ -48,6 +48,13 @@ export function topic(title,description=''){
  if(direct)return direct;
  // Creative videos sometimes use a story title or talk about what a general AI model builds.
  if(/\bai[\s-]+(?:short[\s-]+films?|micro[\s-]*dramas?|dramas?|movies?|cinema)\b/i.test(title))return 'film';
+ // A hands-free Photoshop demo can omit AI from its headline. Require
+ // evidence of the actual creative task and named computer-control tool in
+ // the publisher's opening description, not an AI hashtag or sponsor footer.
+ const intro=description.split(/\n\s*(?:discover more|socials|resources from|time stamps|let['’]s work together)\s*:/i)[0].slice(0,800);
+ if(/\bphotoshop\b/i.test(title)&&/\b(?:with no hands|hands[- ]free|without (?:a |my |the )?mouse)\b/i.test(title)&&
+    /\bskydive\b/i.test(intro)&&/\b(?:made|make|created?|edited?|retouched?|designed?)\b.{0,80}\b(?:thumbnail|photo|image|picture|poster|composite)\b/i.test(intro)&&
+    !/\b(?:sponsor(?:ed|ship)?|ad break|affiliate|discount code|coupon|giveaway)\b/i.test(intro))return 'foto';
  const ai=/\b(?:AI|ChatGPT|GPT[\s-]?\d|Claude|Opus\s+\d|Sonnet\s+\d|Gemini)\b/i.test(title);
  if(!ai)return null;
  if(/\b(?:game\s+dev(?:elopment)?|(?:build|built|make|makes|making|create|creates|creating|develop|design)\b.{0,50}\bgames?)\b/i.test(title))return '3d';

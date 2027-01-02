@@ -234,3 +234,30 @@ test('general creative AI news includes substantial publisher chapters while kee
  assert.equal(video.parts[2].t,751);
  assert.equal(video.img,'https://i.ytimg.com/vi/video123456/hqdefault.jpg');
 });
+
+test('named image versions and hands-free Photoshop workflows qualify without admitting generic AI roundups or ads',()=>{
+ const intro='I made my next YouTube thumbnail in Photoshop without touching my mouse ONCE.\n\nWith @OpenAI new Skydive feature, you can control your computer just by talking to ChatGPT.\n\nDiscover More:\nBrand sponsorship inquiries';
+ assert.equal(topic('I Used Photoshop With NO HANDS',intro),'foto');
+ assert.equal(topic('Qwen Image 3.5 editing test'),'foto');
+ assert.equal(topic('AI News: Anthropic Really Messed This Up','0:00 Intro\n0:47 Privacy news\n15:29 ChatGPT and Codex Get Stereo Sound\n15:54 Qwen Image 3.5\n16:15 DrivingBench Puts AI Behind the Wheel'),'tech');
+ for(const [title,desc] of [
+  ['I Used Photoshop With NO HANDS','Skydive #AI #Photoshop'],
+  ['I Used Photoshop With NO HANDS','I made my next thumbnail. Discover more tools.'],
+  ['I Used Photoshop With NO HANDS','Sponsored by Skydive. I made a thumbnail.'],
+  ['I Used Photoshop With NO HANDS','I made a thumbnail.\nDiscover More:\nSkydive'],
+  ['Photoshop keyboard shortcuts',intro],
+  ['AI News','0:00 Intro\n3:00 Qwen Image 3.5\n4:00 Sponsor: ChatGPT and Codex Get Stereo Sound'],
+  ['AI News','0:00 Intro\n3:00 Qwen Image 3.5\n4:00 Nano Banana'],
+  ['AI News','0:00 Intro\n3:00 Stereo Sound\n4:00 Qwen Image 3.5'],
+  ['AI News','Qwen Image 3.5 and ChatGPT and Codex Get Stereo Sound']
+ ])assert.equal(topic(title,desc),null,title+' / '+desc);
+ const descriptions=[
+  ['gkcx22Z7lqs','I Used Photoshop With NO HANDS',intro,'foto'],
+  ['djqWBt0TY1A','AI News: Anthropic Really Messed This Up','0:00 Intro\n15:29 ChatGPT and Codex Get Stereo Sound\n15:54 Qwen Image 3.5','tech']
+ ];
+ const xml=feed(descriptions.map(([id,title,desc])=>entry(id,title).replace('</entry>','<media:group><media:description><![CDATA['+desc+']]></media:description></media:group></entry>')).join(''));
+ const parsed=parseFeed(xml,source,+now);
+ assert.deepEqual(parsed.map(e=>[e.id,e.cat]),descriptions.map(([id,,,cat])=>[id,cat]));
+ assert.ok(parsed.every(e=>e.img.includes(e.id)));
+ assert.equal(parsed[1].parts.find(p=>p.t===954).l,'Qwen Image 3.5');
+});
